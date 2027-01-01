@@ -6,11 +6,9 @@
 //
 // Options: --font montserrat|devanagari, --w 1080, --h 1920, --tag "DOODLE STORY TALES",
 //          --y 0.64 (title top, 0-1), --accent #ffd23f. A wide frame (w > h) left-aligns the title.
-import {createRequire} from 'node:module';
-import {existsSync, readFileSync} from 'node:fs';
-import {homedir} from 'node:os';
-import {dirname, join, resolve} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {readFileSync} from 'node:fs';
+import {join, resolve} from 'node:path';
+import {chromePath, repo, toolRequire} from './toolchain.mjs';
 
 const args = process.argv.slice(2);
 const option = (name, fallback) => {
@@ -34,11 +32,6 @@ const titleTop = Number(option('--y', 0.64));
 const devanagari = option('--font', 'montserrat') === 'devanagari';
 const landscape = width > height;
 
-const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const toolRoot = resolve(process.env.TOOL_ROOT
-  || (existsSync(join(repo, 'node_modules')) ? repo : join(homedir(), 'sticky-tales-tools')));
-const require = createRequire(join(toolRoot, 'package.json'));
-const chromePath = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const dataUrl = (path, type) => `data:${type};base64,${readFileSync(path).toString('base64')}`;
 
 // Largest size at which a line still fits its box.
@@ -64,7 +57,7 @@ html,body{margin:0;width:${width}px;height:${height}px;overflow:hidden;backgroun
 .tag{position:absolute;left:50%;transform:translateX(-50%);bottom:${landscape ? '5%' : '11%'};font-family:Montserrat;font-weight:800;white-space:nowrap;font-size:${Math.round((landscape ? height : width) * 0.034)}px;letter-spacing:.14em;color:#17101f;background:${accent};padding:.35em .9em;border-radius:999px;border:${Math.round(width * 0.004)}px solid #17101f}
 </style><body><div class="bg"></div><div class="shade"></div><div class="t"><div class="l1">${line1}</div><div class="l2">${line2}</div></div><div class="tag">${tag}</div>`;
 
-const browser = await require('playwright').chromium.launch({executablePath: chromePath, headless: true});
+const browser = await toolRequire('playwright').chromium.launch({executablePath: chromePath, headless: true});
 try {
   const page = await browser.newPage({viewport: {width, height}});
   await page.setContent(html);
