@@ -1,0 +1,547 @@
+[
+ {
+  "text": "Roman",
+  "start": 0.08,
+  "end": 0.375
+ },
+ {
+  "text": "concrete",
+  "start": 0.386,
+  "end": 0.932
+ },
+ {
+  "text": "can",
+  "start": 0.943,
+  "end": 1.08
+ },
+ {
+  "text": "heal",
+  "start": 1.091,
+  "end": 1.386
+ },
+ {
+  "text": "its",
+  "start": 1.398,
+  "end": 1.545
+ },
+ {
+  "text": "own",
+  "start": 1.557,
+  "end": 1.75
+ },
+ {
+  "text": "cracks",
+  "start": 1.761,
+  "end": 2.295
+ },
+ {
+  "text": "The",
+  "start": 2.386,
+  "end": 2.443
+ },
+ {
+  "text": "Pantheon",
+  "start": 2.455,
+  "end": 2.92
+ },
+ {
+  "text": "went",
+  "start": 2.932,
+  "end": 3.102
+ },
+ {
+  "text": "up",
+  "start": 3.114,
+  "end": 3.295
+ },
+ {
+  "text": "nearly",
+  "start": 3.307,
+  "end": 3.602
+ },
+ {
+  "text": "two",
+  "start": 3.614,
+  "end": 3.739
+ },
+ {
+  "text": "thousand",
+  "start": 3.75,
+  "end": 4.068
+ },
+ {
+  "text": "years",
+  "start": 4.08,
+  "end": 4.307
+ },
+ {
+  "text": "ago",
+  "start": 4.318,
+  "end": 4.682
+ },
+ {
+  "text": "and",
+  "start": 4.77,
+  "end": 4.929
+ },
+ {
+  "text": "it",
+  "start": 4.94,
+  "end": 5.02
+ },
+ {
+  "text": "still",
+  "start": 5.031,
+  "end": 5.304
+ },
+ {
+  "text": "stands",
+  "start": 5.315,
+  "end": 5.895
+ },
+ {
+  "text": "Look",
+  "start": 5.989,
+  "end": 6.193
+ },
+ {
+  "text": "inside",
+  "start": 6.205,
+  "end": 6.636
+ },
+ {
+  "text": "Roman",
+  "start": 6.648,
+  "end": 6.943
+ },
+ {
+  "text": "concrete",
+  "start": 6.955,
+  "end": 7.545
+ },
+ {
+  "text": "and",
+  "start": 7.557,
+  "end": 7.648
+ },
+ {
+  "text": "you",
+  "start": 7.659,
+  "end": 7.761
+ },
+ {
+  "text": "find",
+  "start": 7.773,
+  "end": 8.091
+ },
+ {
+  "text": "little",
+  "start": 8.102,
+  "end": 8.318
+ },
+ {
+  "text": "white",
+  "start": 8.33,
+  "end": 8.58
+ },
+ {
+  "text": "lumps",
+  "start": 8.591,
+  "end": 9.034
+ },
+ {
+  "text": "For",
+  "start": 9.128,
+  "end": 9.264
+ },
+ {
+  "text": "years",
+  "start": 9.275,
+  "end": 9.753
+ },
+ {
+  "text": "people",
+  "start": 9.775,
+  "end": 10.082
+ },
+ {
+  "text": "blamed",
+  "start": 10.094,
+  "end": 10.423
+ },
+ {
+  "text": "them",
+  "start": 10.435,
+  "end": 10.628
+ },
+ {
+  "text": "on",
+  "start": 10.639,
+  "end": 10.81
+ },
+ {
+  "text": "sloppy",
+  "start": 10.821,
+  "end": 11.196
+ },
+ {
+  "text": "mixing",
+  "start": 11.207,
+  "end": 11.685
+ },
+ {
+  "text": "A",
+  "start": 11.794,
+  "end": 11.851
+ },
+ {
+  "text": "study",
+  "start": 11.862,
+  "end": 12.226
+ },
+ {
+  "text": "found",
+  "start": 12.237,
+  "end": 12.567
+ },
+ {
+  "text": "they",
+  "start": 12.578,
+  "end": 12.703
+ },
+ {
+  "text": "likely",
+  "start": 12.715,
+  "end": 13.09
+ },
+ {
+  "text": "came",
+  "start": 13.101,
+  "end": 13.453
+ },
+ {
+  "text": "from",
+  "start": 13.465,
+  "end": 13.715
+ },
+ {
+  "text": "mixing",
+  "start": 13.726,
+  "end": 14.067
+ },
+ {
+  "text": "quicklime",
+  "start": 14.078,
+  "end": 14.499
+ },
+ {
+  "text": "hot",
+  "start": 14.51,
+  "end": 14.86
+ },
+ {
+  "text": "Those",
+  "start": 14.889,
+  "end": 15.105
+ },
+ {
+  "text": "lumps",
+  "start": 15.116,
+  "end": 15.423
+ },
+ {
+  "text": "stay",
+  "start": 15.434,
+  "end": 15.695
+ },
+ {
+  "text": "brittle",
+  "start": 15.707,
+  "end": 16.116
+ },
+ {
+  "text": "and",
+  "start": 16.127,
+  "end": 16.252
+ },
+ {
+  "text": "full",
+  "start": 16.264,
+  "end": 16.48
+ },
+ {
+  "text": "of",
+  "start": 16.491,
+  "end": 16.559
+ },
+ {
+  "text": "calcium",
+  "start": 16.57,
+  "end": 17.15
+ },
+ {
+  "text": "So",
+  "start": 17.252,
+  "end": 17.4
+ },
+ {
+  "text": "when",
+  "start": 17.411,
+  "end": 17.525
+ },
+ {
+  "text": "a",
+  "start": 17.536,
+  "end": 17.593
+ },
+ {
+  "text": "crack",
+  "start": 17.604,
+  "end": 17.911
+ },
+ {
+  "text": "starts",
+  "start": 17.922,
+  "end": 18.4
+ },
+ {
+  "text": "it",
+  "start": 18.422,
+  "end": 18.604
+ },
+ {
+  "text": "runs",
+  "start": 18.615,
+  "end": 18.888
+ },
+ {
+  "text": "into",
+  "start": 18.9,
+  "end": 19.138
+ },
+ {
+  "text": "a",
+  "start": 19.15,
+  "end": 19.206
+ },
+ {
+  "text": "lump",
+  "start": 19.218,
+  "end": 19.672
+ },
+ {
+  "text": "Rain",
+  "start": 19.724,
+  "end": 19.996
+ },
+ {
+  "text": "gets",
+  "start": 20.008,
+  "end": 20.235
+ },
+ {
+  "text": "in",
+  "start": 20.246,
+  "end": 20.53
+ },
+ {
+  "text": "dissolves",
+  "start": 20.553,
+  "end": 21.019
+ },
+ {
+  "text": "the",
+  "start": 21.03,
+  "end": 21.099
+ },
+ {
+  "text": "calcium",
+  "start": 21.11,
+  "end": 21.667
+ },
+ {
+  "text": "and",
+  "start": 21.69,
+  "end": 21.826
+ },
+ {
+  "text": "it",
+  "start": 21.837,
+  "end": 21.905
+ },
+ {
+  "text": "hardens",
+  "start": 21.917,
+  "end": 22.303
+ },
+ {
+  "text": "again",
+  "start": 22.315,
+  "end": 22.735
+ },
+ {
+  "text": "filling",
+  "start": 22.82,
+  "end": 23.102
+ },
+ {
+  "text": "the",
+  "start": 23.114,
+  "end": 23.182
+ },
+ {
+  "text": "crack",
+  "start": 23.193,
+  "end": 23.67
+ },
+ {
+  "text": "In",
+  "start": 23.713,
+  "end": 23.815
+ },
+ {
+  "text": "lab",
+  "start": 23.826,
+  "end": 24.054
+ },
+ {
+  "text": "samples",
+  "start": 24.065,
+  "end": 24.576
+ },
+ {
+  "text": "cracks",
+  "start": 24.588,
+  "end": 24.94
+ },
+ {
+  "text": "sealed",
+  "start": 24.951,
+  "end": 25.326
+ },
+ {
+  "text": "within",
+  "start": 25.338,
+  "end": 25.599
+ },
+ {
+  "text": "two",
+  "start": 25.61,
+  "end": 25.792
+ },
+ {
+  "text": "weeks",
+  "start": 25.804,
+  "end": 26.224
+ },
+ {
+  "text": "The",
+  "start": 26.336,
+  "end": 26.393
+ },
+ {
+  "text": "mistake",
+  "start": 26.405,
+  "end": 26.893
+ },
+ {
+  "text": "was",
+  "start": 26.905,
+  "end": 27.12
+ },
+ {
+  "text": "the",
+  "start": 27.132,
+  "end": 27.223
+ },
+ {
+  "text": "repair",
+  "start": 27.234,
+  "end": 27.609
+ },
+ {
+  "text": "kit",
+  "start": 27.62,
+  "end": 27.93
+ },
+ {
+  "text": "Not",
+  "start": 27.974,
+  "end": 28.201
+ },
+ {
+  "text": "every",
+  "start": 28.212,
+  "end": 28.451
+ },
+ {
+  "text": "lump",
+  "start": 28.462,
+  "end": 28.792
+ },
+ {
+  "text": "in",
+  "start": 28.803,
+  "end": 28.905
+ },
+ {
+  "text": "a",
+  "start": 28.917,
+  "end": 28.962
+ },
+ {
+  "text": "mix",
+  "start": 28.974,
+  "end": 29.28
+ },
+ {
+  "text": "means",
+  "start": 29.292,
+  "end": 29.599
+ },
+ {
+  "text": "someone",
+  "start": 29.61,
+  "end": 29.894
+ },
+ {
+  "text": "got",
+  "start": 29.905,
+  "end": 30.121
+ },
+ {
+  "text": "lazy",
+  "start": 30.133,
+  "end": 30.61
+ },
+ {
+  "text": "Subscribe",
+  "start": 30.722,
+  "end": 31.358
+ },
+ {
+  "text": "for",
+  "start": 31.37,
+  "end": 31.529
+ },
+ {
+  "text": "the",
+  "start": 31.54,
+  "end": 31.62
+ },
+ {
+  "text": "next",
+  "start": 31.631,
+  "end": 31.96
+ },
+ {
+  "text": "everyday",
+  "start": 31.972,
+  "end": 32.358
+ },
+ {
+  "text": "why",
+  "start": 32.37,
+  "end": 32.779
+ }
+]

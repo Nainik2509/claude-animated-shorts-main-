@@ -1,0 +1,296 @@
+[
+ {
+  "t": 0.12,
+  "id": "0648",
+  "db": -8,
+  "why": "A CHURCH. ON WHEELS. board pops"
+ },
+ {
+  "t": 0.18,
+  "id": "0277",
+  "db": -15,
+  "why": "escort van horn beside the rolling church"
+ },
+ {
+  "t": 3.09,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: over the town to the iron mine"
+ },
+ {
+  "t": 3.21,
+  "id": "0648",
+  "db": -8,
+  "why": "KIRUNA SWEDEN board pops"
+ },
+ {
+  "t": 5.48,
+  "id": "0648",
+  "db": -8,
+  "why": "IRON MINE board pops"
+ },
+ {
+  "t": 6.18,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: cutaway of the ground"
+ },
+ {
+  "t": 6.76,
+  "id": "0648",
+  "db": -8,
+  "why": "WEAK GROUND board pops"
+ },
+ {
+  "t": 7.23,
+  "id": "1588",
+  "db": -8,
+  "why": "crack opens in the ground"
+ },
+ {
+  "t": 7.59,
+  "id": "0302",
+  "db": -10,
+  "why": "ground creaks as the middle block sinks"
+ },
+ {
+  "t": 7.89,
+  "id": "2338",
+  "db": -9,
+  "why": "middle block drops: thud"
+ },
+ {
+  "t": 8.54,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: the 2004 board"
+ },
+ {
+  "t": 8.81,
+  "id": "0648",
+  "db": -8,
+  "why": "2004 board shown"
+ },
+ {
+  "t": 11.24,
+  "id": "1417",
+  "db": -14,
+  "why": "OLD block slides east: tick"
+ },
+ {
+  "t": 12.89,
+  "id": "2086",
+  "db": -10,
+  "why": "NEW block lights up gold: chime"
+ },
+ {
+  "t": 13.18,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: the small house"
+ },
+ {
+  "t": 13.3,
+  "id": "2358",
+  "db": -10,
+  "why": "house flies apart"
+ },
+ {
+  "t": 13.94,
+  "id": "0648",
+  "db": -8,
+  "why": "REBUILD board pops"
+ },
+ {
+  "t": 14.32,
+  "id": "2359",
+  "db": -11,
+  "why": "house parts drop back into place"
+ },
+ {
+  "t": 14.56,
+  "id": "0648",
+  "db": -8,
+  "why": "PROTECTED board pops"
+ },
+ {
+  "t": 15.75,
+  "id": "1482",
+  "db": -10,
+  "why": "1912: the church bell (soft gong stands in)"
+ },
+ {
+  "t": 17.99,
+  "id": "0648",
+  "db": -8,
+  "why": "NOT TAKEN APART board pops"
+ },
+ {
+  "t": 19.47,
+  "id": "0648",
+  "db": -8,
+  "why": "LIFTED WHOLE board pops"
+ },
+ {
+  "t": 19.53,
+  "id": "0302",
+  "db": -10,
+  "why": "the church creaks as the jacks lift it"
+ },
+ {
+  "t": 20.36,
+  "id": "0302",
+  "db": -12,
+  "why": "wood strains at the top of the lift"
+ },
+ {
+  "t": 20.96,
+  "id": "2359",
+  "db": -11,
+  "why": "steel beam clunks in"
+ },
+ {
+  "t": 21.93,
+  "id": "0277",
+  "db": -14,
+  "why": "transporters arrive: horn"
+ },
+ {
+  "t": 22.3,
+  "id": "2358",
+  "db": -10,
+  "why": "the church is lowered onto the beams"
+ },
+ {
+  "t": 22.78,
+  "id": "2338",
+  "db": -10,
+  "why": "church settles on the beams: thud"
+ },
+ {
+  "t": 22.98,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: rolling down the road"
+ },
+ {
+  "t": 23.05,
+  "id": "0648",
+  "db": -8,
+  "why": "0.5 KM/H counter pops"
+ },
+ {
+  "t": 23.45,
+  "id": "1417",
+  "db": -14,
+  "why": "speed counter ticks"
+ },
+ {
+  "t": 24.44,
+  "id": "0648",
+  "db": -8,
+  "why": "2 DAYS board pops"
+ },
+ {
+  "t": 25.02,
+  "id": "0648",
+  "db": -8,
+  "why": "5 KM counter pops"
+ },
+ {
+  "t": 26.79,
+  "id": "2363",
+  "db": -14,
+  "why": "the operator cheers: it arrived in one piece"
+ },
+ {
+  "t": 26.91,
+  "id": "1482",
+  "db": -10,
+  "why": "church arrives: the bell"
+ },
+ {
+  "t": 30.57,
+  "id": "2086",
+  "db": -10,
+  "why": "PLAN: 2035 lights up: chime"
+ },
+ {
+  "t": 31.5,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: beans in front of the church"
+ },
+ {
+  "t": 31.64,
+  "id": "0648",
+  "db": -8,
+  "why": "MOVE or STAY board pops"
+ },
+ {
+  "t": 33.86,
+  "id": "2086",
+  "db": -12,
+  "why": "MOVE lights up"
+ },
+ {
+  "t": 34.41,
+  "id": "2086",
+  "db": -12,
+  "why": "STAY lights up"
+ },
+ {
+  "t": 34.87,
+  "id": "0648",
+  "db": -8,
+  "why": "TELL US WHY board pops"
+ },
+ {
+  "t": 35.1,
+  "id": "0236",
+  "db": -17,
+  "why": "the two beans cheer"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -3,
+  "why": "snow wind",
+  "bed": true
+ },
+ {
+  "t": 0.05,
+  "id": "1442",
+  "db": -10,
+  "why": "transporter engine under the rolling church",
+  "bed": true
+ },
+ {
+  "t": 3.41,
+  "id": "1305",
+  "db": -9,
+  "why": "digging at the mine",
+  "bed": true
+ },
+ {
+  "t": 6.54,
+  "id": "3115",
+  "db": -9,
+  "why": "low rumble: weak ground",
+  "bed": true
+ },
+ {
+  "t": 21.36,
+  "id": "1442",
+  "db": -10,
+  "why": "transporter engines under the move",
+  "bed": true
+ },
+ {
+  "t": 27.6,
+  "id": "1442",
+  "db": -14,
+  "why": "house convoy engines",
+  "bed": true
+ }
+]

@@ -1,0 +1,19 @@
+BigSoundBank recordings (CC0 / WTFPL / public domain, see films/ai-photo-rescue/sfx/LICENSE.txt) and Freesound CC0 recordings copied to audio/sfx-extra (licence pages checked 2026-11-19 in films/gta6-cops/audio/sfx-pro/LICENSES.md): fs-339700 Car About to Pass by Aggressive (FFKoenigsegg20012017, CC0 1.0), fs-152660 Car Acceleration Drive By (alexftw123, CC0 1.0). 2478 is BigSoundBank Passage of Small Propeller Plane, used for the jet because no jet recording is in the local library. Nobody has listened to the final mix yet:
+0303  fuel level rises
+0648  1 KG = 2.2 LB board pops; 1 WRONG UNIT board pops; 1.77 plate pops; 45% board pops; 69 LIVES board pops; ALL 69 SAFE board pops; BRAND-NEW 767 board pops; BY HAND board pops; FLIGHT 143 board pops; GLIDER PILOT board pops; KILOS? pops; LESS THAN HALF pops; METRIC board pops; NOSE GEAR board pops; POUNDS? pops; RACE TODAY gantry pops; SAVE board pops; THE SLIP board pops; TOO FAST board pops; TOO HIGH board pops
+0904  air at 41,000 ft (bed); air over the fields (bed)
+0935  birds after the landing (bed); birds at the glider field (bed)
+0952  nose scrapes, sparks
+1417  17 MIN counter ticks; passenger counter ticks; ticks appear
+1588  gear snaps
+1796  cut: cars rush the lens; cut: low up at the nose; cut: the long glide; dipstick pulled up; plate flips from LB to KG; slid it down
+1798  cut to the racetrack; cut to the seat board
+2086  45% chime; big question mark; save chime
+2338  touchdown thud
+2363  crowd cheers; everyone cheers
+2478  jet drifts, engines dead; jet glides over the fields; jet passes high and fast
+2531  FUEL EMPTY board blinks; gauges FAILED alarm
+3113  both engines die; nose gear collapses; red BOTH ENGINES OUT band slams; red KG? stamp slams down
+3115  ominous low rumble under the checklist (bed)
+fs-152660  cars roar past
+fs-339700  first car passes

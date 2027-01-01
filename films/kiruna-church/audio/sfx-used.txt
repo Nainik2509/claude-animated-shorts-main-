@@ -1,0 +1,19 @@
+BigSoundBank recordings only (films/ai-photo-rescue/sfx; no synthesis, no music). Every id below had its BigSoundBank page opened on 2026-12-08: titles as listed, licence line on each page: "CC0 (public domain): Free and royalty-free". Titles come from those pages; the roles are my choices and NOBODY HAS LISTENED to the final mix yet (several are stand-ins: a champagne cork for the board pop, a gong for the church bell, a train horn for the escort van, a creaking door for wood strain).
+0236  Shouts and Applauses of Teens #1: the two beans cheer
+0277  Train horn #1: escort van horn beside the rolling church; transporters arrive: horn
+0302  Creaking Door #1 (wood strain): ground creaks as the middle block sinks; the church creaks as the jacks lift it; wood strains at the top of the lift
+0648  Champagne cork #2 (board pop): 0.5 KM/H counter pops; 2 DAYS board pops; 2004 board shown; 5 KM counter pops; A CHURCH. ON WHEELS. board pops; IRON MINE board pops; KIRUNA SWEDEN board pops; LIFTED WHOLE board pops; MOVE or STAY board pops; NOT TAKEN APART board pops; PROTECTED board pops; REBUILD board pops; TELL US WHY board pops; WEAK GROUND board pops
+0904  Wind in the Trees: snow wind (bed)
+1305  Dig With a Shovel: digging at the mine (bed)
+1417  Beep of a Cash Register #1 (counter tick): OLD block slides east: tick; speed counter ticks
+1442  Truck engine #1: house convoy engines (bed); transporter engine under the rolling church (bed); transporter engines under the move (bed)
+1482  Gong, sweet (stands in for a church bell): 1912: the church bell (soft gong stands in); church arrives: the bell
+1588  Gavel, 1 blow (crack): crack opens in the ground
+1796  Whoosh #4: cut: over the town to the iron mine; cut: rolling down the road
+1798  Whoosh #10 (cut): cut: beans in front of the church; cut: cutaway of the ground; cut: the 2004 board; cut: the small house
+2086  Chimes "Dream" #8: MOVE lights up; NEW block lights up gold: chime; PLAN: 2035 lights up: chime; STAY lights up
+2338  Bass Tom #1 (thud): church settles on the beams: thud; middle block drops: thud
+2358  Metal barrier: Closure #1: house flies apart; the church is lowered onto the beams
+2359  Metal Barrier: Closure #2: house parts drop back into place; steel beam clunks in
+2363  Applause #1: the operator cheers: it arrived in one piece
+3115  Thunder #4 (low rumble): low rumble: weak ground (bed)

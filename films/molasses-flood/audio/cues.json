@@ -1,0 +1,160 @@
+[
+ {
+  "t": 0.0,
+  "id": "3113",
+  "db": -9,
+  "why": "wave rumble"
+ },
+ {
+  "t": 2.38,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the spoon"
+ },
+ {
+  "t": 2.9,
+  "id": "0648",
+  "db": -8,
+  "why": "SLOW pops"
+ },
+ {
+  "t": 4.15,
+  "id": "0648",
+  "db": -7,
+  "why": "COULD IT KILL pops"
+ },
+ {
+  "t": 5.03,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the tank"
+ },
+ {
+  "t": 7.68,
+  "id": "0648",
+  "db": -8,
+  "why": "gallon counter pops"
+ },
+ {
+  "t": 7.98,
+  "id": "1417",
+  "db": -10,
+  "why": "counter ticks"
+ },
+ {
+  "t": 8.33,
+  "id": "1417",
+  "db": -10,
+  "why": "counter ticks"
+ },
+ {
+  "t": 8.68,
+  "id": "1417",
+  "db": -10,
+  "why": "counter ticks"
+ },
+ {
+  "t": 9.07,
+  "id": "1798",
+  "db": -10,
+  "why": "close on the wall"
+ },
+ {
+  "t": 10.33,
+  "id": "0648",
+  "db": -7,
+  "why": "WALLS TOO THIN pops"
+ },
+ {
+  "t": 10.99,
+  "id": "1798",
+  "db": -9,
+  "why": "pressure shot"
+ },
+ {
+  "t": 11.29,
+  "id": "0303",
+  "db": -8,
+  "why": "metal strains"
+ },
+ {
+  "t": 14.52,
+  "id": "1588",
+  "db": -3,
+  "why": "tank cracks"
+ },
+ {
+  "t": 14.57,
+  "id": "3113",
+  "db": -7,
+  "why": "tank bursts"
+ },
+ {
+  "t": 15.07,
+  "id": "1796",
+  "db": -8,
+  "why": "wave rushes"
+ },
+ {
+  "t": 16.64,
+  "id": "0648",
+  "db": -8,
+  "why": "speed counter pops"
+ },
+ {
+  "t": 18.52,
+  "id": "1798",
+  "db": -11,
+  "why": "cold arrives"
+ },
+ {
+  "t": 19.45,
+  "id": "0648",
+  "db": -9,
+  "why": "IT THICKENS pops"
+ },
+ {
+  "t": 22.39,
+  "id": "1798",
+  "db": -11,
+  "why": "cut to court"
+ },
+ {
+  "t": 23.07,
+  "id": "1588",
+  "db": -8,
+  "why": "gavel"
+ },
+ {
+  "t": 23.44,
+  "id": "0648",
+  "db": -9,
+  "why": "OWNERS LIABLE pops"
+ },
+ {
+  "t": 25.06,
+  "id": "1798",
+  "db": -9,
+  "why": "back to the spoon"
+ },
+ {
+  "t": 27.73,
+  "id": "0648",
+  "db": -7,
+  "why": "COMMENT pops"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -8,
+  "why": "winter air",
+  "bed": true
+ },
+ {
+  "t": 22.39,
+  "id": "0904",
+  "db": -10,
+  "why": "quiet room air",
+  "bed": true
+ }
+]

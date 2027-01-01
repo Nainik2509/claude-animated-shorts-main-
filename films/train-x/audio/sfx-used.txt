@@ -1,0 +1,17 @@
+BigSoundBank recordings only (CC0 / WTFPL / public domain, see films/ai-photo-rescue/sfx/LICENSE.txt; 0120 high-speed train passage, 0277 train horn, 0900 train passing slowly and 0952 short welds were logged there for chenab-bridge on 2026-11-18, page checked then, not re-checked now). Names for the other ids come from the logs of earlier films (0648 board pop, 1796 whoosh, 1798 cut click, 1588 snap, 2086 chime, 1417 tick, 2358/2359 clank/clunk, 2531 alarm bell, 3113 boom, 3115 low rumble, 0904 wind, 0935 birds, 0302 groan, 2338 thud). Nobody has listened to the final mix yet:
+0120  last train passes behind the station master; whole train passes the station master
+0277  distant night horn; train horn as it brakes; train horn as the last coach pulls away; train horn at the platform
+0648  CHECK board pops; I AM WHOLE board pops; LAST COACH board pops; LAST VEHICLE board pops; MAY HAVE SPLIT? board pops; NO SIGN! board pops; NOT DECORATION board pops; NOTHING MISSING board pops; RED LAMP board pops; SAFETY CHECK board pops; SAVE board pops; STOP board pops; WHY THE X? board pops; sign number 1 pops
+0900  front half rolls away; train pulls away; whole train rolls away
+0904  night air (bed)
+0935  birds after the alarm (bed); birds at the station (bed)
+0952  sparks fly from the snap
+1417  red lamp blinks
+1588  the link snaps
+1796  cut: night, the train pulls away; cut: rear view, the X glows
+1798  cut: a train passes without a sign; cut: close on the link; cut: rear of the last coach; cut: staff watch the train; cut: station master beams; cut: the small LV board; cut: the whole train rolls on
+2086  I am whole chime; save chime; the X lights up; the X lights up again
+2358  coupling clanks free; front half pulls away; train stops, couplings clank
+2359  link lights up (chain pulse)
+2531  station alarm bell
+3115  ominous low rumble: it may have split (bed)

@@ -1,0 +1,687 @@
+[
+ {
+  "text": "That",
+  "start": 0.08,
+  "end": 0.295
+ },
+ {
+  "text": "X",
+  "start": 0.318,
+  "end": 0.636
+ },
+ {
+  "text": "on",
+  "start": 0.659,
+  "end": 0.807
+ },
+ {
+  "text": "the",
+  "start": 0.818,
+  "end": 0.909
+ },
+ {
+  "text": "last",
+  "start": 0.92,
+  "end": 1.261
+ },
+ {
+  "text": "coach",
+  "start": 1.273,
+  "end": 1.58
+ },
+ {
+  "text": "of",
+  "start": 1.591,
+  "end": 1.716
+ },
+ {
+  "text": "most",
+  "start": 1.727,
+  "end": 1.977
+ },
+ {
+  "text": "Indian",
+  "start": 1.989,
+  "end": 2.273
+ },
+ {
+  "text": "trains",
+  "start": 2.284,
+  "end": 2.705
+ },
+ {
+  "text": "is",
+  "start": 2.727,
+  "end": 2.875
+ },
+ {
+  "text": "a",
+  "start": 2.886,
+  "end": 2.943
+ },
+ {
+  "text": "safety",
+  "start": 2.955,
+  "end": 3.295
+ },
+ {
+  "text": "check",
+  "start": 3.307,
+  "end": 3.64
+ },
+ {
+  "text": "A",
+  "start": 3.64,
+  "end": 3.711
+ },
+ {
+  "text": "train",
+  "start": 3.722,
+  "end": 4.097
+ },
+ {
+  "text": "is",
+  "start": 4.109,
+  "end": 4.256
+ },
+ {
+  "text": "a",
+  "start": 4.268,
+  "end": 4.336
+ },
+ {
+  "text": "long",
+  "start": 4.347,
+  "end": 4.654
+ },
+ {
+  "text": "chain",
+  "start": 4.665,
+  "end": 4.961
+ },
+ {
+  "text": "of",
+  "start": 4.972,
+  "end": 5.075
+ },
+ {
+  "text": "coaches",
+  "start": 5.086,
+  "end": 5.631
+ },
+ {
+  "text": "A",
+  "start": 5.7,
+  "end": 5.77
+ },
+ {
+  "text": "chain",
+  "start": 5.782,
+  "end": 6.111
+ },
+ {
+  "text": "can",
+  "start": 6.123,
+  "end": 6.316
+ },
+ {
+  "text": "break",
+  "start": 6.327,
+  "end": 6.77
+ },
+ {
+  "text": "If",
+  "start": 6.8,
+  "end": 6.925
+ },
+ {
+  "text": "a",
+  "start": 6.936,
+  "end": 6.97
+ },
+ {
+  "text": "train",
+  "start": 6.982,
+  "end": 7.334
+ },
+ {
+  "text": "comes",
+  "start": 7.345,
+  "end": 7.561
+ },
+ {
+  "text": "apart",
+  "start": 7.573,
+  "end": 8.03
+ },
+ {
+  "text": "the",
+  "start": 8.04,
+  "end": 8.12
+ },
+ {
+  "text": "engine",
+  "start": 8.131,
+  "end": 8.609
+ },
+ {
+  "text": "and",
+  "start": 8.62,
+  "end": 8.734
+ },
+ {
+  "text": "the",
+  "start": 8.745,
+  "end": 8.813
+ },
+ {
+  "text": "front",
+  "start": 8.825,
+  "end": 9.097
+ },
+ {
+  "text": "half",
+  "start": 9.109,
+  "end": 9.381
+ },
+ {
+  "text": "roll",
+  "start": 9.393,
+  "end": 9.609
+ },
+ {
+  "text": "on",
+  "start": 9.62,
+  "end": 9.915
+ },
+ {
+  "text": "So",
+  "start": 10.004,
+  "end": 10.163
+ },
+ {
+  "text": "station",
+  "start": 10.174,
+  "end": 10.572
+ },
+ {
+  "text": "staff",
+  "start": 10.583,
+  "end": 10.936
+ },
+ {
+  "text": "watch",
+  "start": 10.947,
+  "end": 11.265
+ },
+ {
+  "text": "every",
+  "start": 11.288,
+  "end": 11.527
+ },
+ {
+  "text": "train",
+  "start": 11.538,
+  "end": 11.856
+ },
+ {
+  "text": "go",
+  "start": 11.867,
+  "end": 12.027
+ },
+ {
+  "text": "by",
+  "start": 12.038,
+  "end": 12.436
+ },
+ {
+  "text": "looking",
+  "start": 12.501,
+  "end": 12.83
+ },
+ {
+  "text": "for",
+  "start": 12.842,
+  "end": 12.967
+ },
+ {
+  "text": "the",
+  "start": 12.978,
+  "end": 13.035
+ },
+ {
+  "text": "end",
+  "start": 13.046,
+  "end": 13.432
+ },
+ {
+  "text": "The",
+  "start": 13.5,
+  "end": 13.557
+ },
+ {
+  "text": "X",
+  "start": 13.568,
+  "end": 13.807
+ },
+ {
+  "text": "says",
+  "start": 13.818,
+  "end": 14.239
+ },
+ {
+  "text": "this",
+  "start": 14.31,
+  "end": 14.507
+ },
+ {
+  "text": "is",
+  "start": 14.519,
+  "end": 14.621
+ },
+ {
+  "text": "the",
+  "start": 14.632,
+  "end": 14.735
+ },
+ {
+  "text": "last",
+  "start": 14.746,
+  "end": 15.064
+ },
+ {
+  "text": "coach",
+  "start": 15.075,
+  "end": 15.519
+ },
+ {
+  "text": "Nothing",
+  "start": 15.631,
+  "end": 15.983
+ },
+ {
+  "text": "is",
+  "start": 15.995,
+  "end": 16.165
+ },
+ {
+  "text": "missing",
+  "start": 16.176,
+  "end": 16.665
+ },
+ {
+  "text": "At",
+  "start": 16.73,
+  "end": 16.865
+ },
+ {
+  "text": "night",
+  "start": 16.877,
+  "end": 17.25
+ },
+ {
+  "text": "a",
+  "start": 17.262,
+  "end": 17.365
+ },
+ {
+  "text": "red",
+  "start": 17.376,
+  "end": 17.637
+ },
+ {
+  "text": "lamp",
+  "start": 17.649,
+  "end": 17.978
+ },
+ {
+  "text": "at",
+  "start": 17.99,
+  "end": 18.092
+ },
+ {
+  "text": "the",
+  "start": 18.103,
+  "end": 18.171
+ },
+ {
+  "text": "rear",
+  "start": 18.183,
+  "end": 18.49
+ },
+ {
+  "text": "does",
+  "start": 18.501,
+  "end": 18.671
+ },
+ {
+  "text": "the",
+  "start": 18.683,
+  "end": 18.762
+ },
+ {
+  "text": "same",
+  "start": 18.774,
+  "end": 19.024
+ },
+ {
+  "text": "job",
+  "start": 19.035,
+  "end": 19.41
+ },
+ {
+  "text": "Often",
+  "start": 19.449,
+  "end": 19.79
+ },
+ {
+  "text": "a",
+  "start": 19.991,
+  "end": 20.025
+ },
+ {
+  "text": "small",
+  "start": 20.037,
+  "end": 20.366
+ },
+ {
+  "text": "board",
+  "start": 20.378,
+  "end": 20.662
+ },
+ {
+  "text": "marked",
+  "start": 20.673,
+  "end": 20.969
+ },
+ {
+  "text": "LV",
+  "start": 20.98,
+  "end": 21.389
+ },
+ {
+  "text": "for",
+  "start": 21.542,
+  "end": 21.656
+ },
+ {
+  "text": "Last",
+  "start": 21.667,
+  "end": 21.963
+ },
+ {
+  "text": "Vehicle",
+  "start": 21.974,
+  "end": 22.372
+ },
+ {
+  "text": "adds",
+  "start": 22.564,
+  "end": 22.757
+ },
+ {
+  "text": "a",
+  "start": 22.768,
+  "end": 22.825
+ },
+ {
+  "text": "third",
+  "start": 22.836,
+  "end": 23.12
+ },
+ {
+  "text": "sign",
+  "start": 23.132,
+  "end": 23.518
+ },
+ {
+  "text": "If",
+  "start": 23.622,
+  "end": 23.736
+ },
+ {
+  "text": "a",
+  "start": 23.747,
+  "end": 23.781
+ },
+ {
+  "text": "train",
+  "start": 23.793,
+  "end": 24.088
+ },
+ {
+  "text": "passes",
+  "start": 24.1,
+  "end": 24.509
+ },
+ {
+  "text": "without",
+  "start": 24.52,
+  "end": 24.793
+ },
+ {
+  "text": "a",
+  "start": 24.804,
+  "end": 24.85
+ },
+ {
+  "text": "sign",
+  "start": 24.861,
+  "end": 25.35
+ },
+ {
+  "text": "the",
+  "start": 25.42,
+  "end": 25.515
+ },
+ {
+  "text": "next",
+  "start": 25.526,
+  "end": 25.753
+ },
+ {
+  "text": "station",
+  "start": 25.765,
+  "end": 26.128
+ },
+ {
+  "text": "is",
+  "start": 26.14,
+  "end": 26.276
+ },
+ {
+  "text": "told",
+  "start": 26.287,
+  "end": 26.56
+ },
+ {
+  "text": "to",
+  "start": 26.571,
+  "end": 26.64
+ },
+ {
+  "text": "stop",
+  "start": 26.651,
+  "end": 26.98
+ },
+ {
+  "text": "it",
+  "start": 26.992,
+  "end": 27.117
+ },
+ {
+  "text": "and",
+  "start": 27.128,
+  "end": 27.208
+ },
+ {
+  "text": "check",
+  "start": 27.219,
+  "end": 27.662
+ },
+ {
+  "text": "It",
+  "start": 27.67,
+  "end": 27.787
+ },
+ {
+  "text": "may",
+  "start": 27.798,
+  "end": 27.946
+ },
+ {
+  "text": "have",
+  "start": 27.957,
+  "end": 28.082
+ },
+ {
+  "text": "split",
+  "start": 28.094,
+  "end": 28.56
+ },
+ {
+  "text": "So",
+  "start": 28.584,
+  "end": 28.731
+ },
+ {
+  "text": "that",
+  "start": 28.743,
+  "end": 29.004
+ },
+ {
+  "text": "X",
+  "start": 29.027,
+  "end": 29.322
+ },
+ {
+  "text": "is",
+  "start": 29.334,
+  "end": 29.481
+ },
+ {
+  "text": "not",
+  "start": 29.493,
+  "end": 29.754
+ },
+ {
+  "text": "decoration",
+  "start": 29.765,
+  "end": 30.493
+ },
+ {
+  "text": "It",
+  "start": 30.56,
+  "end": 30.668
+ },
+ {
+  "text": "is",
+  "start": 30.68,
+  "end": 30.793
+ },
+ {
+  "text": "the",
+  "start": 30.805,
+  "end": 30.884
+ },
+ {
+  "text": "train",
+  "start": 30.895,
+  "end": 31.259
+ },
+ {
+  "text": "saying",
+  "start": 31.27,
+  "end": 31.68
+ },
+ {
+  "text": "I",
+  "start": 31.842,
+  "end": 31.99
+ },
+ {
+  "text": "am",
+  "start": 32.001,
+  "end": 32.115
+ },
+ {
+  "text": "whole",
+  "start": 32.126,
+  "end": 32.524
+ },
+ {
+  "text": "Save",
+  "start": 32.621,
+  "end": 32.94
+ },
+ {
+  "text": "this",
+  "start": 32.951,
+  "end": 33.224
+ },
+ {
+  "text": "for",
+  "start": 33.235,
+  "end": 33.383
+ },
+ {
+  "text": "your",
+  "start": 33.394,
+  "end": 33.519
+ },
+ {
+  "text": "next",
+  "start": 33.53,
+  "end": 33.815
+ },
+ {
+  "text": "journey",
+  "start": 33.826,
+  "end": 34.246
+ },
+ {
+  "text": "Watch",
+  "start": 34.367,
+  "end": 34.64
+ },
+ {
+  "text": "the",
+  "start": 34.651,
+  "end": 34.731
+ },
+ {
+  "text": "last",
+  "start": 34.742,
+  "end": 35.049
+ },
+ {
+  "text": "coach",
+  "start": 35.06,
+  "end": 35.31
+ },
+ {
+  "text": "pass",
+  "start": 35.322,
+  "end": 35.663
+ },
+ {
+  "text": "and",
+  "start": 35.685,
+  "end": 35.845
+ },
+ {
+  "text": "look",
+  "start": 35.856,
+  "end": 36.026
+ },
+ {
+  "text": "for",
+  "start": 36.038,
+  "end": 36.231
+ },
+ {
+  "text": "it",
+  "start": 36.242,
+  "end": 36.447
+ }
+]

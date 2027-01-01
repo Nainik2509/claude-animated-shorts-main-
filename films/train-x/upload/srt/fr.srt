@@ -1,0 +1,40 @@
+1
+00:00:00,080 --> 00:00:03,640
+Ce X sur le dernier wagon de la plupart des trains indiens est un contrôle de sécurité.
+
+2
+00:00:03,640 --> 00:00:06,800
+Un train est une longue chaîne de wagons. Une chaîne peut se rompre.
+
+3
+00:00:06,800 --> 00:00:10,004
+Si un train se disloque, la locomotive et la moitié avant continuent.
+
+4
+00:00:10,004 --> 00:00:13,500
+Alors le personnel de la gare regarde passer chaque train, en cherchant la fin.
+
+5
+00:00:13,500 --> 00:00:16,730
+Le X dit : c'est le dernier wagon. Rien ne manque.
+
+6
+00:00:16,730 --> 00:00:19,449
+La nuit, un feu rouge à l'arrière fait le même travail.
+
+7
+00:00:19,449 --> 00:00:23,622
+Souvent, un petit panneau marqué LV, pour « dernier véhicule », ajoute un troisième signe.
+
+8
+00:00:23,622 --> 00:00:28,584
+Si un train passe sans signe, la gare suivante est prévenue de l'arrêter et de vérifier. Il s'est peut-être scindé.
+
+9
+00:00:28,584 --> 00:00:32,621
+Ce X n'est donc pas une décoration. C'est le train qui dit : je suis entier.
+
+10
+00:00:32,621 --> 00:00:36,447
+Enregistrez ceci pour votre prochain voyage. Regardez passer le dernier wagon et cherchez-le.
+

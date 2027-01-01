@@ -1,0 +1,467 @@
+[
+ {
+  "text": "A",
+  "start": 0.08,
+  "end": 0.159
+ },
+ {
+  "text": "wave",
+  "start": 0.17,
+  "end": 0.455
+ },
+ {
+  "text": "of",
+  "start": 0.466,
+  "end": 0.545
+ },
+ {
+  "text": "syrup",
+  "start": 0.557,
+  "end": 1.0
+ },
+ {
+  "text": "once",
+  "start": 1.011,
+  "end": 1.364
+ },
+ {
+  "text": "flooded",
+  "start": 1.375,
+  "end": 1.716
+ },
+ {
+  "text": "Boston",
+  "start": 1.727,
+  "end": 2.261
+ },
+ {
+  "text": "Molasses",
+  "start": 2.382,
+  "end": 2.894
+ },
+ {
+  "text": "crawls",
+  "start": 2.905,
+  "end": 3.269
+ },
+ {
+  "text": "off",
+  "start": 3.28,
+  "end": 3.462
+ },
+ {
+  "text": "a",
+  "start": 3.473,
+  "end": 3.519
+ },
+ {
+  "text": "spoon",
+  "start": 3.53,
+  "end": 4.041
+ },
+ {
+  "text": "How",
+  "start": 4.152,
+  "end": 4.277
+ },
+ {
+  "text": "could",
+  "start": 4.289,
+  "end": 4.425
+ },
+ {
+  "text": "it",
+  "start": 4.436,
+  "end": 4.561
+ },
+ {
+  "text": "kill",
+  "start": 4.573,
+  "end": 4.959
+ },
+ {
+  "text": "In",
+  "start": 5.031,
+  "end": 5.156
+ },
+ {
+  "text": "January 1919",
+  "start": 5.167,
+  "end": 6.474
+ },
+ {
+  "text": "a",
+  "start": 6.595,
+  "end": 6.697
+ },
+ {
+  "text": "giant",
+  "start": 6.708,
+  "end": 7.072
+ },
+ {
+  "text": "tank",
+  "start": 7.083,
+  "end": 7.39
+ },
+ {
+  "text": "held",
+  "start": 7.401,
+  "end": 7.674
+ },
+ {
+  "text": "over",
+  "start": 7.685,
+  "end": 7.924
+ },
+ {
+  "text": "two",
+  "start": 7.935,
+  "end": 8.151
+ },
+ {
+  "text": "million",
+  "start": 8.163,
+  "end": 8.47
+ },
+ {
+  "text": "gallons",
+  "start": 8.481,
+  "end": 9.004
+ },
+ {
+  "text": "Its",
+  "start": 9.07,
+  "end": 9.201
+ },
+ {
+  "text": "steel",
+  "start": 9.212,
+  "end": 9.507
+ },
+ {
+  "text": "walls",
+  "start": 9.519,
+  "end": 9.894
+ },
+ {
+  "text": "were",
+  "start": 9.905,
+  "end": 10.03
+ },
+ {
+  "text": "far",
+  "start": 10.042,
+  "end": 10.314
+ },
+ {
+  "text": "too",
+  "start": 10.326,
+  "end": 10.496
+ },
+ {
+  "text": "thin",
+  "start": 10.508,
+  "end": 10.883
+ },
+ {
+  "text": "Gas",
+  "start": 10.993,
+  "end": 11.311
+ },
+ {
+  "text": "from",
+  "start": 11.322,
+  "end": 11.538
+ },
+ {
+  "text": "fermentation",
+  "start": 11.55,
+  "end": 12.265
+ },
+ {
+  "text": "likely",
+  "start": 12.277,
+  "end": 12.72
+ },
+ {
+  "text": "added",
+  "start": 12.731,
+  "end": 13.027
+ },
+ {
+  "text": "more",
+  "start": 13.038,
+  "end": 13.231
+ },
+ {
+  "text": "pressure",
+  "start": 13.243,
+  "end": 13.731
+ },
+ {
+  "text": "Then",
+  "start": 13.834,
+  "end": 14.05
+ },
+ {
+  "text": "the",
+  "start": 14.061,
+  "end": 14.14
+ },
+ {
+  "text": "tank",
+  "start": 14.152,
+  "end": 14.504
+ },
+ {
+  "text": "burst",
+  "start": 14.515,
+  "end": 14.993
+ },
+ {
+  "text": "The",
+  "start": 15.075,
+  "end": 15.155
+ },
+ {
+  "text": "wave",
+  "start": 15.166,
+  "end": 15.484
+ },
+ {
+  "text": "raced",
+  "start": 15.495,
+  "end": 15.836
+ },
+ {
+  "text": "through",
+  "start": 15.848,
+  "end": 16.03
+ },
+ {
+  "text": "the",
+  "start": 16.041,
+  "end": 16.12
+ },
+ {
+  "text": "streets",
+  "start": 16.132,
+  "end": 16.62
+ },
+ {
+  "text": "at",
+  "start": 16.643,
+  "end": 16.757
+ },
+ {
+  "text": "about",
+  "start": 16.768,
+  "end": 17.052
+ },
+ {
+  "text": "thirty-five",
+  "start": 17.064,
+  "end": 17.575
+ },
+ {
+  "text": "miles",
+  "start": 17.586,
+  "end": 17.916
+ },
+ {
+  "text": "an",
+  "start": 17.927,
+  "end": 18.03
+ },
+ {
+  "text": "hour",
+  "start": 18.041,
+  "end": 18.439
+ },
+ {
+  "text": "In",
+  "start": 18.522,
+  "end": 18.602
+ },
+ {
+  "text": "the",
+  "start": 18.613,
+  "end": 18.704
+ },
+ {
+  "text": "winter",
+  "start": 18.715,
+  "end": 19.068
+ },
+ {
+  "text": "air",
+  "start": 19.079,
+  "end": 19.318
+ },
+ {
+  "text": "it",
+  "start": 19.329,
+  "end": 19.443
+ },
+ {
+  "text": "thickened",
+  "start": 19.454,
+  "end": 19.931
+ },
+ {
+  "text": "and",
+  "start": 19.954,
+  "end": 20.102
+ },
+ {
+  "text": "trapped",
+  "start": 20.113,
+  "end": 20.477
+ },
+ {
+  "text": "people",
+  "start": 20.488,
+  "end": 20.909
+ },
+ {
+  "text": "Twenty-one",
+  "start": 21.01,
+  "end": 21.498
+ },
+ {
+  "text": "people",
+  "start": 21.51,
+  "end": 21.816
+ },
+ {
+  "text": "died",
+  "start": 21.828,
+  "end": 22.294
+ },
+ {
+  "text": "Courts",
+  "start": 22.385,
+  "end": 22.691
+ },
+ {
+  "text": "found",
+  "start": 22.703,
+  "end": 22.998
+ },
+ {
+  "text": "the",
+  "start": 23.01,
+  "end": 23.055
+ },
+ {
+  "text": "owners",
+  "start": 23.066,
+  "end": 23.43
+ },
+ {
+  "text": "liable",
+  "start": 23.441,
+  "end": 23.941
+ },
+ {
+  "text": "not",
+  "start": 23.964,
+  "end": 24.248
+ },
+ {
+  "text": "saboteurs",
+  "start": 24.26,
+  "end": 24.964
+ },
+ {
+  "text": "Slow",
+  "start": 25.056,
+  "end": 25.42
+ },
+ {
+  "text": "only",
+  "start": 25.431,
+  "end": 25.704
+ },
+ {
+  "text": "means",
+  "start": 25.715,
+  "end": 25.965
+ },
+ {
+  "text": "safe",
+  "start": 25.977,
+  "end": 26.352
+ },
+ {
+  "text": "while",
+  "start": 26.363,
+  "end": 26.568
+ },
+ {
+  "text": "it",
+  "start": 26.579,
+  "end": 26.659
+ },
+ {
+  "text": "stays",
+  "start": 26.67,
+  "end": 27.022
+ },
+ {
+  "text": "in",
+  "start": 27.034,
+  "end": 27.113
+ },
+ {
+  "text": "the",
+  "start": 27.125,
+  "end": 27.193
+ },
+ {
+  "text": "jar",
+  "start": 27.204,
+  "end": 27.625
+ },
+ {
+  "text": "Comment",
+  "start": 27.728,
+  "end": 28.194
+ },
+ {
+  "text": "what",
+  "start": 28.205,
+  "end": 28.376
+ },
+ {
+  "text": "you",
+  "start": 28.387,
+  "end": 28.501
+ },
+ {
+  "text": "think",
+  "start": 28.512,
+  "end": 28.751
+ },
+ {
+  "text": "should",
+  "start": 28.762,
+  "end": 28.944
+ },
+ {
+  "text": "have",
+  "start": 28.955,
+  "end": 29.103
+ },
+ {
+  "text": "warned",
+  "start": 29.115,
+  "end": 29.433
+ },
+ {
+  "text": "them",
+  "start": 29.444,
+  "end": 29.74
+ }
+]

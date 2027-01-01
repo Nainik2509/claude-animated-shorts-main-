@@ -1,0 +1,367 @@
+[
+ {
+  "t": 0.0,
+  "id": "2478",
+  "db": -8,
+  "why": "jet drifts, engines dead"
+ },
+ {
+  "t": 0.12,
+  "id": "2531",
+  "db": -10,
+  "why": "FUEL EMPTY board blinks"
+ },
+ {
+  "t": 0.77,
+  "id": "3113",
+  "db": -9,
+  "why": "both engines die"
+ },
+ {
+  "t": 2.57,
+  "id": "0648",
+  "db": -8,
+  "why": "FLIGHT 143 board pops"
+ },
+ {
+  "t": 4.37,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: low up at the nose"
+ },
+ {
+  "t": 4.45,
+  "id": "0648",
+  "db": -8,
+  "why": "BRAND-NEW 767 board pops"
+ },
+ {
+  "t": 6.63,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the seat board"
+ },
+ {
+  "t": 6.79,
+  "id": "1417",
+  "db": -11,
+  "why": "passenger counter ticks"
+ },
+ {
+  "t": 7.0,
+  "id": "1417",
+  "db": -11,
+  "why": "passenger counter ticks"
+ },
+ {
+  "t": 7.23,
+  "id": "1417",
+  "db": -11,
+  "why": "passenger counter ticks"
+ },
+ {
+  "t": 8.4,
+  "id": "2531",
+  "db": -11,
+  "why": "gauges FAILED alarm"
+ },
+ {
+  "t": 9.55,
+  "id": "1796",
+  "db": -13,
+  "why": "dipstick pulled up"
+ },
+ {
+  "t": 10.03,
+  "id": "0648",
+  "db": -9,
+  "why": "BY HAND board pops"
+ },
+ {
+  "t": 11.02,
+  "id": "0648",
+  "db": -8,
+  "why": "METRIC board pops"
+ },
+ {
+  "t": 12.72,
+  "id": "0648",
+  "db": -8,
+  "why": "1.77 plate pops"
+ },
+ {
+  "t": 13.78,
+  "id": "1796",
+  "db": -10,
+  "why": "plate flips from LB to KG"
+ },
+ {
+  "t": 14.41,
+  "id": "3113",
+  "db": -9,
+  "why": "red KG? stamp slams down"
+ },
+ {
+  "t": 15.61,
+  "id": "0303",
+  "db": -12,
+  "why": "fuel level rises"
+ },
+ {
+  "t": 16.52,
+  "id": "0648",
+  "db": -7,
+  "why": "45% board pops"
+ },
+ {
+  "t": 16.57,
+  "id": "2086",
+  "db": -12,
+  "why": "45% chime"
+ },
+ {
+  "t": 16.9,
+  "id": "0648",
+  "db": -8,
+  "why": "LESS THAN HALF pops"
+ },
+ {
+  "t": 18.84,
+  "id": "1417",
+  "db": -10,
+  "why": "ticks appear"
+ },
+ {
+  "t": 18.91,
+  "id": "3113",
+  "db": -11,
+  "why": "red BOTH ENGINES OUT band slams"
+ },
+ {
+  "t": 19.54,
+  "id": "2086",
+  "db": -12,
+  "why": "big question mark"
+ },
+ {
+  "t": 22.15,
+  "id": "0648",
+  "db": -8,
+  "why": "GLIDER PILOT board pops"
+ },
+ {
+  "t": 22.94,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the long glide"
+ },
+ {
+  "t": 23.04,
+  "id": "2478",
+  "db": -11,
+  "why": "jet glides over the fields"
+ },
+ {
+  "t": 24.36,
+  "id": "1417",
+  "db": -12,
+  "why": "17 MIN counter ticks"
+ },
+ {
+  "t": 24.81,
+  "id": "1417",
+  "db": -12,
+  "why": "17 MIN counter ticks"
+ },
+ {
+  "t": 25.26,
+  "id": "1417",
+  "db": -12,
+  "why": "17 MIN counter ticks"
+ },
+ {
+  "t": 26.71,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the racetrack"
+ },
+ {
+  "t": 27.31,
+  "id": "fs-339700",
+  "db": -9,
+  "why": "first car passes"
+ },
+ {
+  "t": 28.04,
+  "id": "0648",
+  "db": -8,
+  "why": "RACE TODAY gantry pops"
+ },
+ {
+  "t": 28.14,
+  "id": "2363",
+  "db": -15,
+  "why": "crowd cheers"
+ },
+ {
+  "t": 28.76,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: cars rush the lens"
+ },
+ {
+  "t": 29.06,
+  "id": "fs-152660",
+  "db": -9,
+  "why": "cars roar past"
+ },
+ {
+  "t": 29.78,
+  "id": "2478",
+  "db": -8,
+  "why": "jet passes high and fast"
+ },
+ {
+  "t": 30.37,
+  "id": "0648",
+  "db": -8,
+  "why": "TOO HIGH board pops"
+ },
+ {
+  "t": 30.74,
+  "id": "0648",
+  "db": -8,
+  "why": "TOO FAST board pops"
+ },
+ {
+  "t": 31.53,
+  "id": "0648",
+  "db": -8,
+  "why": "THE SLIP board pops"
+ },
+ {
+  "t": 32.61,
+  "id": "1796",
+  "db": -10,
+  "why": "slid it down"
+ },
+ {
+  "t": 33.4,
+  "id": "2338",
+  "db": -5,
+  "why": "touchdown thud"
+ },
+ {
+  "t": 33.46,
+  "id": "3113",
+  "db": -9,
+  "why": "nose gear collapses"
+ },
+ {
+  "t": 33.5,
+  "id": "0952",
+  "db": -9,
+  "why": "nose scrapes, sparks"
+ },
+ {
+  "t": 33.46,
+  "id": "0648",
+  "db": -9,
+  "why": "NOSE GEAR board pops"
+ },
+ {
+  "t": 33.94,
+  "id": "1588",
+  "db": -7,
+  "why": "gear snaps"
+ },
+ {
+  "t": 34.62,
+  "id": "2363",
+  "db": -9,
+  "why": "everyone cheers"
+ },
+ {
+  "t": 34.67,
+  "id": "0648",
+  "db": -7,
+  "why": "ALL 69 SAFE board pops"
+ },
+ {
+  "t": 35.77,
+  "id": "0648",
+  "db": -7,
+  "why": "1 WRONG UNIT board pops"
+ },
+ {
+  "t": 37.32,
+  "id": "0648",
+  "db": -7,
+  "why": "69 LIVES board pops"
+ },
+ {
+  "t": 39.11,
+  "id": "0648",
+  "db": -8,
+  "why": "KILOS? pops"
+ },
+ {
+  "t": 39.67,
+  "id": "0648",
+  "db": -8,
+  "why": "POUNDS? pops"
+ },
+ {
+  "t": 40.29,
+  "id": "0648",
+  "db": -8,
+  "why": "1 KG = 2.2 LB board pops"
+ },
+ {
+  "t": 40.79,
+  "id": "0648",
+  "db": -7,
+  "why": "SAVE board pops"
+ },
+ {
+  "t": 40.84,
+  "id": "2086",
+  "db": -10,
+  "why": "save chime"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -6,
+  "why": "air at 41,000 ft",
+  "bed": true
+ },
+ {
+  "t": 22.94,
+  "id": "0904",
+  "db": -8,
+  "why": "air over the fields",
+  "bed": true
+ },
+ {
+  "t": 19.98,
+  "id": "0935",
+  "db": -8,
+  "why": "birds at the glider field",
+  "bed": true
+ },
+ {
+  "t": 18.72,
+  "id": "3115",
+  "db": -12,
+  "why": "ominous low rumble under the checklist",
+  "bed": true
+ },
+ {
+  "t": 35.22,
+  "id": "0935",
+  "db": -9,
+  "why": "birds after the landing",
+  "bed": true
+ }
+]

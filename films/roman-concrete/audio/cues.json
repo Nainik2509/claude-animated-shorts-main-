@@ -1,0 +1,166 @@
+[
+ {
+  "t": 0.0,
+  "id": "1796",
+  "db": -6,
+  "why": "push in on the cracked wall"
+ },
+ {
+  "t": 0.4,
+  "id": "0303",
+  "db": -10,
+  "why": "crack closes"
+ },
+ {
+  "t": 2.39,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the Pantheon"
+ },
+ {
+  "t": 3.31,
+  "id": "0648",
+  "db": -8,
+  "why": "years counter pops"
+ },
+ {
+  "t": 5.99,
+  "id": "1798",
+  "db": -9,
+  "why": "cut inside the concrete"
+ },
+ {
+  "t": 8.33,
+  "id": "0648",
+  "db": -7,
+  "why": "WHITE LUMPS pops"
+ },
+ {
+  "t": 9.13,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the doubter"
+ },
+ {
+  "t": 10.82,
+  "id": "0648",
+  "db": -6,
+  "why": "SLOPPY MIXING pops"
+ },
+ {
+  "t": 11.79,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the hot mix"
+ },
+ {
+  "t": 14.08,
+  "id": "0648",
+  "db": -9,
+  "why": "QUICKLIME pops"
+ },
+ {
+  "t": 14.51,
+  "id": "2086",
+  "db": -9,
+  "why": "HOT MIX chime"
+ },
+ {
+  "t": 14.89,
+  "id": "1798",
+  "db": -9,
+  "why": "zoom on one lump"
+ },
+ {
+  "t": 17.25,
+  "id": "1798",
+  "db": -10,
+  "why": "cut to the crack"
+ },
+ {
+  "t": 17.65,
+  "id": "1588",
+  "db": -8,
+  "why": "crack runs"
+ },
+ {
+  "t": 19.22,
+  "id": "1417",
+  "db": -8,
+  "why": "crack reaches the lump"
+ },
+ {
+  "t": 19.72,
+  "id": "1798",
+  "db": -11,
+  "why": "rain starts"
+ },
+ {
+  "t": 21.11,
+  "id": "0648",
+  "db": -9,
+  "why": "CALCIUM pops"
+ },
+ {
+  "t": 21.69,
+  "id": "0303",
+  "db": -10,
+  "why": "crystals grow"
+ },
+ {
+  "t": 22.82,
+  "id": "2086",
+  "db": -8,
+  "why": "FILLED chime"
+ },
+ {
+  "t": 23.71,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the two samples"
+ },
+ {
+  "t": 24.95,
+  "id": "2086",
+  "db": -9,
+  "why": "leak stops: chime"
+ },
+ {
+  "t": 26.34,
+  "id": "1798",
+  "db": -9,
+  "why": "back to the lumps"
+ },
+ {
+  "t": 27.23,
+  "id": "0648",
+  "db": -6,
+  "why": "REPAIR KIT pops"
+ },
+ {
+  "t": 27.97,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the host"
+ },
+ {
+  "t": 30.72,
+  "id": "0648",
+  "db": -7,
+  "why": "SUBSCRIBE pops"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -8,
+  "why": "outdoor air",
+  "bed": true
+ },
+ {
+  "t": 19.72,
+  "id": "1519",
+  "db": -10,
+  "why": "water on stone",
+  "bed": true
+ }
+]

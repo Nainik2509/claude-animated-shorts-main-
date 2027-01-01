@@ -1,0 +1,300 @@
+[
+ {
+  "t": 0.12,
+  "id": "0648",
+  "db": -8,
+  "why": "WHY THE X? board pops"
+ },
+ {
+  "t": 0.2,
+  "id": "0277",
+  "db": -11,
+  "why": "train horn at the platform"
+ },
+ {
+  "t": 0.6,
+  "id": "0900",
+  "db": -13,
+  "why": "train pulls away"
+ },
+ {
+  "t": 2.78,
+  "id": "0648",
+  "db": -8,
+  "why": "SAFETY CHECK board pops"
+ },
+ {
+  "t": 3.99,
+  "id": "2359",
+  "db": -13,
+  "why": "link lights up (chain pulse)"
+ },
+ {
+  "t": 5.44,
+  "id": "2359",
+  "db": -13,
+  "why": "link lights up (chain pulse)"
+ },
+ {
+  "t": 5.7,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: close on the link"
+ },
+ {
+  "t": 6.32,
+  "id": "1588",
+  "db": -6,
+  "why": "the link snaps"
+ },
+ {
+  "t": 6.32,
+  "id": "0952",
+  "db": -10,
+  "why": "sparks fly from the snap"
+ },
+ {
+  "t": 7.35,
+  "id": "2358",
+  "db": -9,
+  "why": "coupling clanks free; front half pulls away"
+ },
+ {
+  "t": 7.7,
+  "id": "0900",
+  "db": -12,
+  "why": "front half rolls away"
+ },
+ {
+  "t": 10.0,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: staff watch the train"
+ },
+ {
+  "t": 10.05,
+  "id": "0120",
+  "db": -10,
+  "why": "whole train passes the station master"
+ },
+ {
+  "t": 13.5,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: rear of the last coach"
+ },
+ {
+  "t": 13.6,
+  "id": "2086",
+  "db": -10,
+  "why": "the X lights up"
+ },
+ {
+  "t": 14.77,
+  "id": "0648",
+  "db": -8,
+  "why": "LAST COACH board pops"
+ },
+ {
+  "t": 15.65,
+  "id": "0648",
+  "db": -8,
+  "why": "NOTHING MISSING board pops"
+ },
+ {
+  "t": 16.73,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: night, the train pulls away"
+ },
+ {
+  "t": 16.93,
+  "id": "0277",
+  "db": -14,
+  "why": "distant night horn"
+ },
+ {
+  "t": 17.4,
+  "id": "0648",
+  "db": -8,
+  "why": "RED LAMP board pops"
+ },
+ {
+  "t": 18.15,
+  "id": "1417",
+  "db": -14,
+  "why": "red lamp blinks"
+ },
+ {
+  "t": 19.3,
+  "id": "1417",
+  "db": -14,
+  "why": "red lamp blinks"
+ },
+ {
+  "t": 19.45,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: the small LV board"
+ },
+ {
+  "t": 21.69,
+  "id": "0648",
+  "db": -8,
+  "why": "LAST VEHICLE board pops"
+ },
+ {
+  "t": 22.66,
+  "id": "0648",
+  "db": -10,
+  "why": "sign number 1 pops"
+ },
+ {
+  "t": 23.62,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: a train passes without a sign"
+ },
+ {
+  "t": 23.87,
+  "id": "2531",
+  "db": -11,
+  "why": "station alarm bell"
+ },
+ {
+  "t": 24.54,
+  "id": "0648",
+  "db": -8,
+  "why": "NO SIGN! board pops"
+ },
+ {
+  "t": 25.57,
+  "id": "0277",
+  "db": -9,
+  "why": "train horn as it brakes"
+ },
+ {
+  "t": 26.67,
+  "id": "0648",
+  "db": -8,
+  "why": "STOP board pops"
+ },
+ {
+  "t": 27.24,
+  "id": "0648",
+  "db": -8,
+  "why": "CHECK board pops"
+ },
+ {
+  "t": 27.52,
+  "id": "2358",
+  "db": -9,
+  "why": "train stops, couplings clank"
+ },
+ {
+  "t": 27.79,
+  "id": "0648",
+  "db": -8,
+  "why": "MAY HAVE SPLIT? board pops"
+ },
+ {
+  "t": 28.68,
+  "id": "2086",
+  "db": -10,
+  "why": "the X lights up again"
+ },
+ {
+  "t": 29.51,
+  "id": "0648",
+  "db": -8,
+  "why": "NOT DECORATION board pops"
+ },
+ {
+  "t": 30.56,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: the whole train rolls on"
+ },
+ {
+  "t": 30.86,
+  "id": "0900",
+  "db": -13,
+  "why": "whole train rolls away"
+ },
+ {
+  "t": 31.86,
+  "id": "0648",
+  "db": -8,
+  "why": "I AM WHOLE board pops"
+ },
+ {
+  "t": 31.94,
+  "id": "2086",
+  "db": -10,
+  "why": "I am whole chime"
+ },
+ {
+  "t": 32.62,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: station master beams"
+ },
+ {
+  "t": 32.72,
+  "id": "0120",
+  "db": -11,
+  "why": "last train passes behind the station master"
+ },
+ {
+  "t": 32.92,
+  "id": "0648",
+  "db": -7,
+  "why": "SAVE board pops"
+ },
+ {
+  "t": 32.97,
+  "id": "2086",
+  "db": -11,
+  "why": "save chime"
+ },
+ {
+  "t": 34.37,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: rear view, the X glows"
+ },
+ {
+  "t": 34.57,
+  "id": "0277",
+  "db": -10,
+  "why": "train horn as the last coach pulls away"
+ },
+ {
+  "t": 0,
+  "id": "0935",
+  "db": -7,
+  "why": "birds at the station",
+  "bed": true
+ },
+ {
+  "t": 16.73,
+  "id": "0904",
+  "db": -9,
+  "why": "night air",
+  "bed": true
+ },
+ {
+  "t": 23.62,
+  "id": "0935",
+  "db": -9,
+  "why": "birds after the alarm",
+  "bed": true
+ },
+ {
+  "t": 27.67,
+  "id": "3115",
+  "db": -11,
+  "why": "ominous low rumble: it may have split",
+  "bed": true
+ }
+]

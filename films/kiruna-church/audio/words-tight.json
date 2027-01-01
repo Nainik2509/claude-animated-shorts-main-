@@ -1,0 +1,572 @@
+[
+ {
+  "text": "A",
+  "start": 0.05,
+  "end": 0.147
+ },
+ {
+  "text": "672-tonne",
+  "start": 0.158,
+  "end": 1.332
+ },
+ {
+  "text": "church",
+  "start": 1.343,
+  "end": 1.742
+ },
+ {
+  "text": "just",
+  "start": 1.753,
+  "end": 2.022
+ },
+ {
+  "text": "drove",
+  "start": 2.033,
+  "end": 2.334
+ },
+ {
+  "text": "down",
+  "start": 2.345,
+  "end": 2.55
+ },
+ {
+  "text": "the",
+  "start": 2.561,
+  "end": 2.615
+ },
+ {
+  "text": "road",
+  "start": 2.625,
+  "end": 3.024
+ },
+ {
+  "text": "This",
+  "start": 3.112,
+  "end": 3.241
+ },
+ {
+  "text": "is",
+  "start": 3.252,
+  "end": 3.36
+ },
+ {
+  "text": "Kiruna",
+  "start": 3.371,
+  "end": 3.834
+ },
+ {
+  "text": "Sweden",
+  "start": 4.02,
+  "end": 4.495
+ },
+ {
+  "text": "beside",
+  "start": 4.633,
+  "end": 4.989
+ },
+ {
+  "text": "a",
+  "start": 5.0,
+  "end": 5.054
+ },
+ {
+  "text": "giant",
+  "start": 5.064,
+  "end": 5.452
+ },
+ {
+  "text": "iron",
+  "start": 5.463,
+  "end": 5.7
+ },
+ {
+  "text": "mine",
+  "start": 5.711,
+  "end": 6.056
+ },
+ {
+  "text": "Mining",
+  "start": 6.18,
+  "end": 6.536
+ },
+ {
+  "text": "has",
+  "start": 6.547,
+  "end": 6.73
+ },
+ {
+  "text": "weakened",
+  "start": 6.741,
+  "end": 7.118
+ },
+ {
+  "text": "the",
+  "start": 7.129,
+  "end": 7.193
+ },
+ {
+  "text": "ground",
+  "start": 7.204,
+  "end": 7.624
+ },
+ {
+  "text": "beneath",
+  "start": 7.635,
+  "end": 7.926
+ },
+ {
+  "text": "the",
+  "start": 7.937,
+  "end": 8.002
+ },
+ {
+  "text": "town",
+  "start": 8.012,
+  "end": 8.422
+ },
+ {
+  "text": "So",
+  "start": 8.537,
+  "end": 8.752
+ },
+ {
+  "text": "in 2004",
+  "start": 8.763,
+  "end": 9.657
+ },
+ {
+  "text": "a",
+  "start": 9.845,
+  "end": 9.878
+ },
+ {
+  "text": "plan",
+  "start": 9.888,
+  "end": 10.179
+ },
+ {
+  "text": "was",
+  "start": 10.19,
+  "end": 10.298
+ },
+ {
+  "text": "announced",
+  "start": 10.309,
+  "end": 10.772
+ },
+ {
+  "text": "move",
+  "start": 10.889,
+  "end": 11.147
+ },
+ {
+  "text": "the",
+  "start": 11.158,
+  "end": 11.223
+ },
+ {
+  "text": "centre",
+  "start": 11.233,
+  "end": 11.643
+ },
+ {
+  "text": "about",
+  "start": 11.654,
+  "end": 11.901
+ },
+ {
+  "text": "three",
+  "start": 11.912,
+  "end": 12.171
+ },
+ {
+  "text": "kilometres",
+  "start": 12.182,
+  "end": 12.71
+ },
+ {
+  "text": "east",
+  "start": 12.72,
+  "end": 13.065
+ },
+ {
+  "text": "Houses",
+  "start": 13.18,
+  "end": 13.59
+ },
+ {
+  "text": "can",
+  "start": 13.6,
+  "end": 13.762
+ },
+ {
+  "text": "be",
+  "start": 13.773,
+  "end": 13.913
+ },
+ {
+  "text": "rebuilt",
+  "start": 13.924,
+  "end": 14.473
+ },
+ {
+  "text": "A",
+  "start": 14.54,
+  "end": 14.63
+ },
+ {
+  "text": "protected",
+  "start": 14.64,
+  "end": 15.104
+ },
+ {
+  "text": "wooden",
+  "start": 15.114,
+  "end": 15.352
+ },
+ {
+  "text": "church",
+  "start": 15.362,
+  "end": 15.718
+ },
+ {
+  "text": "from 1912",
+  "start": 15.729,
+  "end": 16.699
+ },
+ {
+  "text": "is",
+  "start": 16.72,
+  "end": 16.849
+ },
+ {
+  "text": "harder",
+  "start": 16.86,
+  "end": 17.205
+ },
+ {
+  "text": "to",
+  "start": 17.216,
+  "end": 17.324
+ },
+ {
+  "text": "replace",
+  "start": 17.334,
+  "end": 17.895
+ },
+ {
+  "text": "So",
+  "start": 17.972,
+  "end": 18.101
+ },
+ {
+  "text": "they",
+  "start": 18.112,
+  "end": 18.241
+ },
+ {
+  "text": "did",
+  "start": 18.252,
+  "end": 18.403
+ },
+ {
+  "text": "not",
+  "start": 18.414,
+  "end": 18.651
+ },
+ {
+  "text": "take",
+  "start": 18.662,
+  "end": 18.856
+ },
+ {
+  "text": "it",
+  "start": 18.866,
+  "end": 18.931
+ },
+ {
+  "text": "apart",
+  "start": 18.942,
+  "end": 19.38
+ },
+ {
+  "text": "They",
+  "start": 19.41,
+  "end": 19.518
+ },
+ {
+  "text": "lifted",
+  "start": 19.528,
+  "end": 19.884
+ },
+ {
+  "text": "the",
+  "start": 19.895,
+  "end": 19.949
+ },
+ {
+  "text": "whole",
+  "start": 19.959,
+  "end": 20.229
+ },
+ {
+  "text": "building",
+  "start": 20.24,
+  "end": 20.606
+ },
+ {
+  "text": "onto",
+  "start": 20.617,
+  "end": 20.854
+ },
+ {
+  "text": "steel",
+  "start": 20.865,
+  "end": 21.209
+ },
+ {
+  "text": "beams",
+  "start": 21.22,
+  "end": 21.619
+ },
+ {
+  "text": "and",
+  "start": 21.63,
+  "end": 21.77
+ },
+ {
+  "text": "self-propelled",
+  "start": 21.78,
+  "end": 22.352
+ },
+ {
+  "text": "trailers",
+  "start": 22.362,
+  "end": 22.89
+ },
+ {
+  "text": "Half",
+  "start": 23.005,
+  "end": 23.199
+ },
+ {
+  "text": "a",
+  "start": 23.21,
+  "end": 23.275
+ },
+ {
+  "text": "kilometre",
+  "start": 23.285,
+  "end": 23.781
+ },
+ {
+  "text": "an",
+  "start": 23.792,
+  "end": 23.9
+ },
+ {
+  "text": "hour",
+  "start": 23.91,
+  "end": 24.309
+ },
+ {
+  "text": "Two",
+  "start": 24.423,
+  "end": 24.542
+ },
+ {
+  "text": "days",
+  "start": 24.553,
+  "end": 24.908
+ },
+ {
+  "text": "Five",
+  "start": 25.0,
+  "end": 25.262
+ },
+ {
+  "text": "kilometres",
+  "start": 25.273,
+  "end": 25.995
+ },
+ {
+  "text": "It",
+  "start": 26.06,
+  "end": 26.162
+ },
+ {
+  "text": "arrived",
+  "start": 26.173,
+  "end": 26.604
+ },
+ {
+  "text": "in",
+  "start": 26.615,
+  "end": 26.755
+ },
+ {
+  "text": "one",
+  "start": 26.766,
+  "end": 26.97
+ },
+ {
+  "text": "piece",
+  "start": 26.981,
+  "end": 27.401
+ },
+ {
+  "text": "The",
+  "start": 27.499,
+  "end": 27.553
+ },
+ {
+  "text": "rest",
+  "start": 27.563,
+  "end": 27.833
+ },
+ {
+  "text": "of",
+  "start": 27.843,
+  "end": 27.908
+ },
+ {
+  "text": "the",
+  "start": 27.919,
+  "end": 27.994
+ },
+ {
+  "text": "town",
+  "start": 28.005,
+  "end": 28.361
+ },
+ {
+  "text": "is",
+  "start": 28.371,
+  "end": 28.501
+ },
+ {
+  "text": "still",
+  "start": 28.512,
+  "end": 28.781
+ },
+ {
+  "text": "moving",
+  "start": 28.792,
+  "end": 29.233
+ },
+ {
+  "text": "The",
+  "start": 29.338,
+  "end": 29.403
+ },
+ {
+  "text": "plan",
+  "start": 29.414,
+  "end": 29.694
+ },
+ {
+  "text": "runs",
+  "start": 29.705,
+  "end": 30.039
+ },
+ {
+  "text": "to",
+  "start": 30.05,
+  "end": 30.147
+ },
+ {
+  "text": "around",
+  "start": 30.157,
+  "end": 30.534
+ },
+ {
+  "text": "2035",
+  "start": 30.545,
+  "end": 31.429
+ },
+ {
+  "text": "If",
+  "start": 31.52,
+  "end": 31.637
+ },
+ {
+  "text": "the",
+  "start": 31.648,
+  "end": 31.723
+ },
+ {
+  "text": "ground",
+  "start": 31.734,
+  "end": 32.132
+ },
+ {
+  "text": "under",
+  "start": 32.143,
+  "end": 32.348
+ },
+ {
+  "text": "your",
+  "start": 32.359,
+  "end": 32.477
+ },
+ {
+  "text": "town",
+  "start": 32.488,
+  "end": 32.811
+ },
+ {
+  "text": "was",
+  "start": 32.822,
+  "end": 32.962
+ },
+ {
+  "text": "giving",
+  "start": 32.973,
+  "end": 33.221
+ },
+ {
+  "text": "way",
+  "start": 33.232,
+  "end": 33.544
+ },
+ {
+  "text": "would",
+  "start": 33.566,
+  "end": 33.727
+ },
+ {
+  "text": "you",
+  "start": 33.738,
+  "end": 33.824
+ },
+ {
+  "text": "move",
+  "start": 33.835,
+  "end": 34.223
+ },
+ {
+  "text": "or",
+  "start": 34.245,
+  "end": 34.374
+ },
+ {
+  "text": "stay",
+  "start": 34.385,
+  "end": 34.762
+ },
+ {
+  "text": "Tell",
+  "start": 34.847,
+  "end": 35.02
+ },
+ {
+  "text": "us",
+  "start": 35.031,
+  "end": 35.16
+ },
+ {
+  "text": "why",
+  "start": 35.171,
+  "end": 35.516
+ }
+]
