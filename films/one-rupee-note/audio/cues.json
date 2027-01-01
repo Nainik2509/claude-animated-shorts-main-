@@ -1,0 +1,255 @@
+[
+ {
+  "t": 0.02,
+  "id": "0648",
+  "db": -10,
+  "why": "NOT FROM THE RBI tag appears"
+ },
+ {
+  "t": 0.15,
+  "id": "2086",
+  "db": -13,
+  "why": "the one note glows"
+ },
+ {
+  "t": 2.62,
+  "id": "1796",
+  "db": -9,
+  "why": "the glowing note lifts out of the fan"
+ },
+ {
+  "t": 3.65,
+  "id": "2797",
+  "db": -12,
+  "why": "note unfolds, hand drops away"
+ },
+ {
+  "t": 5.13,
+  "id": "0648",
+  "db": -9,
+  "why": "NO GOVERNOR board pops"
+ },
+ {
+  "t": 5.8,
+  "id": "1417",
+  "db": -13,
+  "why": "signature strip frame lights up"
+ },
+ {
+  "t": 6.5,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the host and two notes"
+ },
+ {
+  "t": 6.6,
+  "id": "0648",
+  "db": -11,
+  "why": "FINANCE SECRETARY label pops"
+ },
+ {
+  "t": 8.54,
+  "id": "1588",
+  "db": -6,
+  "why": "GOVERNMENT OF INDIA stamp lands"
+ },
+ {
+  "t": 9.99,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the bank, crane up"
+ },
+ {
+  "t": 11.34,
+  "id": "0648",
+  "db": -8,
+  "why": "SOLE RIGHT TO ISSUE NOTES pops"
+ },
+ {
+  "t": 12.01,
+  "id": "2797",
+  "db": -11,
+  "why": "notes fly out of the doorway"
+ },
+ {
+  "t": 15.12,
+  "id": "1796",
+  "db": -12,
+  "why": "the note spins into a coin"
+ },
+ {
+  "t": 15.31,
+  "id": "0194",
+  "db": -9,
+  "why": "coin appears (coins clink)"
+ },
+ {
+  "t": 15.81,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the 1917 timeline"
+ },
+ {
+  "t": 16.68,
+  "id": "0648",
+  "db": -9,
+  "why": "1917 WORLD WAR I board pops"
+ },
+ {
+  "t": 17.66,
+  "id": "2338",
+  "db": -12,
+  "why": "metal ingots land"
+ },
+ {
+  "t": 18.71,
+  "id": "0648",
+  "db": -8,
+  "why": "SAVE METAL board pops"
+ },
+ {
+  "t": 19.45,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the press, running"
+ },
+ {
+  "t": 19.45,
+  "id": "3408",
+  "db": -9,
+  "why": "press runs"
+ },
+ {
+  "t": 19.78,
+  "id": "2338",
+  "db": -7,
+  "why": "the press stops"
+ },
+ {
+  "t": 20.32,
+  "id": "0648",
+  "db": -9,
+  "why": "1926 STOPPED board pops"
+ },
+ {
+  "t": 21.4,
+  "id": "3408",
+  "db": -9,
+  "why": "press runs again"
+ },
+ {
+  "t": 21.91,
+  "id": "0648",
+  "db": -9,
+  "why": "1940 RESUMED board pops"
+ },
+ {
+  "t": 22.87,
+  "id": "2359",
+  "db": -9,
+  "why": "the press stops again: clunk"
+ },
+ {
+  "t": 23.8,
+  "id": "0648",
+  "db": -8,
+  "why": "THE 90s TOO COSTLY board pops"
+ },
+ {
+  "t": 25.0,
+  "id": "3408",
+  "db": -9,
+  "why": "press runs for good"
+ },
+ {
+  "t": 25.63,
+  "id": "0648",
+  "db": -9,
+  "why": "2015 BACK! board pops"
+ },
+ {
+  "t": 25.63,
+  "id": "0236",
+  "db": -9,
+  "why": "operator and confetti cheer"
+ },
+ {
+  "t": 19.45,
+  "id": "0502",
+  "db": -13,
+  "why": "office and workshop hum under the press",
+  "bed": true
+ },
+ {
+  "t": 26.89,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the scale"
+ },
+ {
+  "t": 28.66,
+  "id": "2359",
+  "db": -7,
+  "why": "cost block lands on the pan"
+ },
+ {
+  "t": 29.08,
+  "id": "0648",
+  "db": -9,
+  "why": "COST 1.14 board pops"
+ },
+ {
+  "t": 30.59,
+  "id": "0648",
+  "db": -10,
+  "why": "A LATER REPLY board pops"
+ },
+ {
+  "t": 31.5,
+  "id": "2359",
+  "db": -9,
+  "why": "beam swings back: cost lighter"
+ },
+ {
+  "t": 32.47,
+  "id": "1796",
+  "db": -9,
+  "why": "cut: the host holds up the note"
+ },
+ {
+  "t": 32.62,
+  "id": "2086",
+  "db": -13,
+  "why": "the note glows"
+ },
+ {
+  "t": 34.73,
+  "id": "0648",
+  "db": -10,
+  "why": "GOVT SIGNS IT board pops"
+ },
+ {
+  "t": 36.32,
+  "id": "2797",
+  "db": -10,
+  "why": "note slides out of the wallet"
+ },
+ {
+  "t": 36.52,
+  "id": "0648",
+  "db": -7,
+  "why": "SAVE board pops"
+ },
+ {
+  "t": 37.31,
+  "id": "0648",
+  "db": -9,
+  "why": "WHOSE NAME? board pops"
+ },
+ {
+  "t": 37.44,
+  "id": "2086",
+  "db": -11,
+  "why": "note glows as it is raised"
+ }
+]

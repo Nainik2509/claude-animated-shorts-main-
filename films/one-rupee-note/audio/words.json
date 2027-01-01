@@ -1,0 +1,677 @@
+[
+ {
+  "text": "Every",
+  "start": 0.075416,
+  "end": 0.355582
+ },
+ {
+  "text": "Indian",
+  "start": 0.366375,
+  "end": 0.668083
+ },
+ {
+  "text": "banknote",
+  "start": 0.678875,
+  "end": 1.131458
+ },
+ {
+  "text": "is",
+  "start": 1.14225,
+  "end": 1.314666
+ },
+ {
+  "text": "issued",
+  "start": 1.325416,
+  "end": 1.702582
+ },
+ {
+  "text": "by",
+  "start": 1.713375,
+  "end": 1.853458
+ },
+ {
+  "text": "the",
+  "start": 1.864208,
+  "end": 1.939624
+ },
+ {
+  "text": "RBI",
+  "start": 1.950416,
+  "end": 2.586207
+ },
+ {
+  "text": "Except",
+  "start": 2.903875,
+  "end": 3.27025
+ },
+ {
+  "text": "one",
+  "start": 3.281041,
+  "end": 3.615082
+ },
+ {
+  "text": "Pull",
+  "start": 3.943958,
+  "end": 4.127166
+ },
+ {
+  "text": "out",
+  "start": 4.137916,
+  "end": 4.299541
+ },
+ {
+  "text": "a",
+  "start": 4.310333,
+  "end": 4.407333
+ },
+ {
+  "text": "one-rupee",
+  "start": 4.418083,
+  "end": 4.870666
+ },
+ {
+  "text": "note",
+  "start": 4.881458,
+  "end": 5.237041
+ },
+ {
+  "text": "There",
+  "start": 5.560333,
+  "end": 5.700416
+ },
+ {
+  "text": "is",
+  "start": 5.711208,
+  "end": 5.851291
+ },
+ {
+  "text": "no",
+  "start": 5.862083,
+  "end": 6.099166
+ },
+ {
+  "text": "Governor's",
+  "start": 6.109916,
+  "end": 6.540957
+ },
+ {
+  "text": "signature",
+  "start": 6.551708,
+  "end": 7.144374
+ },
+ {
+  "text": "The",
+  "start": 7.478458,
+  "end": 7.553874
+ },
+ {
+  "text": "Finance",
+  "start": 7.564666,
+  "end": 8.028041
+ },
+ {
+  "text": "Secretary",
+  "start": 8.038791,
+  "end": 8.523707
+ },
+ {
+  "text": "signs",
+  "start": 8.5345,
+  "end": 8.879333
+ },
+ {
+  "text": "it",
+  "start": 8.890083,
+  "end": 9.105583
+ },
+ {
+  "text": "and",
+  "start": 9.461208,
+  "end": 9.655166
+ },
+ {
+  "text": "the",
+  "start": 9.665958,
+  "end": 9.752166
+ },
+ {
+  "text": "Government",
+  "start": 9.762916,
+  "end": 10.193957
+ },
+ {
+  "text": "of",
+  "start": 10.20475,
+  "end": 10.3125
+ },
+ {
+  "text": "India",
+  "start": 10.323291,
+  "end": 10.732791
+ },
+ {
+  "text": "issues",
+  "start": 10.743541,
+  "end": 11.109916
+ },
+ {
+  "text": "it",
+  "start": 11.120708,
+  "end": 11.368541
+ },
+ {
+  "text": "The",
+  "start": 11.702583,
+  "end": 11.777999
+ },
+ {
+  "text": "law",
+  "start": 11.788791,
+  "end": 12.047416
+ },
+ {
+  "text": "gives",
+  "start": 12.058208,
+  "end": 12.295291
+ },
+ {
+  "text": "the",
+  "start": 12.306041,
+  "end": 12.381457
+ },
+ {
+  "text": "RBI",
+  "start": 12.39225,
+  "end": 12.931041
+ },
+ {
+  "text": "the",
+  "start": 12.941791,
+  "end": 13.017207
+ },
+ {
+  "text": "sole",
+  "start": 13.028,
+  "end": 13.318958
+ },
+ {
+  "text": "right",
+  "start": 13.32975,
+  "end": 13.577583
+ },
+ {
+  "text": "to",
+  "start": 13.588375,
+  "end": 13.706916
+ },
+ {
+  "text": "issue",
+  "start": 13.717666,
+  "end": 13.943957
+ },
+ {
+  "text": "banknotes",
+  "start": 13.95475,
+  "end": 14.515083
+ },
+ {
+  "text": "But",
+  "start": 14.849125,
+  "end": 14.946125
+ },
+ {
+  "text": "the",
+  "start": 14.956916,
+  "end": 15.032332
+ },
+ {
+  "text": "Coinage",
+  "start": 15.043083,
+  "end": 15.474124
+ },
+ {
+  "text": "Act",
+  "start": 15.495708,
+  "end": 15.786666
+ },
+ {
+  "text": "counts",
+  "start": 15.797416,
+  "end": 16.131457
+ },
+ {
+  "text": "the",
+  "start": 16.14225,
+  "end": 16.23925
+ },
+ {
+  "text": "one-rupee",
+  "start": 16.25,
+  "end": 16.681041
+ },
+ {
+  "text": "note",
+  "start": 16.691791,
+  "end": 17.004291
+ },
+ {
+  "text": "as",
+  "start": 17.025875,
+  "end": 17.155166
+ },
+ {
+  "text": "a",
+  "start": 17.165958,
+  "end": 17.230624
+ },
+ {
+  "text": "coin",
+  "start": 17.241375,
+  "end": 17.672416
+ },
+ {
+  "text": "It",
+  "start": 17.991791,
+  "end": 18.088791
+ },
+ {
+  "text": "first",
+  "start": 18.099583,
+  "end": 18.347416
+ },
+ {
+  "text": "appeared",
+  "start": 18.358208,
+  "end": 18.724583
+ },
+ {
+  "text": "in",
+  "start": 18.735333,
+  "end": 18.832333
+ },
+ {
+  "text": "nineteen",
+  "start": 18.843083,
+  "end": 19.166374
+ },
+ {
+  "text": "seventeen",
+  "start": 19.177166,
+  "end": 19.769832
+ },
+ {
+  "text": "in",
+  "start": 19.791375,
+  "end": 19.909916
+ },
+ {
+  "text": "the",
+  "start": 19.920708,
+  "end": 19.985374
+ },
+ {
+  "text": "First",
+  "start": 19.996125,
+  "end": 20.25475
+ },
+ {
+  "text": "World",
+  "start": 20.2655,
+  "end": 20.491791
+ },
+ {
+  "text": "War",
+  "start": 20.502583,
+  "end": 20.782749
+ },
+ {
+  "text": "to",
+  "start": 20.804291,
+  "end": 20.901291
+ },
+ {
+  "text": "save",
+  "start": 20.912083,
+  "end": 21.170708
+ },
+ {
+  "text": "metal",
+  "start": 21.181458,
+  "end": 21.547833
+ },
+ {
+  "text": "Printing",
+  "start": 21.885791,
+  "end": 22.209082
+ },
+ {
+  "text": "stopped",
+  "start": 22.219833,
+  "end": 22.618541
+ },
+ {
+  "text": "in",
+  "start": 22.629291,
+  "end": 22.726291
+ },
+ {
+  "text": "nineteen",
+  "start": 22.737083,
+  "end": 23.049583
+ },
+ {
+  "text": "twenty",
+  "start": 23.060333,
+  "end": 23.275833
+ },
+ {
+  "text": "six",
+  "start": 23.286625,
+  "end": 23.717666
+ },
+ {
+  "text": "resumed",
+  "start": 24.008625,
+  "end": 24.450416
+ },
+ {
+  "text": "in",
+  "start": 24.461208,
+  "end": 24.547416
+ },
+ {
+  "text": "nineteen",
+  "start": 24.558208,
+  "end": 24.870708
+ },
+ {
+  "text": "forty",
+  "start": 24.881458,
+  "end": 25.301708
+ },
+ {
+  "text": "and",
+  "start": 25.571125,
+  "end": 25.743541
+ },
+ {
+  "text": "stopped",
+  "start": 25.754291,
+  "end": 26.099124
+ },
+ {
+  "text": "again",
+  "start": 26.109916,
+  "end": 26.465499
+ },
+ {
+  "text": "in",
+  "start": 26.476291,
+  "end": 26.594832
+ },
+ {
+  "text": "the",
+  "start": 26.605625,
+  "end": 26.670291
+ },
+ {
+  "text": "nineties",
+  "start": 26.681041,
+  "end": 27.079749
+ },
+ {
+  "text": "over",
+  "start": 27.0905,
+  "end": 27.284458
+ },
+ {
+  "text": "cost",
+  "start": 27.29525,
+  "end": 27.758625
+ },
+ {
+  "text": "Then",
+  "start": 28.103458,
+  "end": 28.318958
+ },
+ {
+  "text": "in",
+  "start": 28.32975,
+  "end": 28.469833
+ },
+ {
+  "text": "twenty",
+  "start": 28.480625,
+  "end": 28.750041
+ },
+ {
+  "text": "fifteen",
+  "start": 28.760791,
+  "end": 29.245707
+ },
+ {
+  "text": "it",
+  "start": 29.256458,
+  "end": 29.428874
+ },
+ {
+  "text": "returned",
+  "start": 29.439666,
+  "end": 29.989249
+ },
+ {
+  "text": "An",
+  "start": 30.303458,
+  "end": 30.400458
+ },
+ {
+  "text": "RTI",
+  "start": 30.411208,
+  "end": 30.863791
+ },
+ {
+  "text": "reply",
+  "start": 30.874583,
+  "end": 31.305624
+ },
+ {
+  "text": "put",
+  "start": 31.316375,
+  "end": 31.46725
+ },
+ {
+  "text": "its",
+  "start": 31.478,
+  "end": 31.607291
+ },
+ {
+  "text": "printing",
+  "start": 31.618125,
+  "end": 31.930625
+ },
+ {
+  "text": "cost",
+  "start": 31.941375,
+  "end": 32.340083
+ },
+ {
+  "text": "at",
+  "start": 32.350875,
+  "end": 32.480166
+ },
+ {
+  "text": "one",
+  "start": 32.490958,
+  "end": 32.749583
+ },
+ {
+  "text": "rupee",
+  "start": 32.760333,
+  "end": 33.029749
+ },
+ {
+  "text": "fourteen",
+  "start": 33.0405,
+  "end": 33.428416
+ },
+ {
+  "text": "paise",
+  "start": 33.439208,
+  "end": 33.848708
+ },
+ {
+  "text": "A",
+  "start": 34.17025,
+  "end": 34.234916
+ },
+ {
+  "text": "later",
+  "start": 34.245708,
+  "end": 34.536666
+ },
+ {
+  "text": "one",
+  "start": 34.547416,
+  "end": 34.773707
+ },
+ {
+  "text": "said",
+  "start": 34.7845,
+  "end": 35.032333
+ },
+ {
+  "text": "seventy",
+  "start": 35.043125,
+  "end": 35.431041
+ },
+ {
+  "text": "eight",
+  "start": 35.441791,
+  "end": 35.581874
+ },
+ {
+  "text": "paise",
+  "start": 35.592666,
+  "end": 36.012916
+ },
+ {
+  "text": "The",
+  "start": 36.35775,
+  "end": 36.411625
+ },
+ {
+  "text": "smallest",
+  "start": 36.422416,
+  "end": 36.939666
+ },
+ {
+  "text": "note",
+  "start": 36.950416,
+  "end": 37.209041
+ },
+ {
+  "text": "in",
+  "start": 37.219833,
+  "end": 37.316833
+ },
+ {
+  "text": "your",
+  "start": 37.327583,
+  "end": 37.467666
+ },
+ {
+  "text": "wallet",
+  "start": 37.478458,
+  "end": 37.887958
+ },
+ {
+  "text": "is",
+  "start": 37.9095,
+  "end": 38.081916
+ },
+ {
+  "text": "the",
+  "start": 38.092666,
+  "end": 38.189666
+ },
+ {
+  "text": "one",
+  "start": 38.200416,
+  "end": 38.491374
+ },
+ {
+  "text": "the",
+  "start": 38.502166,
+  "end": 38.588374
+ },
+ {
+  "text": "government",
+  "start": 38.599125,
+  "end": 38.976291
+ },
+ {
+  "text": "signs",
+  "start": 38.987083,
+  "end": 39.288791
+ },
+ {
+  "text": "itself",
+  "start": 39.299583,
+  "end": 39.838374
+ },
+ {
+  "text": "Save",
+  "start": 40.172416,
+  "end": 40.452582
+ },
+ {
+  "text": "this",
+  "start": 40.463375,
+  "end": 40.818958
+ },
+ {
+  "text": "then",
+  "start": 41.120708,
+  "end": 41.325458
+ },
+ {
+  "text": "check",
+  "start": 41.336208,
+  "end": 41.573291
+ },
+ {
+  "text": "whose",
+  "start": 41.584041,
+  "end": 41.734916
+ },
+ {
+  "text": "name",
+  "start": 41.745708,
+  "end": 42.025874
+ },
+ {
+  "text": "is",
+  "start": 42.036625,
+  "end": 42.209041
+ },
+ {
+  "text": "on",
+  "start": 42.219833,
+  "end": 42.392249
+ },
+ {
+  "text": "your",
+  "start": 42.403,
+  "end": 42.553875
+ },
+ {
+  "text": "one-rupee",
+  "start": 42.564666,
+  "end": 43.006457
+ },
+ {
+  "text": "note",
+  "start": 43.01725,
+  "end": 43.362083
+ }
+]

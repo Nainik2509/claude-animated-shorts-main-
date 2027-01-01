@@ -1,0 +1,13 @@
+BigSoundBank recordings only (films/ai-photo-rescue/sfx; no synthesis, no music). Every id below had its BigSoundBank page opened on 2026-12-11 (ids reused from earlier films were re-opened too; ids 2797 and 0236 were reused by other films before). Licence line on each page: "CC0 (public domain): Free and royalty-free". Titles from those pages; roles are my choices and NOBODY HAS LISTENED to the final mix yet. Stand-ins and caveats: champagne cork = every board pop; Road map #2 = paper unfolding / a note sliding; Coins #2 is a long clatter of coins used in short slices; Heidelberg printing press #5 is a real offset press used for the cartoon press (slices at 4 s, 10 s and 17 s); Gavel = the stamp landing; Bass Tom = thumps:
+0194  coin appears (coins clink)
+0236  operator and confetti cheer
+0502  office and workshop hum under the press (bed)
+0648  1917 WORLD WAR I board pops; 1926 STOPPED board pops; 1940 RESUMED board pops; 2015 BACK! board pops; A LATER REPLY board pops; COST 1.14 board pops; FINANCE SECRETARY label pops; GOVT SIGNS IT board pops; NO GOVERNOR board pops; NOT FROM THE RBI tag appears; SAVE METAL board pops; SAVE board pops; SOLE RIGHT TO ISSUE NOTES pops; THE 90s TOO COSTLY board pops; WHOSE NAME? board pops
+1417  signature strip frame lights up
+1588  GOVERNMENT OF INDIA stamp lands
+1796  cut: the 1917 timeline; cut: the bank, crane up; cut: the host and two notes; cut: the host holds up the note; cut: the press, running; cut: the scale; the glowing note lifts out of the fan; the note spins into a coin
+2086  note glows as it is raised; the note glows; the one note glows
+2338  metal ingots land; the press stops
+2359  beam swings back: cost lighter; cost block lands on the pan; the press stops again: clunk
+2797  note slides out of the wallet; note unfolds, hand drops away; notes fly out of the doorway
+3408  press runs; press runs again; press runs for good

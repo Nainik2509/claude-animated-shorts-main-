@@ -1,0 +1,20 @@
+BigSoundBank recordings only (films/ai-photo-rescue/sfx; no synthesis, no music). No roulette-wheel or roulette-ball recording exists in that folder, so those sounds are STAND-INS (see below). Page re-opened 2026-12-11 for these ids (title, duration, "CC0 (public domain): Free and royalty-free"): 0194 0648 1417 1796 1798 0303 0302 2358 2359 2969 2363 2086 0236 2338 1588 0137 0165-not-used 2797. NOT re-opened this time: 0097 and 0935 (ambience beds; they were logged as page-checked on 2026-11-07 in films/ai-photo-rescue/sfx/LICENSE.txt). The roles are my choices and NOBODY HAS LISTENED to the final mix yet.
+Stand-ins and caveats: Coins #2 (coins in a pot) = ball rattling on the wheel, chip stacks landing, coins and bills pouring; champagne cork = every board pop; Grinding Metal Gate = worn wheel part; Creaking Door = tilting wheel; Metal barrier closures = partitions sliding in and a wrench tap; Road map #2 = notebook pages; Gavel = A FLAW strike and notebook closing; Feet in Leaves = steps on a street; Outside Talks #2 is French chatter used only as a hall murmur bed. No wheel spin whirr is in the mix at all.
+0097  courtyard countryside ambience (title not re-read): a quiet street with trees (bed)
+0137  Feet in Leaves #1: steps of the man walking home (bed)
+0194  Coins #2 (45 coins falling into a small terracotta pot): ball drops into a pocket (rattle); ball rattles round the track (1/2); ball rattles round the track (2/2); chip stack lands on a favoured number (1/2); chip stack lands on a favoured number (2/2); coins pour onto the table
+0236  Shouts and Applauses of Teens #1: the family cheers outside the houses; the winner cheers
+0302  Creaking Door #1: the wheel creaks as it tilts
+0303  Grinding Metal Gate #1 (metal groan): a worn part: metal grinds
+0648  Champagne cork #2 (board pop): 37 POCKETS board pops; BET THE FAVOURITES board pops; DISPUTED? board pops; JOSEPH JAGGER board pops; LATE 1800s board pops; MEASURED board pops; MOVABLE PARTITIONS board pops; NOT LUCK board pops; ONE MONTH calendar pops; OVER 1,000,000 FRANCS? board pops; WATCH. THEN WIN. board pops; WOULD YOU WATCH board pops; chart board pops; house 1 pops up; house 3 pops up; house 5 pops up
+0935  birds ambience (title not re-read): birds by the houses (bed)
+1417  Beep of a Cash Register #1 (counter tick): calendar day counter ticks (1/2); calendar day counter ticks (2/2); pockets light up in a sweep (1/2); pockets light up in a sweep (2/2)
+1588  Gavel, 1 blow: A FLAW: the gavel strikes; the notebook closes: a soft knock
+1796  Whoosh #4 (long rope): cut: close on the man with the notebook; cut: the wheel from the front
+1798  Whoosh #10 (large bamboo stick): cut: francs pour in; cut: out onto the street; cut: the man writes in his notebook; cut: top-down on the wheel
+2086  Chimes "Dream" #8: final question chime; one pocket glows: 1 in 37; the idea stands: chime
+2338  Bass Tom #1: he did not beat luck: low thud; his method is frustrated: a low thud
+2358  Metal barrier: Closure #1: partitions slide into the wheel
+2359  Metal Barrier: Closure #2: the wheel maker taps a partition with the wrench
+2797  Road map #2 (handling a large paper or a road map): pages drop on the pile (1/2); pages drop on the pile (2/2)
+2969  Outside Talks #2 (about a hundred people chatting outdoors): murmur of the crowd in the hall (bed)

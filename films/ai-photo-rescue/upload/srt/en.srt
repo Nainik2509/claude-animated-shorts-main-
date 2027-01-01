@@ -1,0 +1,75 @@
+1
+00:00:00,059 --> 00:00:01,889
+Her family had one photo.
+
+2
+00:00:01,983 --> 00:00:03,495
+She was in Class four.
+
+3
+00:00:03,608 --> 00:00:06,724
+Manju vanished from her village in Uttar Pradesh.
+
+4
+00:00:06,851 --> 00:00:07,797
+Five years.
+
+5
+00:00:07,901 --> 00:00:08,894
+No trace.
+
+6
+00:00:08,998 --> 00:00:10,757
+Police had nothing recent.
+
+7
+00:00:10,873 --> 00:00:12,467
+No face to search for.
+
+8
+00:00:12,571 --> 00:00:15,274
+Then Constable Vijay Pandey had an idea.
+
+9
+00:00:15,389 --> 00:00:19,908
+He fed that school photo, and her family's faces, into ChatGPT and Gemini.
+
+10
+00:00:20,002 --> 00:00:21,679
+The AI aged her face.
+
+11
+00:00:21,781 --> 00:00:23,033
+Her family looked.
+
+12
+00:00:23,137 --> 00:00:23,670
+Yes.
+
+13
+00:00:23,797 --> 00:00:24,554
+That's her.
+
+14
+00:00:24,670 --> 00:00:26,712
+But the AI was only one clue.
+
+15
+00:00:26,840 --> 00:00:29,377
+Informers and field work did the rest.
+
+16
+00:00:29,472 --> 00:00:32,470
+A tip led police to Rajasthan, and they found her.
+
+17
+00:00:32,594 --> 00:00:33,752
+One old photo.
+
+18
+00:00:33,868 --> 00:00:35,097
+One smart cop.
+
+19
+00:00:35,224 --> 00:00:37,208
+Five years later, she was found.

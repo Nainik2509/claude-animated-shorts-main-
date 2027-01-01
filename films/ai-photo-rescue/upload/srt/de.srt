@@ -1,0 +1,75 @@
+1
+00:00:00,059 --> 00:00:01,889
+Ihre Familie hatte nur ein Foto.
+
+2
+00:00:01,983 --> 00:00:03,495
+Darauf war sie in der vierten Klasse.
+
+3
+00:00:03,608 --> 00:00:06,724
+Manju verschwand aus ihrem Dorf in Uttar Pradesh.
+
+4
+00:00:06,851 --> 00:00:07,797
+Fünf Jahre.
+
+5
+00:00:07,901 --> 00:00:08,894
+Keine Spur.
+
+6
+00:00:08,998 --> 00:00:10,757
+Die Polizei hatte nichts Aktuelles.
+
+7
+00:00:10,873 --> 00:00:12,467
+Kein Gesicht, nach dem man suchen konnte.
+
+8
+00:00:12,571 --> 00:00:15,274
+Dann hatte Polizist Vijay Pandey eine Idee.
+
+9
+00:00:15,389 --> 00:00:19,908
+Er gab das Schulfoto und die Gesichter ihrer Familie in ChatGPT und Gemini ein.
+
+10
+00:00:20,002 --> 00:00:21,679
+Die KI ließ ihr Gesicht altern.
+
+11
+00:00:21,781 --> 00:00:23,033
+Ihre Familie schaute hin.
+
+12
+00:00:23,137 --> 00:00:23,670
+Ja.
+
+13
+00:00:23,797 --> 00:00:24,554
+Das ist sie.
+
+14
+00:00:24,670 --> 00:00:26,712
+Aber die KI war nur ein Hinweis.
+
+15
+00:00:26,840 --> 00:00:29,377
+Informanten und Ermittlungsarbeit vor Ort erledigten den Rest.
+
+16
+00:00:29,472 --> 00:00:32,470
+Ein Hinweis führte die Polizei nach Rajasthan, und sie fanden sie.
+
+17
+00:00:32,594 --> 00:00:33,752
+Ein altes Foto.
+
+18
+00:00:33,868 --> 00:00:35,097
+Ein kluger Polizist.
+
+19
+00:00:35,224 --> 00:00:37,208
+Fünf Jahre später wurde sie gefunden.

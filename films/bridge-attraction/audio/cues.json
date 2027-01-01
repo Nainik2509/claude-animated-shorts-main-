@@ -1,0 +1,425 @@
+[
+ {
+  "t": 0.2,
+  "id": "0302",
+  "db": -13,
+  "why": "frame 0: the rope bridge creaks under the woman"
+ },
+ {
+  "t": 0.25,
+  "id": "0648",
+  "db": -9,
+  "why": "FEAR OR LOVE? board is up; the CALL ME card flashes"
+ },
+ {
+  "t": 2.42,
+  "id": "2531",
+  "db": -11,
+  "why": "half of them called: the phone in his hand rings"
+ },
+ {
+  "t": 3.31,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: wide on the queue"
+ },
+ {
+  "t": 3.39,
+  "id": "0648",
+  "db": -9,
+  "why": "BRITISH COLUMBIA 1974 board pops"
+ },
+ {
+  "t": 4.04,
+  "id": "0302",
+  "db": -14,
+  "why": "the bridge sways with the queue"
+ },
+ {
+  "t": 5.46,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: two psychologists at the gate"
+ },
+ {
+  "t": 5.84,
+  "id": "0648",
+  "db": -9,
+  "why": "psychologists lean in (soft pop)"
+ },
+ {
+  "t": 7.56,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: along the swaying planks"
+ },
+ {
+  "t": 7.74,
+  "id": "0302",
+  "db": -13,
+  "why": "planks creak as the walker crosses (1/2)"
+ },
+ {
+  "t": 9.34,
+  "id": "0302",
+  "db": -13,
+  "why": "planks creak as the walker crosses (2/2)"
+ },
+ {
+  "t": 8.64,
+  "id": "0648",
+  "db": -9,
+  "why": "HIGH, SWAYING board pops"
+ },
+ {
+  "t": 9.45,
+  "id": "0648",
+  "db": -9,
+  "why": "450 FT board pops"
+ },
+ {
+  "t": 10.76,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: the low solid bridge"
+ },
+ {
+  "t": 10.84,
+  "id": "0648",
+  "db": -9,
+  "why": "LOW, SOLID board pops"
+ },
+ {
+  "t": 12.47,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: she stops a man on the low bridge"
+ },
+ {
+  "t": 14.22,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: she stops a man on the swaying bridge"
+ },
+ {
+  "t": 14.52,
+  "id": "0648",
+  "db": -9,
+  "why": "QUICK SURVEY board pops"
+ },
+ {
+  "t": 14.35,
+  "id": "0302",
+  "db": -14,
+  "why": "the deck creaks under them"
+ },
+ {
+  "t": 14.98,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: she offers the card"
+ },
+ {
+  "t": 15.31,
+  "id": "0648",
+  "db": -9,
+  "why": "the CALL ME card is held out"
+ },
+ {
+  "t": 16.21,
+  "id": "0302",
+  "db": -15,
+  "why": "deck creaks while he reads the number"
+ },
+ {
+  "t": 18.48,
+  "id": "2531",
+  "db": -12,
+  "why": "low bridge wall: first phone rings"
+ },
+ {
+  "t": 18.82,
+  "id": "2531",
+  "db": -12,
+  "why": "low bridge wall: second phone rings"
+ },
+ {
+  "t": 17.37,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: the low-bridge phone wall"
+ },
+ {
+  "t": 17.45,
+  "id": "0648",
+  "db": -9,
+  "why": "LOW BRIDGE board and 2 OF 16 pop"
+ },
+ {
+  "t": 20.41,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: the swaying-bridge phone wall"
+ },
+ {
+  "t": 20.49,
+  "id": "0648",
+  "db": -9,
+  "why": "SWAYING BRIDGE board and 9 OF 18 pop"
+ },
+ {
+  "t": 21.47,
+  "id": "2531",
+  "db": -13,
+  "why": "swaying wall: phones ring in turn (1/5)"
+ },
+ {
+  "t": 21.64,
+  "id": "2531",
+  "db": -13,
+  "why": "swaying wall: phones ring in turn (2/5)"
+ },
+ {
+  "t": 21.81,
+  "id": "2531",
+  "db": -13,
+  "why": "swaying wall: phones ring in turn (3/5)"
+ },
+ {
+  "t": 22.07,
+  "id": "2531",
+  "db": -15,
+  "why": "swaying wall: phones ring in turn (4/5)"
+ },
+ {
+  "t": 22.32,
+  "id": "2531",
+  "db": -15,
+  "why": "swaying wall: phones ring in turn (5/5)"
+ },
+ {
+  "t": 22.42,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: close on the frightened man"
+ },
+ {
+  "t": 22.55,
+  "id": "2338",
+  "db": -9.0,
+  "why": "his heart pounds (1/5)"
+ },
+ {
+  "t": 23.07,
+  "id": "2338",
+  "db": -9.6,
+  "why": "his heart pounds (2/5)"
+ },
+ {
+  "t": 23.55,
+  "id": "2338",
+  "db": -10.2,
+  "why": "his heart pounds (3/5)"
+ },
+ {
+  "t": 23.97,
+  "id": "2338",
+  "db": -10.8,
+  "why": "his heart pounds (4/5)"
+ },
+ {
+  "t": 24.35,
+  "id": "2338",
+  "db": -11.4,
+  "why": "his heart pounds (5/5)"
+ },
+ {
+  "t": 22.75,
+  "id": "0302",
+  "db": -13,
+  "why": "the bridge sways under his feet"
+ },
+ {
+  "t": 23.09,
+  "id": "0648",
+  "db": -9,
+  "why": "FEAR arrow pops"
+ },
+ {
+  "t": 24.37,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: the two of them"
+ },
+ {
+  "t": 24.85,
+  "id": "2086",
+  "db": -13,
+  "why": "the arrow flips from FEAR to HER?"
+ },
+ {
+  "t": 25.15,
+  "id": "0648",
+  "db": -9,
+  "why": "MISTAKEN FOR LOVE? board pops"
+ },
+ {
+  "t": 24.5,
+  "id": "2338",
+  "db": -11,
+  "why": "heart still pounding (1/2)"
+ },
+ {
+  "t": 25.02,
+  "id": "2338",
+  "db": -11,
+  "why": "heart still pounding (2/2)"
+ },
+ {
+  "t": 25.69,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: the psychologists"
+ },
+ {
+  "t": 25.92,
+  "id": "0648",
+  "db": -9,
+  "why": "MISATTRIBUTION board pops"
+ },
+ {
+  "t": 27.65,
+  "id": "0648",
+  "db": -9,
+  "why": "OF AROUSAL line appears"
+ },
+ {
+  "t": 28.39,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: the fork in the path"
+ },
+ {
+  "t": 29.13,
+  "id": "0648",
+  "db": -9,
+  "why": "THEY PICKED THEIR OWN BRIDGE board pops"
+ },
+ {
+  "t": 30.43,
+  "id": "0165",
+  "db": -5,
+  "why": "two men walk off down their own paths",
+  "bed": true
+ },
+ {
+  "t": 30.65,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: the male interviewer"
+ },
+ {
+  "t": 30.98,
+  "id": "0648",
+  "db": -9,
+  "why": "MALE INTERVIEWER board pops"
+ },
+ {
+  "t": 32.62,
+  "id": "1405",
+  "db": -13,
+  "why": "NO CLEAR GAP: a quiet sigh"
+ },
+ {
+  "t": 33.01,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: the stats chart"
+ },
+ {
+  "t": 33.24,
+  "id": "0648",
+  "db": -9,
+  "why": "THE STATS chart pops"
+ },
+ {
+  "t": 34.54,
+  "id": "0648",
+  "db": -9,
+  "why": "the red circle and cross are drawn on the chart"
+ },
+ {
+  "t": 35.17,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: no love potion"
+ },
+ {
+  "t": 35.45,
+  "id": "0648",
+  "db": -9,
+  "why": "NO LOVE POTION board pops"
+ },
+ {
+  "t": 36.13,
+  "id": "2338",
+  "db": -10,
+  "why": "the no-symbol stamps on the potion"
+ },
+ {
+  "t": 37.18,
+  "id": "1796",
+  "db": -11,
+  "why": "cut: heart and face"
+ },
+ {
+  "t": 37.96,
+  "id": "0648",
+  "db": -9,
+  "why": "A RACING HEART BORROWS A FACE board pops"
+ },
+ {
+  "t": 38.11,
+  "id": "2086",
+  "db": -12,
+  "why": "the face flies from her to him"
+ },
+ {
+  "t": 39.1,
+  "id": "1798",
+  "db": -11,
+  "why": "cut: the coaster"
+ },
+ {
+  "t": 39.33,
+  "id": "0648",
+  "db": -9,
+  "why": "FIRST DATE board pops"
+ },
+ {
+  "t": 39.48,
+  "id": "0236",
+  "db": -13,
+  "why": "the two beans cheer on the coaster"
+ },
+ {
+  "t": 39.63,
+  "id": "0302",
+  "db": -15,
+  "why": "the coaster cart rattles"
+ },
+ {
+  "t": 0.05,
+  "id": "0904",
+  "db": -1,
+  "why": "wind over the canyon",
+  "bed": true
+ },
+ {
+  "t": 7.69,
+  "id": "0165",
+  "db": -6,
+  "why": "footsteps of the man walking along the deck",
+  "bed": true
+ }
+]
