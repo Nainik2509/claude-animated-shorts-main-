@@ -1,0 +1,315 @@
+[
+ {
+  "t": 0.3,
+  "id": "0303",
+  "db": -9,
+  "why": "the packed deck groans as it sways (hook)"
+ },
+ {
+  "t": 1.55,
+  "id": "0302",
+  "db": -12,
+  "why": "second groan as the crowd leans the other way"
+ },
+ {
+  "t": 2.59,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: to the crowd streaming onto the bridge"
+ },
+ {
+  "t": 5.58,
+  "id": "0648",
+  "db": -8,
+  "why": "UP TO 2,000 board pops"
+ },
+ {
+  "t": 5.87,
+  "id": "1417",
+  "db": -15,
+  "why": "counter ticks up (1/3)"
+ },
+ {
+  "t": 6.37,
+  "id": "1417",
+  "db": -15,
+  "why": "counter ticks up (2/3)"
+ },
+ {
+  "t": 6.87,
+  "id": "1417",
+  "db": -15,
+  "why": "counter ticks up (3/3)"
+ },
+ {
+  "t": 7.83,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: top-down view of the deck"
+ },
+ {
+  "t": 7.9,
+  "id": "0648",
+  "db": -8,
+  "why": "SIDEWAYS board pops"
+ },
+ {
+  "t": 8.98,
+  "id": "0648",
+  "db": -8,
+  "why": "7 CM board pops"
+ },
+ {
+  "t": 9.96,
+  "id": "2086",
+  "db": -13,
+  "why": "the pointer reaches the 7 mark"
+ },
+ {
+  "t": 10.9,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: row of worried walkers"
+ },
+ {
+  "t": 12.89,
+  "id": "0648",
+  "db": -8,
+  "why": "STEP WIDER board pops"
+ },
+ {
+  "t": 13.93,
+  "id": "0648",
+  "db": -8,
+  "why": "SAME STEP board pops"
+ },
+ {
+  "t": 14.21,
+  "id": "2338",
+  "db": -16,
+  "why": "footlights flash together (1/4)"
+ },
+ {
+  "t": 15.26,
+  "id": "2338",
+  "db": -16,
+  "why": "footlights flash together (2/4)"
+ },
+ {
+  "t": 16.32,
+  "id": "2338",
+  "db": -16,
+  "why": "footlights flash together (3/4)"
+ },
+ {
+  "t": 17.37,
+  "id": "2338",
+  "db": -16,
+  "why": "footlights flash together (4/4)"
+ },
+ {
+  "t": 15.48,
+  "id": "0648",
+  "db": -8,
+  "why": "PUSH board pops"
+ },
+ {
+  "t": 16.32,
+  "id": "0303",
+  "db": -14,
+  "why": "orange push arrow swells (1/1)"
+ },
+ {
+  "t": 18.21,
+  "id": "2086",
+  "db": -13,
+  "why": "SWAY lights up"
+ },
+ {
+  "t": 19.05,
+  "id": "2086",
+  "db": -12,
+  "why": "STEP IN TIME and PUSH light up"
+ },
+ {
+  "t": 20.11,
+  "id": "2086",
+  "db": -10,
+  "why": "A LOOP: the ring closes"
+ },
+ {
+  "t": 20.67,
+  "id": "0648",
+  "db": -8,
+  "why": "NOT IN THE PLAN board pops"
+ },
+ {
+  "t": 22.1,
+  "id": "0648",
+  "db": -8,
+  "why": "2 DAYS AFTER OPENING board pops"
+ },
+ {
+  "t": 24.01,
+  "id": "2359",
+  "db": -9,
+  "why": "barrier leaves swing shut"
+ },
+ {
+  "t": 23.88,
+  "id": "1588",
+  "db": -8,
+  "why": "CLOSED stamp"
+ },
+ {
+  "t": 24.59,
+  "id": "0648",
+  "db": -8,
+  "why": "CROWD TEST board pops"
+ },
+ {
+  "t": 26.56,
+  "id": "0648",
+  "db": -8,
+  "why": "FLUID DAMPERS 37 board pops"
+ },
+ {
+  "t": 26.66,
+  "id": "2358",
+  "db": -13,
+  "why": "damper clunks into place (1/2)"
+ },
+ {
+  "t": 27.56,
+  "id": "2359",
+  "db": -13,
+  "why": "damper clunks into place (2/2)"
+ },
+ {
+  "t": 28.49,
+  "id": "0648",
+  "db": -8,
+  "why": "TUNED MASS DAMPERS 50+ board pops"
+ },
+ {
+  "t": 28.94,
+  "id": "2358",
+  "db": -12,
+  "why": "orange weight swings into place (1/1)"
+ },
+ {
+  "t": 29.62,
+  "id": "1796",
+  "db": -10,
+  "why": "cut: the straight deck from above"
+ },
+ {
+  "t": 30.5,
+  "id": "0648",
+  "db": -8,
+  "why": "REOPENED FEB 2002 board pops"
+ },
+ {
+  "t": 30.56,
+  "id": "2363",
+  "db": -15,
+  "why": "the crowd applauds the reopening"
+ },
+ {
+  "t": 30.58,
+  "id": "2086",
+  "db": -12,
+  "why": "REOPENED chime"
+ },
+ {
+  "t": 32.02,
+  "id": "0648",
+  "db": -8,
+  "why": "STEEL FINE board pops"
+ },
+ {
+  "t": 33.62,
+  "id": "0648",
+  "db": -8,
+  "why": "PARTS board pops"
+ },
+ {
+  "t": 33.67,
+  "id": "1417",
+  "db": -12,
+  "why": "CROWD row appears with a question mark"
+ },
+ {
+  "t": 34.65,
+  "id": "2338",
+  "db": -9,
+  "why": "NOT COUNTED stamp"
+ },
+ {
+  "t": 35.79,
+  "id": "0648",
+  "db": -8,
+  "why": "FELT A CROWD MOVE IT? board pops"
+ },
+ {
+  "t": 38.18,
+  "id": "0648",
+  "db": -8,
+  "why": "TELL US WHERE board pops"
+ },
+ {
+  "t": 38.41,
+  "id": "0236",
+  "db": -16,
+  "why": "the two beans cheer"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -3,
+  "why": "wind over the river",
+  "bed": true
+ },
+ {
+  "t": 0.05,
+  "id": "2969",
+  "db": -2,
+  "why": "the crowd talks and murmurs on the bridge",
+  "bed": true
+ },
+ {
+  "t": 0.05,
+  "id": "0165",
+  "db": -8,
+  "why": "many feet on the deck",
+  "bed": true
+ },
+ {
+  "t": 14.08,
+  "id": "3024",
+  "db": -7,
+  "why": "the crowd marches in step",
+  "bed": true
+ },
+ {
+  "t": 25.97,
+  "id": "0265",
+  "db": -6,
+  "why": "river water under the deck",
+  "bed": true
+ },
+ {
+  "t": 29.69,
+  "id": "2969",
+  "db": -5,
+  "why": "a calmer crowd after the reopening",
+  "bed": true
+ },
+ {
+  "t": 31.95,
+  "id": "0265",
+  "db": -9,
+  "why": "river below the calm bridge",
+  "bed": true
+ }
+]

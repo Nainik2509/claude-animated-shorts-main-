@@ -1,0 +1,21 @@
+BigSoundBank recordings (CC0 / WTFPL / public domain, see films/ai-photo-rescue/sfx/LICENSE.txt) and Freesound CC0 recording fs-705390 Air Brake Applied (chungus43A, CC0 1.0; copied to audio/sfx-extra/, licence checked 2026-11-19/20 in films/gta6-cops/audio/sfx-pro/LICENSES.md); 2478 is BigSoundBank Passage of Small Propeller Plane (CC0), used for the flybys because no jet recording is in the local library. Recordings used:
+0265  small waves at the pontoon (bed)
+0302  crane cable groans as the section lowers; metal creaks as the crack starts; wire bends back and forth 1; wire bends back and forth 2; wire bends back and forth 3
+0303  stress builds at the corners
+0648  21 board pops; 35 board pops; APR 1954 pops; FIRST JET AIRLINER tag pops; GROUNDED tags pop 0; GROUNDED tags pop 2; JAN 1954 board pops; WINDOW CORNER label pops; big question mark pops
+0904  apron wind (bed); sea wind (bed)
+0935  birds after the pivot (bed)
+1417  BENDS counter ticks; FLIGHTS counter ticks; counter ticks to 21; counter ticks to 35; stress ticks at the glowing corner
+1489  head scratch
+1519  piece splashes into the sea (far); section splashes into the tank; water bursts out
+1588  airframe cracks; hatch cracks; paperclip snaps
+1796  cut: lab wide; cut: later jet; cut: wide, section about to burst; dive over the apron; pull back to the signs; whoosh: hard push at the sharp corner
+1798  cut to the calendar; cut to the jet in the sky; cut: host close-up; cut: host with the paperclip; cut: pivot, dusk
+2086  One: sign 1 chime again; Two: sign 2 chime again; glow turns green: chime; sign 1 chime; sign 2 chime; window rounds off: chime
+2358  pump stroke 2; pump stroke 4; pump stroke 6
+2363  applause
+2478  jet passes overhead; later jet flies past
+2531  counter reaches 3,060: bell
+2797  calendar page flips
+3113  break-up boom; burst boom; second break-up boom; snap thump
+3115  ominous low rumble at the twist (bed)

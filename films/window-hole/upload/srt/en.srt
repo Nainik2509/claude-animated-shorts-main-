@@ -1,0 +1,48 @@
+1
+00:00:00,068 --> 00:00:02,967
+Your airplane window has a tiny hole. On purpose.
+
+2
+00:00:02,967 --> 00:00:06,679
+That window isn't one pane. It's three, made of stretched acrylic.
+
+3
+00:00:06,679 --> 00:00:08,704
+The tiny hole sits in the middle one.
+
+4
+00:00:08,725 --> 00:00:10,641
+"So the cabin air leaks out?" No.
+
+5
+00:00:10,641 --> 00:00:13,172
+Up high, the air inside pushes hard to get out.
+
+6
+00:00:13,172 --> 00:00:15,541
+The thin air outside barely pushes back.
+
+7
+00:00:15,541 --> 00:00:17,644
+The hole passes that push through the middle pane,
+
+8
+00:00:17,644 --> 00:00:19,318
+so the outer pane takes the load.
+
+9
+00:00:19,318 --> 00:00:22,600
+And if a pane ever fails, it should be the one farthest from you.
+
+10
+00:00:22,600 --> 00:00:24,283
+The same hole does a second job.
+
+11
+00:00:24,283 --> 00:00:26,950
+It lets moisture escape, so your view doesn't fog.
+
+12
+00:00:26,950 --> 00:00:30,495
+So the one thing on that window that looks broken is there to keep it working.
+

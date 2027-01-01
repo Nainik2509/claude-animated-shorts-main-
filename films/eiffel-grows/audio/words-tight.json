@@ -1,0 +1,577 @@
+[
+ {
+  "text": "Your",
+  "start": 0.054,
+  "end": 0.162
+ },
+ {
+  "text": "favourite",
+  "start": 0.172,
+  "end": 0.582
+ },
+ {
+  "text": "landmark",
+  "start": 0.593,
+  "end": 1.11
+ },
+ {
+  "text": "gets",
+  "start": 1.121,
+  "end": 1.347
+ },
+ {
+  "text": "taller",
+  "start": 1.358,
+  "end": 1.832
+ },
+ {
+  "text": "Every",
+  "start": 1.936,
+  "end": 2.119
+ },
+ {
+  "text": "hot",
+  "start": 2.13,
+  "end": 2.356
+ },
+ {
+  "text": "day",
+  "start": 2.367,
+  "end": 2.636
+ },
+ {
+  "text": "the",
+  "start": 2.658,
+  "end": 2.723
+ },
+ {
+  "text": "Eiffel",
+  "start": 2.733,
+  "end": 3.035
+ },
+ {
+  "text": "Tower",
+  "start": 3.046,
+  "end": 3.369
+ },
+ {
+  "text": "grows",
+  "start": 3.38,
+  "end": 3.811
+ },
+ {
+  "text": "It's",
+  "start": 3.89,
+  "end": 4.02
+ },
+ {
+  "text": "330",
+  "start": 4.03,
+  "end": 4.752
+ },
+ {
+  "text": "metres",
+  "start": 4.763,
+  "end": 5.108
+ },
+ {
+  "text": "of",
+  "start": 5.119,
+  "end": 5.205
+ },
+ {
+  "text": "puddled",
+  "start": 5.216,
+  "end": 5.507
+ },
+ {
+  "text": "iron",
+  "start": 5.518,
+  "end": 5.905
+ },
+ {
+  "text": "and",
+  "start": 5.99,
+  "end": 6.189
+ },
+ {
+  "text": "iron",
+  "start": 6.21,
+  "end": 6.48
+ },
+ {
+  "text": "expands",
+  "start": 6.491,
+  "end": 7.04
+ },
+ {
+  "text": "when",
+  "start": 7.051,
+  "end": 7.18
+ },
+ {
+  "text": "it",
+  "start": 7.191,
+  "end": 7.256
+ },
+ {
+  "text": "heats",
+  "start": 7.266,
+  "end": 7.557
+ },
+ {
+  "text": "up",
+  "start": 7.568,
+  "end": 7.848
+ },
+ {
+  "text": "Popular",
+  "start": 7.916,
+  "end": 8.271
+ },
+ {
+  "text": "facts",
+  "start": 8.282,
+  "end": 8.616
+ },
+ {
+  "text": "say",
+  "start": 8.627,
+  "end": 8.907
+ },
+ {
+  "text": "up",
+  "start": 8.918,
+  "end": 9.069
+ },
+ {
+  "text": "to",
+  "start": 9.079,
+  "end": 9.187
+ },
+ {
+  "text": "fifteen",
+  "start": 9.198,
+  "end": 9.586
+ },
+ {
+  "text": "centimetres",
+  "start": 9.597,
+  "end": 10.254
+ },
+ {
+  "text": "The",
+  "start": 10.358,
+  "end": 10.412
+ },
+ {
+  "text": "tower's",
+  "start": 10.423,
+  "end": 10.864
+ },
+ {
+  "text": "own",
+  "start": 10.875,
+  "end": 11.08
+ },
+ {
+  "text": "website",
+  "start": 11.091,
+  "end": 11.532
+ },
+ {
+  "text": "says",
+  "start": 11.543,
+  "end": 11.834
+ },
+ {
+  "text": "a",
+  "start": 11.845,
+  "end": 11.91
+ },
+ {
+  "text": "few",
+  "start": 11.92,
+  "end": 12.136
+ },
+ {
+  "text": "millimetres",
+  "start": 12.147,
+  "end": 12.804
+ },
+ {
+  "text": "So",
+  "start": 12.888,
+  "end": 13.06
+ },
+ {
+  "text": "where",
+  "start": 13.071,
+  "end": 13.211
+ },
+ {
+  "text": "does",
+  "start": 13.222,
+  "end": 13.362
+ },
+ {
+  "text": "fifteen",
+  "start": 13.373,
+  "end": 13.783
+ },
+ {
+  "text": "come",
+  "start": 13.793,
+  "end": 13.998
+ },
+ {
+  "text": "from",
+  "start": 14.009,
+  "end": 14.267
+ },
+ {
+  "text": "The",
+  "start": 14.381,
+  "end": 14.435
+ },
+ {
+  "text": "sun",
+  "start": 14.446,
+  "end": 14.769
+ },
+ {
+  "text": "only",
+  "start": 14.791,
+  "end": 15.071
+ },
+ {
+  "text": "hits",
+  "start": 15.082,
+  "end": 15.405
+ },
+ {
+  "text": "one",
+  "start": 15.416,
+  "end": 15.578
+ },
+ {
+  "text": "of",
+  "start": 15.588,
+  "end": 15.653
+ },
+ {
+  "text": "the",
+  "start": 15.664,
+  "end": 15.728
+ },
+ {
+  "text": "tower's",
+  "start": 15.739,
+  "end": 16.127
+ },
+ {
+  "text": "four",
+  "start": 16.138,
+  "end": 16.343
+ },
+ {
+  "text": "sides",
+  "start": 16.353,
+  "end": 16.817
+ },
+ {
+  "text": "That",
+  "start": 16.922,
+  "end": 17.04
+ },
+ {
+  "text": "side",
+  "start": 17.051,
+  "end": 17.353
+ },
+ {
+  "text": "heats",
+  "start": 17.363,
+  "end": 17.665
+ },
+ {
+  "text": "up",
+  "start": 17.676,
+  "end": 17.913
+ },
+ {
+  "text": "stretches",
+  "start": 18.04,
+  "end": 18.706
+ },
+ {
+  "text": "and",
+  "start": 18.79,
+  "end": 18.935
+ },
+ {
+  "text": "pushes",
+  "start": 18.946,
+  "end": 19.269
+ },
+ {
+  "text": "the",
+  "start": 19.28,
+  "end": 19.345
+ },
+ {
+  "text": "whole",
+  "start": 19.356,
+  "end": 19.571
+ },
+ {
+  "text": "tower",
+  "start": 19.582,
+  "end": 19.959
+ },
+ {
+  "text": "away",
+  "start": 19.97,
+  "end": 20.229
+ },
+ {
+  "text": "from",
+  "start": 20.239,
+  "end": 20.39
+ },
+ {
+  "text": "the",
+  "start": 20.401,
+  "end": 20.466
+ },
+ {
+  "text": "sun",
+  "start": 20.476,
+  "end": 20.832
+ },
+ {
+  "text": "Over",
+  "start": 20.947,
+  "end": 21.162
+ },
+ {
+  "text": "a",
+  "start": 21.173,
+  "end": 21.227
+ },
+ {
+  "text": "clear",
+  "start": 21.238,
+  "end": 21.518
+ },
+ {
+  "text": "day",
+  "start": 21.529,
+  "end": 21.863
+ },
+ {
+  "text": "the",
+  "start": 22.023,
+  "end": 22.109
+ },
+ {
+  "text": "top",
+  "start": 22.12,
+  "end": 22.368
+ },
+ {
+  "text": "traces",
+  "start": 22.379,
+  "end": 22.788
+ },
+ {
+  "text": "a",
+  "start": 22.799,
+  "end": 22.864
+ },
+ {
+  "text": "circle",
+  "start": 22.874,
+  "end": 23.23
+ },
+ {
+  "text": "fifteen",
+  "start": 23.241,
+  "end": 23.704
+ },
+ {
+  "text": "centimetres",
+  "start": 23.715,
+  "end": 24.211
+ },
+ {
+  "text": "wide",
+  "start": 24.221,
+  "end": 24.609
+ },
+ {
+  "text": "Winter",
+  "start": 24.733,
+  "end": 25.003
+ },
+ {
+  "text": "shrinks",
+  "start": 25.013,
+  "end": 25.347
+ },
+ {
+  "text": "it",
+  "start": 25.358,
+  "end": 25.455
+ },
+ {
+  "text": "back",
+  "start": 25.466,
+  "end": 25.865
+ },
+ {
+  "text": "and",
+  "start": 25.93,
+  "end": 26.056
+ },
+ {
+  "text": "strong",
+  "start": 26.067,
+  "end": 26.465
+ },
+ {
+  "text": "wind",
+  "start": 26.476,
+  "end": 26.799
+ },
+ {
+  "text": "makes",
+  "start": 26.81,
+  "end": 27.026
+ },
+ {
+  "text": "it",
+  "start": 27.036,
+  "end": 27.112
+ },
+ {
+  "text": "sway",
+  "start": 27.123,
+  "end": 27.381
+ },
+ {
+  "text": "too",
+  "start": 27.392,
+  "end": 27.726
+ },
+ {
+  "text": "It",
+  "start": 27.82,
+  "end": 27.945
+ },
+ {
+  "text": "wasn't",
+  "start": 27.956,
+  "end": 28.279
+ },
+ {
+  "text": "built",
+  "start": 28.29,
+  "end": 28.494
+ },
+ {
+  "text": "stiff",
+  "start": 28.505,
+  "end": 28.96
+ },
+ {
+  "text": "It",
+  "start": 28.96,
+  "end": 29.05
+ },
+ {
+  "text": "was",
+  "start": 29.061,
+  "end": 29.201
+ },
+ {
+  "text": "built",
+  "start": 29.212,
+  "end": 29.471
+ },
+ {
+  "text": "to",
+  "start": 29.481,
+  "end": 29.578
+ },
+ {
+  "text": "move",
+  "start": 29.589,
+  "end": 30.02
+ },
+ {
+  "text": "Comment",
+  "start": 30.117,
+  "end": 30.451
+ },
+ {
+  "text": "1",
+  "start": 30.462,
+  "end": 30.688
+ },
+ {
+  "text": "or",
+  "start": 30.699,
+  "end": 30.796
+ },
+ {
+  "text": "2",
+  "start": 30.807,
+  "end": 31.152
+ },
+ {
+  "text": "did",
+  "start": 31.314,
+  "end": 31.443
+ },
+ {
+  "text": "you",
+  "start": 31.454,
+  "end": 31.54
+ },
+ {
+  "text": "believe",
+  "start": 31.551,
+  "end": 31.874
+ },
+ {
+  "text": "fifteen",
+  "start": 31.885,
+  "end": 32.294
+ },
+ {
+  "text": "centimetres",
+  "start": 32.305,
+  "end": 32.973
+ },
+ {
+  "text": "One",
+  "start": 33.076,
+  "end": 33.324
+ },
+ {
+  "text": "yes",
+  "start": 33.335,
+  "end": 33.701
+ },
+ {
+  "text": "Two",
+  "start": 33.824,
+  "end": 34.007
+ },
+ {
+  "text": "never",
+  "start": 34.082,
+  "end": 34.514
+ }
+]

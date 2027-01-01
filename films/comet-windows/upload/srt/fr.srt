@@ -1,0 +1,75 @@
+1
+00:00:00,071 --> 00:00:01,917
+Des angles vifs ont fait tomber des avions.
+
+2
+00:00:01,937 --> 00:00:03,850
+Le Comet était le premier avion de ligne à réaction.
+
+3
+00:00:03,870 --> 00:00:06,993
+En janvier 1954, l'un se brise en plein vol.
+
+4
+00:00:07,013 --> 00:00:08,205
+Trente-cinq personnes meurent.
+
+5
+00:00:08,225 --> 00:00:09,839
+Trois mois plus tard, un autre.
+
+6
+00:00:09,859 --> 00:00:10,677
+Vingt et une de plus.
+
+7
+00:00:10,697 --> 00:00:11,877
+Toute la flotte est clouée au sol,
+
+8
+00:00:11,897 --> 00:00:13,028
+et personne ne sait pourquoi.
+
+9
+00:00:13,048 --> 00:00:15,850
+Alors les enquêteurs plongent un fuselage entier dans un bassin d'eau,
+
+10
+00:00:15,870 --> 00:00:17,599
+et le mettent en pression, encore et encore.
+
+11
+00:00:17,619 --> 00:00:20,030
+Après environ trois mille vols, il éclate.
+
+12
+00:00:20,050 --> 00:00:22,471
+La fissure part du coin d'un hublot presque carré.
+
+13
+00:00:22,491 --> 00:00:23,722
+Les angles concentrent les contraintes.
+
+14
+00:00:23,742 --> 00:00:25,467
+Chaque vol plie un peu le métal,
+
+15
+00:00:25,487 --> 00:00:27,346
+comme un trombone, jusqu'à ce qu'il casse.
+
+16
+00:00:27,366 --> 00:00:29,716
+Les avions construits depuis ont des hublots bien arrondis.
+
+17
+00:00:29,736 --> 00:00:30,818
+Commentez 1 ou 2 :
+
+18
+00:00:30,838 --> 00:00:32,432
+monteriez-vous dans un avion flambant neuf ?
+
+19
+00:00:32,452 --> 00:00:34,226
+Un, oui. Deux, j'attends un an.

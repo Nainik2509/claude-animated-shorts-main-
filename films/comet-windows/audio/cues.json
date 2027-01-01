@@ -1,0 +1,391 @@
+[
+ {
+  "t": 0.0,
+  "id": "1796",
+  "db": -5,
+  "why": "whoosh: hard push at the sharp corner"
+ },
+ {
+  "t": 0.5,
+  "id": "1417",
+  "db": -10,
+  "why": "stress ticks at the glowing corner"
+ },
+ {
+  "t": 1.2,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the jet in the sky"
+ },
+ {
+  "t": 1.25,
+  "id": "2478",
+  "db": -10,
+  "why": "jet passes overhead"
+ },
+ {
+  "t": 2.65,
+  "id": "0648",
+  "db": -7,
+  "why": "FIRST JET AIRLINER tag pops"
+ },
+ {
+  "t": 4.0,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the calendar"
+ },
+ {
+  "t": 4.0,
+  "id": "0648",
+  "db": -7,
+  "why": "JAN 1954 board pops"
+ },
+ {
+  "t": 5.75,
+  "id": "3113",
+  "db": -8,
+  "why": "break-up boom"
+ },
+ {
+  "t": 5.77,
+  "id": "1588",
+  "db": -5,
+  "why": "airframe cracks"
+ },
+ {
+  "t": 7.01,
+  "id": "0648",
+  "db": -8,
+  "why": "35 board pops"
+ },
+ {
+  "t": 7.15,
+  "id": "1417",
+  "db": -11,
+  "why": "counter ticks to 35"
+ },
+ {
+  "t": 7.4,
+  "id": "1417",
+  "db": -11,
+  "why": "counter ticks to 35"
+ },
+ {
+  "t": 7.5,
+  "id": "1519",
+  "db": -10,
+  "why": "piece splashes into the sea (far)"
+ },
+ {
+  "t": 8.32,
+  "id": "2797",
+  "db": -9,
+  "why": "calendar page flips"
+ },
+ {
+  "t": 8.55,
+  "id": "0648",
+  "db": -7,
+  "why": "APR 1954 pops"
+ },
+ {
+  "t": 9.42,
+  "id": "3113",
+  "db": -9,
+  "why": "second break-up boom"
+ },
+ {
+  "t": 9.97,
+  "id": "0648",
+  "db": -8,
+  "why": "21 board pops"
+ },
+ {
+  "t": 10.1,
+  "id": "1417",
+  "db": -11,
+  "why": "counter ticks to 21"
+ },
+ {
+  "t": 11.37,
+  "id": "0648",
+  "db": -8,
+  "why": "GROUNDED tags pop 0"
+ },
+ {
+  "t": 11.65,
+  "id": "0648",
+  "db": -8,
+  "why": "GROUNDED tags pop 2"
+ },
+ {
+  "t": 10.7,
+  "id": "1796",
+  "db": -7,
+  "why": "dive over the apron"
+ },
+ {
+  "t": 12.06,
+  "id": "0648",
+  "db": -7,
+  "why": "big question mark pops"
+ },
+ {
+  "t": 12.45,
+  "id": "1489",
+  "db": -14,
+  "why": "head scratch"
+ },
+ {
+  "t": 13.05,
+  "id": "1796",
+  "db": -7,
+  "why": "cut: lab wide"
+ },
+ {
+  "t": 13.85,
+  "id": "0302",
+  "db": -11,
+  "why": "crane cable groans as the section lowers"
+ },
+ {
+  "t": 14.5,
+  "id": "1519",
+  "db": -6,
+  "why": "section splashes into the tank"
+ },
+ {
+  "t": 17.06,
+  "id": "2358",
+  "db": -13,
+  "why": "pump stroke 2"
+ },
+ {
+  "t": 17.76,
+  "id": "2358",
+  "db": -13,
+  "why": "pump stroke 4"
+ },
+ {
+  "t": 18.32,
+  "id": "2358",
+  "db": -13,
+  "why": "pump stroke 6"
+ },
+ {
+  "t": 16.6,
+  "id": "1417",
+  "db": -12,
+  "why": "FLIGHTS counter ticks"
+ },
+ {
+  "t": 18.65,
+  "id": "2531",
+  "db": -7,
+  "why": "counter reaches 3,060: bell"
+ },
+ {
+  "t": 19.05,
+  "id": "1796",
+  "db": -8,
+  "why": "cut: wide, section about to burst"
+ },
+ {
+  "t": 19.18,
+  "id": "1588",
+  "db": -4,
+  "why": "hatch cracks"
+ },
+ {
+  "t": 19.23,
+  "id": "3113",
+  "db": -7,
+  "why": "burst boom"
+ },
+ {
+  "t": 19.28,
+  "id": "1519",
+  "db": -5,
+  "why": "water bursts out"
+ },
+ {
+  "t": 20.4,
+  "id": "0302",
+  "db": -10,
+  "why": "metal creaks as the crack starts"
+ },
+ {
+  "t": 21.05,
+  "id": "0648",
+  "db": -7,
+  "why": "WINDOW CORNER label pops"
+ },
+ {
+  "t": 22.45,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: pivot, dusk"
+ },
+ {
+  "t": 22.7,
+  "id": "0303",
+  "db": -9,
+  "why": "stress builds at the corners"
+ },
+ {
+  "t": 22.45,
+  "id": "3115",
+  "db": -7,
+  "why": "ominous low rumble at the twist",
+  "bed": true
+ },
+ {
+  "t": 24.0,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: host with the paperclip"
+ },
+ {
+  "t": 24.91,
+  "id": "0302",
+  "db": -12,
+  "why": "wire bends back and forth 1"
+ },
+ {
+  "t": 24.93,
+  "id": "1417",
+  "db": -12,
+  "why": "BENDS counter ticks"
+ },
+ {
+  "t": 25.72,
+  "id": "0302",
+  "db": -12,
+  "why": "wire bends back and forth 2"
+ },
+ {
+  "t": 25.74,
+  "id": "1417",
+  "db": -12,
+  "why": "BENDS counter ticks"
+ },
+ {
+  "t": 26.53,
+  "id": "0302",
+  "db": -12,
+  "why": "wire bends back and forth 3"
+ },
+ {
+  "t": 26.55,
+  "id": "1417",
+  "db": -12,
+  "why": "BENDS counter ticks"
+ },
+ {
+  "t": 26.77,
+  "id": "1588",
+  "db": -2,
+  "why": "paperclip snaps"
+ },
+ {
+  "t": 26.79,
+  "id": "3113",
+  "db": -9,
+  "why": "snap thump"
+ },
+ {
+  "t": 28.4,
+  "id": "2086",
+  "db": -8,
+  "why": "window rounds off: chime"
+ },
+ {
+  "t": 28.85,
+  "id": "2086",
+  "db": -9,
+  "why": "glow turns green: chime"
+ },
+ {
+  "t": 29.0,
+  "id": "1796",
+  "db": -8,
+  "why": "cut: later jet"
+ },
+ {
+  "t": 29.05,
+  "id": "2478",
+  "db": -11,
+  "why": "later jet flies past"
+ },
+ {
+  "t": 29.75,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: host close-up"
+ },
+ {
+  "t": 30.05,
+  "id": "2086",
+  "db": -7,
+  "why": "sign 1 chime"
+ },
+ {
+  "t": 30.37,
+  "id": "2086",
+  "db": -7,
+  "why": "sign 2 chime"
+ },
+ {
+  "t": 31.45,
+  "id": "1796",
+  "db": -8,
+  "why": "pull back to the signs"
+ },
+ {
+  "t": 32.45,
+  "id": "2086",
+  "db": -7,
+  "why": "One: sign 1 chime again"
+ },
+ {
+  "t": 33.15,
+  "id": "2086",
+  "db": -7,
+  "why": "Two: sign 2 chime again"
+ },
+ {
+  "t": 33.74,
+  "id": "2363",
+  "db": -11,
+  "why": "applause"
+ },
+ {
+  "t": 1.0,
+  "id": "0265",
+  "db": -6,
+  "why": "small waves at the pontoon",
+  "bed": true
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -6,
+  "why": "sea wind",
+  "bed": true
+ },
+ {
+  "t": 10.7,
+  "id": "0904",
+  "db": -7,
+  "why": "apron wind",
+  "bed": true
+ },
+ {
+  "t": 27.3,
+  "id": "0935",
+  "db": -9,
+  "why": "birds after the pivot",
+  "bed": true
+ }
+]

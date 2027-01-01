@@ -1,0 +1,790 @@
+[
+ {
+  "t": 0,
+  "id": "0265",
+  "db": -4,
+  "why": "small waves at the bridge",
+  "bed": true
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -6,
+  "why": "sea wind",
+  "bed": true
+ },
+ {
+  "t": 2.0,
+  "id": "0935",
+  "db": -9,
+  "why": "gulls and birds on the bluff",
+  "bed": true
+ },
+ {
+  "t": 31.8,
+  "id": "0904",
+  "db": -2,
+  "why": "storm wind swells",
+  "bed": true
+ },
+ {
+  "t": 57.0,
+  "id": "0265",
+  "db": -5,
+  "why": "waves after the plunge",
+  "bed": true
+ },
+ {
+  "t": 59.7,
+  "id": "0935",
+  "db": -7,
+  "why": "birds, sunny again",
+  "bed": true
+ },
+ {
+  "t": 45.0,
+  "id": "0137",
+  "db": -8,
+  "why": "professor runs",
+  "bed": true
+ },
+ {
+  "t": 0.05,
+  "id": "1796",
+  "db": -5,
+  "why": "whoosh: camera pushes toward the twisting deck"
+ },
+ {
+  "t": 0.45,
+  "id": "0302",
+  "db": -9,
+  "why": "deck creaks"
+ },
+ {
+  "t": 1.89,
+  "id": "0572",
+  "db": -8,
+  "why": "glide over the bluff to the Tacoma board"
+ },
+ {
+  "t": 3.72,
+  "id": "0648",
+  "db": -7,
+  "why": "1940 board pops"
+ },
+ {
+  "t": 3.8,
+  "id": "1417",
+  "db": -11,
+  "why": "1940 digits roll"
+ },
+ {
+  "t": 4.05,
+  "id": "1417",
+  "db": -11,
+  "why": "1940 digits roll"
+ },
+ {
+  "t": 4.3,
+  "id": "1417",
+  "db": -11,
+  "why": "1940 digits roll"
+ },
+ {
+  "t": 4.6,
+  "id": "1798",
+  "db": -8,
+  "why": "cut to the $6.4M board"
+ },
+ {
+  "t": 4.78,
+  "id": "1417",
+  "db": -10,
+  "why": "cost counter ticks"
+ },
+ {
+  "t": 4.98,
+  "id": "1417",
+  "db": -10,
+  "why": "cost counter ticks"
+ },
+ {
+  "t": 5.18,
+  "id": "1417",
+  "db": -10,
+  "why": "cost counter ticks"
+ },
+ {
+  "t": 5.38,
+  "id": "1417",
+  "db": -10,
+  "why": "cost counter ticks"
+ },
+ {
+  "t": 5.7,
+  "id": "2531",
+  "db": -7,
+  "why": "cost bell"
+ },
+ {
+  "t": 4.9,
+  "id": "0236",
+  "db": -12,
+  "why": "workers cheer"
+ },
+ {
+  "t": 6.64,
+  "id": "0194",
+  "db": -10,
+  "why": "coins fly into the briefcase"
+ },
+ {
+  "t": 6.98,
+  "id": "0194",
+  "db": -10,
+  "why": "coins fly into the briefcase"
+ },
+ {
+  "t": 7.53,
+  "id": "0648",
+  "db": -8,
+  "why": "New York expert strides in"
+ },
+ {
+  "t": 8.26,
+  "id": "0572",
+  "db": -8,
+  "why": "truss slides out"
+ },
+ {
+  "t": 8.93,
+  "id": "2358",
+  "db": -8,
+  "why": "truss clank"
+ },
+ {
+  "t": 9.69,
+  "id": "0573",
+  "db": -8,
+  "why": "girder slides in"
+ },
+ {
+  "t": 10.7,
+  "id": "2338",
+  "db": -8,
+  "why": "8 FT board thud"
+ },
+ {
+  "t": 10.97,
+  "id": "2086",
+  "db": -9,
+  "why": "8 FT ping"
+ },
+ {
+  "t": 11.43,
+  "id": "1798",
+  "db": -8,
+  "why": "cut to the bouncing deck"
+ },
+ {
+  "t": 11.7,
+  "id": "0302",
+  "db": -8,
+  "why": "deck bounce creak"
+ },
+ {
+  "t": 14.2,
+  "id": "0302",
+  "db": -8,
+  "why": "deck bounce creak"
+ },
+ {
+  "t": 16.0,
+  "id": "0302",
+  "db": -8,
+  "why": "deck bounce creak"
+ },
+ {
+  "t": 12.82,
+  "id": "1489",
+  "db": -11,
+  "why": "workers hammer"
+ },
+ {
+  "t": 13.16,
+  "id": "1489",
+  "db": -11,
+  "why": "workers hammer"
+ },
+ {
+  "t": 13.5,
+  "id": "1489",
+  "db": -11,
+  "why": "workers hammer"
+ },
+ {
+  "t": 13.84,
+  "id": "1489",
+  "db": -11,
+  "why": "workers hammer"
+ },
+ {
+  "t": 13.99,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the Gertie board"
+ },
+ {
+  "t": 14.81,
+  "id": "0648",
+  "db": -7,
+  "why": "GALLOPING GERTIE board pops"
+ },
+ {
+  "t": 14.15,
+  "id": "1489",
+  "db": -15,
+  "why": "hooves"
+ },
+ {
+  "t": 14.45,
+  "id": "1489",
+  "db": -15,
+  "why": "hooves"
+ },
+ {
+  "t": 14.75,
+  "id": "1489",
+  "db": -15,
+  "why": "hooves"
+ },
+ {
+  "t": 15.05,
+  "id": "1489",
+  "db": -15,
+  "why": "hooves"
+ },
+ {
+  "t": 15.35,
+  "id": "1489",
+  "db": -15,
+  "why": "hooves"
+ },
+ {
+  "t": 16.07,
+  "id": "1430",
+  "db": -8,
+  "why": "lemon bite"
+ },
+ {
+  "t": 17.07,
+  "id": "1405",
+  "db": -9,
+  "why": "queasy groan"
+ },
+ {
+  "t": 17.61,
+  "id": "1798",
+  "db": -8,
+  "why": "cut under the deck"
+ },
+ {
+  "t": 18.71,
+  "id": "2358",
+  "db": -9,
+  "why": "jack clank"
+ },
+ {
+  "t": 19.3,
+  "id": "2359",
+  "db": -9,
+  "why": "jack clank"
+ },
+ {
+  "t": 20.0,
+  "id": "2338",
+  "db": -3,
+  "why": "NO EFFECT stamp"
+ },
+ {
+  "t": 20.7,
+  "id": "0573",
+  "db": -9,
+  "why": "cut to the tie-down cables"
+ },
+ {
+  "t": 20.88,
+  "id": "2359",
+  "db": -10,
+  "why": "cable clank"
+ },
+ {
+  "t": 21.18,
+  "id": "2359",
+  "db": -10,
+  "why": "cable clank"
+ },
+ {
+  "t": 21.61,
+  "id": "2359",
+  "db": -10,
+  "why": "cable clank"
+ },
+ {
+  "t": 22.36,
+  "id": "0128",
+  "db": -6,
+  "why": "cable whips"
+ },
+ {
+  "t": 22.39,
+  "id": "1588",
+  "db": -4,
+  "why": "cable snaps"
+ },
+ {
+  "t": 22.94,
+  "id": "1798",
+  "db": -8,
+  "why": "cut to the lab"
+ },
+ {
+  "t": 22.99,
+  "id": "0137",
+  "db": -8,
+  "why": "steps to the lab",
+  "bed": true
+ },
+ {
+  "t": 23.85,
+  "id": "0648",
+  "db": -8,
+  "why": "professor hired pop"
+ },
+ {
+  "t": 24.92,
+  "id": "0573",
+  "db": -10,
+  "why": "cut inside the tunnel"
+ },
+ {
+  "t": 26.16,
+  "id": "0572",
+  "db": -10,
+  "why": "wind hits the solid deck"
+ },
+ {
+  "t": 27.39,
+  "id": "0302",
+  "db": -8,
+  "why": "model creaks and twists"
+ },
+ {
+  "t": 27.82,
+  "id": "0302",
+  "db": -8,
+  "why": "model creaks and twists"
+ },
+ {
+  "t": 28.32,
+  "id": "0302",
+  "db": -8,
+  "why": "model creaks and twists"
+ },
+ {
+  "t": 27.51,
+  "id": "1405",
+  "db": -8,
+  "why": "professor gasps"
+ },
+ {
+  "t": 29.23,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the contract desk"
+ },
+ {
+  "t": 29.9,
+  "id": "1489",
+  "db": -17,
+  "why": "pen taps"
+ },
+ {
+  "t": 30.8,
+  "id": "1489",
+  "db": -17,
+  "why": "pen taps"
+ },
+ {
+  "t": 31.6,
+  "id": "1489",
+  "db": -17,
+  "why": "pen taps"
+ },
+ {
+  "t": 31.81,
+  "id": "2797",
+  "db": -7,
+  "why": "calendar page"
+ },
+ {
+  "t": 32.16,
+  "id": "3115",
+  "db": -14,
+  "why": "distant thunder"
+ },
+ {
+  "t": 34.47,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 34.61,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 34.75,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 34.89,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 35.03,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 35.17,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 35.31,
+  "id": "1417",
+  "db": -10,
+  "why": "wind gauge ticks"
+ },
+ {
+  "t": 35.43,
+  "id": "2531",
+  "db": -8,
+  "why": "42 mph bell"
+ },
+ {
+  "t": 35.92,
+  "id": "1417",
+  "db": -8,
+  "why": "clock 10:03"
+ },
+ {
+  "t": 36.65,
+  "id": "0302",
+  "db": -7,
+  "why": "deck starts to creak"
+ },
+ {
+  "t": 37.95,
+  "id": "1417",
+  "db": -8,
+  "why": "clock 10:07"
+ },
+ {
+  "t": 38.8,
+  "id": "0302",
+  "db": -7,
+  "why": "deck groans"
+ },
+ {
+  "t": 39.5,
+  "id": "0302",
+  "db": -7,
+  "why": "deck groans"
+ },
+ {
+  "t": 39.99,
+  "id": "0302",
+  "db": -7,
+  "why": "deck groans"
+ },
+ {
+  "t": 39.99,
+  "id": "2531",
+  "db": -7,
+  "why": "45 degrees ping"
+ },
+ {
+  "t": 41.14,
+  "id": "0236",
+  "db": -13,
+  "why": "people safe cheer"
+ },
+ {
+  "t": 41.94,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to Tubby"
+ },
+ {
+  "t": 46.3,
+  "id": "0655",
+  "db": -9,
+  "why": "car door"
+ },
+ {
+  "t": 46.96,
+  "id": "1588",
+  "db": -5,
+  "why": "Tubby snaps"
+ },
+ {
+  "t": 47.01,
+  "id": "1430",
+  "db": -9,
+  "why": "chomp"
+ },
+ {
+  "t": 47.16,
+  "id": "1405",
+  "db": -8,
+  "why": "professor yelps"
+ },
+ {
+  "t": 42.9,
+  "id": "0302",
+  "db": -9,
+  "why": "deck sways under the car"
+ },
+ {
+  "t": 43.7,
+  "id": "0302",
+  "db": -9,
+  "why": "deck sways under the car"
+ },
+ {
+  "t": 44.5,
+  "id": "0302",
+  "db": -9,
+  "why": "deck sways under the car"
+ },
+ {
+  "t": 42.34,
+  "id": "0648",
+  "db": -9,
+  "why": "TUBBY tag pops"
+ },
+ {
+  "t": 45.08,
+  "id": "0137",
+  "db": -12,
+  "why": "professor runs on"
+ },
+ {
+  "t": 47.5,
+  "id": "1796",
+  "db": -8,
+  "why": "cut to the diagram: wing"
+ },
+ {
+  "t": 49.27,
+  "id": "1417",
+  "db": -9,
+  "why": "twist tick"
+ },
+ {
+  "t": 50.99,
+  "id": "0573",
+  "db": -9,
+  "why": "wind pushes harder: whoosh"
+ },
+ {
+  "t": 52.94,
+  "id": "0572",
+  "db": -9,
+  "why": "loop spins: whoosh"
+ },
+ {
+  "t": 53.48,
+  "id": "2338",
+  "db": -6,
+  "why": "no brakes thud"
+ },
+ {
+  "t": 54.17,
+  "id": "1417",
+  "db": -8,
+  "why": "clock 11:02"
+ },
+ {
+  "t": 55.16,
+  "id": "2086",
+  "db": -9,
+  "why": "600 FT ping"
+ },
+ {
+  "t": 56.61,
+  "id": "2338",
+  "db": -2,
+  "why": "deck breaks free"
+ },
+ {
+  "t": 56.61,
+  "id": "3115",
+  "db": -9,
+  "why": "rumble as the section falls"
+ },
+ {
+  "t": 57.37,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 57.5,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 57.63,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 57.76,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 57.89,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 58.02,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 58.15,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 58.28,
+  "id": "1417",
+  "db": -11,
+  "why": "195 FT counter ticks"
+ },
+ {
+  "t": 58.81,
+  "id": "1519",
+  "db": -2,
+  "why": "splash"
+ },
+ {
+  "t": 58.93,
+  "id": "1529",
+  "db": -5,
+  "why": "splash 2"
+ },
+ {
+  "t": 58.81,
+  "id": "3113",
+  "db": -9,
+  "why": "deep boom"
+ },
+ {
+  "t": 59.7,
+  "id": "1798",
+  "db": -8,
+  "why": "cut to sunshine"
+ },
+ {
+  "t": 60.27,
+  "id": "0194",
+  "db": -10,
+  "why": "money bags"
+ },
+ {
+  "t": 60.48,
+  "id": "0194",
+  "db": -10,
+  "why": "money bags"
+ },
+ {
+  "t": 60.7,
+  "id": "0194",
+  "db": -10,
+  "why": "money bags"
+ },
+ {
+  "t": 61.2,
+  "id": "0572",
+  "db": -10,
+  "why": "cut to the tunnel"
+ },
+ {
+  "t": 62.28,
+  "id": "0573",
+  "db": -10,
+  "why": "fan spins up"
+ },
+ {
+  "t": 63.38,
+  "id": "0648",
+  "db": -6,
+  "why": "pretzel pops"
+ },
+ {
+  "t": 63.73,
+  "id": "2086",
+  "db": -8,
+  "why": "pretzel chime"
+ },
+ {
+  "t": 64.38,
+  "id": "1798",
+  "db": -9,
+  "why": "pull back to the signs"
+ },
+ {
+  "t": 64.75,
+  "id": "2086",
+  "db": -7,
+  "why": "sign 1 chime"
+ },
+ {
+  "t": 64.99,
+  "id": "2086",
+  "db": -7,
+  "why": "sign 2 chime"
+ },
+ {
+  "t": 65.33,
+  "id": "2363",
+  "db": -10,
+  "why": "applause"
+ },
+ {
+  "t": 66.1,
+  "id": "1482",
+  "db": -9,
+  "why": "ending gong"
+ }
+]

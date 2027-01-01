@@ -1,0 +1,572 @@
+[
+ {
+  "text": "Your",
+  "start": 0.068,
+  "end": 0.227
+ },
+ {
+  "text": "airplane",
+  "start": 0.239,
+  "end": 0.693
+ },
+ {
+  "text": "window",
+  "start": 0.705,
+  "end": 1.08
+ },
+ {
+  "text": "has",
+  "start": 1.091,
+  "end": 1.295
+ },
+ {
+  "text": "a",
+  "start": 1.307,
+  "end": 1.364
+ },
+ {
+  "text": "tiny",
+  "start": 1.375,
+  "end": 1.693
+ },
+ {
+  "text": "hole",
+  "start": 1.705,
+  "end": 2.091
+ },
+ {
+  "text": "On",
+  "start": 2.183,
+  "end": 2.297
+ },
+ {
+  "text": "purpose",
+  "start": 2.308,
+  "end": 2.865
+ },
+ {
+  "text": "That",
+  "start": 2.967,
+  "end": 3.149
+ },
+ {
+  "text": "window",
+  "start": 3.16,
+  "end": 3.581
+ },
+ {
+  "text": "isn't",
+  "start": 3.592,
+  "end": 3.899
+ },
+ {
+  "text": "one",
+  "start": 3.91,
+  "end": 4.138
+ },
+ {
+  "text": "pane",
+  "start": 4.149,
+  "end": 4.558
+ },
+ {
+  "text": "It's",
+  "start": 4.64,
+  "end": 4.78
+ },
+ {
+  "text": "three",
+  "start": 4.791,
+  "end": 5.212
+ },
+ {
+  "text": "made",
+  "start": 5.235,
+  "end": 5.496
+ },
+ {
+  "text": "of",
+  "start": 5.507,
+  "end": 5.587
+ },
+ {
+  "text": "stretched",
+  "start": 5.598,
+  "end": 6.03
+ },
+ {
+  "text": "acrylic",
+  "start": 6.041,
+  "end": 6.621
+ },
+ {
+  "text": "The",
+  "start": 6.679,
+  "end": 6.735
+ },
+ {
+  "text": "tiny",
+  "start": 6.747,
+  "end": 7.076
+ },
+ {
+  "text": "hole",
+  "start": 7.088,
+  "end": 7.326
+ },
+ {
+  "text": "sits",
+  "start": 7.338,
+  "end": 7.747
+ },
+ {
+  "text": "in",
+  "start": 7.758,
+  "end": 7.895
+ },
+ {
+  "text": "the",
+  "start": 7.906,
+  "end": 7.974
+ },
+ {
+  "text": "middle",
+  "start": 7.985,
+  "end": 8.235
+ },
+ {
+  "text": "one",
+  "start": 8.247,
+  "end": 8.554
+ },
+ {
+  "text": "So",
+  "start": 8.725,
+  "end": 8.816
+ },
+ {
+  "text": "the",
+  "start": 8.885,
+  "end": 8.975
+ },
+ {
+  "text": "cabin",
+  "start": 8.987,
+  "end": 9.396
+ },
+ {
+  "text": "air",
+  "start": 9.407,
+  "end": 9.646
+ },
+ {
+  "text": "leaks",
+  "start": 9.657,
+  "end": 9.93
+ },
+ {
+  "text": "out",
+  "start": 9.941,
+  "end": 10.26
+ },
+ {
+  "text": "No.",
+  "start": 10.264,
+  "end": 10.502
+ },
+ {
+  "text": "Up",
+  "start": 10.641,
+  "end": 10.732
+ },
+ {
+  "text": "high",
+  "start": 10.744,
+  "end": 11.13
+ },
+ {
+  "text": "the",
+  "start": 11.28,
+  "end": 11.371
+ },
+ {
+  "text": "air",
+  "start": 11.383,
+  "end": 11.599
+ },
+ {
+  "text": "inside",
+  "start": 11.61,
+  "end": 12.019
+ },
+ {
+  "text": "pushes",
+  "start": 12.03,
+  "end": 12.326
+ },
+ {
+  "text": "hard",
+  "start": 12.337,
+  "end": 12.587
+ },
+ {
+  "text": "to",
+  "start": 12.599,
+  "end": 12.667
+ },
+ {
+  "text": "get",
+  "start": 12.678,
+  "end": 12.826
+ },
+ {
+  "text": "out",
+  "start": 12.837,
+  "end": 13.11
+ },
+ {
+  "text": "The",
+  "start": 13.172,
+  "end": 13.252
+ },
+ {
+  "text": "thin",
+  "start": 13.263,
+  "end": 13.513
+ },
+ {
+  "text": "air",
+  "start": 13.525,
+  "end": 13.854
+ },
+ {
+  "text": "outside",
+  "start": 13.865,
+  "end": 14.365
+ },
+ {
+  "text": "barely",
+  "start": 14.377,
+  "end": 14.672
+ },
+ {
+  "text": "pushes",
+  "start": 14.684,
+  "end": 15.047
+ },
+ {
+  "text": "back",
+  "start": 15.059,
+  "end": 15.479
+ },
+ {
+  "text": "The",
+  "start": 15.541,
+  "end": 15.598
+ },
+ {
+  "text": "hole",
+  "start": 15.61,
+  "end": 15.825
+ },
+ {
+  "text": "passes",
+  "start": 15.837,
+  "end": 16.314
+ },
+ {
+  "text": "that",
+  "start": 16.325,
+  "end": 16.507
+ },
+ {
+  "text": "push",
+  "start": 16.519,
+  "end": 16.803
+ },
+ {
+  "text": "through",
+  "start": 16.814,
+  "end": 16.973
+ },
+ {
+  "text": "the",
+  "start": 16.985,
+  "end": 17.053
+ },
+ {
+  "text": "middle",
+  "start": 17.064,
+  "end": 17.291
+ },
+ {
+  "text": "pane",
+  "start": 17.303,
+  "end": 17.621
+ },
+ {
+  "text": "so",
+  "start": 17.644,
+  "end": 17.814
+ },
+ {
+  "text": "the",
+  "start": 17.825,
+  "end": 17.916
+ },
+ {
+  "text": "outer",
+  "start": 17.928,
+  "end": 18.2
+ },
+ {
+  "text": "pane",
+  "start": 18.212,
+  "end": 18.473
+ },
+ {
+  "text": "takes",
+  "start": 18.485,
+  "end": 18.735
+ },
+ {
+  "text": "the",
+  "start": 18.746,
+  "end": 18.825
+ },
+ {
+  "text": "load",
+  "start": 18.837,
+  "end": 19.235
+ },
+ {
+  "text": "And",
+  "start": 19.318,
+  "end": 19.409
+ },
+ {
+  "text": "if",
+  "start": 19.42,
+  "end": 19.545
+ },
+ {
+  "text": "a",
+  "start": 19.557,
+  "end": 19.636
+ },
+ {
+  "text": "pane",
+  "start": 19.648,
+  "end": 19.955
+ },
+ {
+  "text": "ever",
+  "start": 19.966,
+  "end": 20.205
+ },
+ {
+  "text": "fails",
+  "start": 20.216,
+  "end": 20.727
+ },
+ {
+  "text": "it",
+  "start": 20.75,
+  "end": 20.852
+ },
+ {
+  "text": "should",
+  "start": 20.864,
+  "end": 21.045
+ },
+ {
+  "text": "be",
+  "start": 21.057,
+  "end": 21.182
+ },
+ {
+  "text": "the",
+  "start": 21.193,
+  "end": 21.295
+ },
+ {
+  "text": "one",
+  "start": 21.307,
+  "end": 21.557
+ },
+ {
+  "text": "farthest",
+  "start": 21.568,
+  "end": 22.045
+ },
+ {
+  "text": "from",
+  "start": 22.057,
+  "end": 22.216
+ },
+ {
+  "text": "you",
+  "start": 22.227,
+  "end": 22.477
+ },
+ {
+  "text": "The",
+  "start": 22.6,
+  "end": 22.656
+ },
+ {
+  "text": "same",
+  "start": 22.668,
+  "end": 22.94
+ },
+ {
+  "text": "hole",
+  "start": 22.952,
+  "end": 23.236
+ },
+ {
+  "text": "does",
+  "start": 23.247,
+  "end": 23.429
+ },
+ {
+  "text": "a",
+  "start": 23.44,
+  "end": 23.497
+ },
+ {
+  "text": "second",
+  "start": 23.509,
+  "end": 23.861
+ },
+ {
+  "text": "job",
+  "start": 23.872,
+  "end": 24.259
+ },
+ {
+  "text": "It",
+  "start": 24.283,
+  "end": 24.419
+ },
+ {
+  "text": "lets",
+  "start": 24.43,
+  "end": 24.646
+ },
+ {
+  "text": "moisture",
+  "start": 24.658,
+  "end": 25.067
+ },
+ {
+  "text": "escape",
+  "start": 25.078,
+  "end": 25.521
+ },
+ {
+  "text": "so",
+  "start": 25.544,
+  "end": 25.715
+ },
+ {
+  "text": "your",
+  "start": 25.726,
+  "end": 25.874
+ },
+ {
+  "text": "view",
+  "start": 25.885,
+  "end": 26.124
+ },
+ {
+  "text": "doesn't",
+  "start": 26.135,
+  "end": 26.43
+ },
+ {
+  "text": "fog",
+  "start": 26.442,
+  "end": 26.874
+ },
+ {
+  "text": "So",
+  "start": 26.95,
+  "end": 27.097
+ },
+ {
+  "text": "the",
+  "start": 27.109,
+  "end": 27.2
+ },
+ {
+  "text": "one",
+  "start": 27.211,
+  "end": 27.416
+ },
+ {
+  "text": "thing",
+  "start": 27.427,
+  "end": 27.632
+ },
+ {
+  "text": "on",
+  "start": 27.643,
+  "end": 27.757
+ },
+ {
+  "text": "that",
+  "start": 27.768,
+  "end": 27.95
+ },
+ {
+  "text": "window",
+  "start": 27.961,
+  "end": 28.325
+ },
+ {
+  "text": "that",
+  "start": 28.336,
+  "end": 28.507
+ },
+ {
+  "text": "looks",
+  "start": 28.518,
+  "end": 28.745
+ },
+ {
+  "text": "broken",
+  "start": 28.757,
+  "end": 29.188
+ },
+ {
+  "text": "is",
+  "start": 29.2,
+  "end": 29.37
+ },
+ {
+  "text": "there",
+  "start": 29.382,
+  "end": 29.609
+ },
+ {
+  "text": "to",
+  "start": 29.62,
+  "end": 29.711
+ },
+ {
+  "text": "keep",
+  "start": 29.723,
+  "end": 29.927
+ },
+ {
+  "text": "it",
+  "start": 29.938,
+  "end": 30.018
+ },
+ {
+  "text": "working",
+  "start": 30.029,
+  "end": 30.495
+ }
+]

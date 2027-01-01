@@ -1,0 +1,9 @@
+BigSoundBank recordings (CC0 / WTFPL / public domain, see films/ai-photo-rescue/sfx/LICENSE.txt):
+0303  outer pane takes the load
+0648  LEAK? board pops; NO board slams in; ON PURPOSE board pops; PUSH gauge pops; TAKES THE LOAD pops; pane name 1 pops; pane name 2 pops; pane name 3 pops
+0904  air outside the cabin (bed)
+1417  cabin arrows arrive
+1588  ghost crack
+1796  fog drawn into the hole; panes pull apart; pull back reveal; push flows through the hole; push in on the hole
+1798  back at the window; cut to the pane demo; cut to the passenger; cut to the side view; cut to the worried passenger; cut: what if a pane fails; push to the middle pane; swing to the outside air
+2086  FARTHEST FROM YOU chime; NO FOG chime; the hole: chime

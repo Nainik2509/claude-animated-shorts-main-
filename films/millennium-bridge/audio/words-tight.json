@@ -1,0 +1,642 @@
+[
+ {
+  "text": "A",
+  "start": 0.075,
+  "end": 0.108
+ },
+ {
+  "text": "new",
+  "start": 0.119,
+  "end": 0.356
+ },
+ {
+  "text": "bridge",
+  "start": 0.366,
+  "end": 0.657
+ },
+ {
+  "text": "swayed",
+  "start": 0.668,
+  "end": 1.056
+ },
+ {
+  "text": "And",
+  "start": 1.179,
+  "end": 1.276
+ },
+ {
+  "text": "the",
+  "start": 1.286,
+  "end": 1.362
+ },
+ {
+  "text": "crowd",
+  "start": 1.373,
+  "end": 1.76
+ },
+ {
+  "text": "made",
+  "start": 1.771,
+  "end": 1.944
+ },
+ {
+  "text": "it",
+  "start": 1.954,
+  "end": 2.051
+ },
+ {
+  "text": "worse",
+  "start": 2.062,
+  "end": 2.515
+ },
+ {
+  "text": "London",
+  "start": 2.609,
+  "end": 3.029
+ },
+ {
+  "text": "June 2000",
+  "start": 3.051,
+  "end": 4.02
+ },
+ {
+  "text": "The",
+  "start": 4.115,
+  "end": 4.168
+ },
+ {
+  "text": "Millennium",
+  "start": 4.179,
+  "end": 4.632
+ },
+ {
+  "text": "Bridge",
+  "start": 4.643,
+  "end": 4.944
+ },
+ {
+  "text": "opens",
+  "start": 4.955,
+  "end": 5.451
+ },
+ {
+  "text": "Up",
+  "start": 5.565,
+  "end": 5.706
+ },
+ {
+  "text": "to",
+  "start": 5.716,
+  "end": 5.824
+ },
+ {
+  "text": "two",
+  "start": 5.835,
+  "end": 5.953
+ },
+ {
+  "text": "thousand",
+  "start": 5.964,
+  "end": 6.255
+ },
+ {
+  "text": "people",
+  "start": 6.266,
+  "end": 6.6
+ },
+ {
+  "text": "are",
+  "start": 6.611,
+  "end": 6.826
+ },
+ {
+  "text": "on",
+  "start": 6.837,
+  "end": 6.999
+ },
+ {
+  "text": "it",
+  "start": 7.01,
+  "end": 7.171
+ },
+ {
+  "text": "at",
+  "start": 7.182,
+  "end": 7.311
+ },
+ {
+  "text": "once",
+  "start": 7.322,
+  "end": 7.775
+ },
+ {
+  "text": "It",
+  "start": 7.85,
+  "end": 7.962
+ },
+ {
+  "text": "moves",
+  "start": 7.973,
+  "end": 8.243
+ },
+ {
+  "text": "sideways",
+  "start": 8.253,
+  "end": 8.878
+ },
+ {
+  "text": "About",
+  "start": 8.957,
+  "end": 9.248
+ },
+ {
+  "text": "seven",
+  "start": 9.259,
+  "end": 9.572
+ },
+ {
+  "text": "centimetres",
+  "start": 9.582,
+  "end": 10.218
+ },
+ {
+  "text": "at",
+  "start": 10.229,
+  "end": 10.358
+ },
+ {
+  "text": "most",
+  "start": 10.369,
+  "end": 10.832
+ },
+ {
+  "text": "Walkers",
+  "start": 10.924,
+  "end": 11.312
+ },
+ {
+  "text": "feel",
+  "start": 11.323,
+  "end": 11.581
+ },
+ {
+  "text": "it",
+  "start": 11.592,
+  "end": 11.79
+ },
+ {
+  "text": "To",
+  "start": 11.832,
+  "end": 11.896
+ },
+ {
+  "text": "stay",
+  "start": 11.907,
+  "end": 12.166
+ },
+ {
+  "text": "balanced",
+  "start": 12.176,
+  "end": 12.715
+ },
+ {
+  "text": "they",
+  "start": 12.737,
+  "end": 12.855
+ },
+ {
+  "text": "step",
+  "start": 12.866,
+  "end": 13.157
+ },
+ {
+  "text": "wider",
+  "start": 13.168,
+  "end": 13.588
+ },
+ {
+  "text": "and",
+  "start": 13.61,
+  "end": 13.771
+ },
+ {
+  "text": "many",
+  "start": 13.782,
+  "end": 13.998
+ },
+ {
+  "text": "fall",
+  "start": 14.008,
+  "end": 14.278
+ },
+ {
+  "text": "in",
+  "start": 14.288,
+  "end": 14.364
+ },
+ {
+  "text": "time",
+  "start": 14.375,
+  "end": 14.676
+ },
+ {
+  "text": "with",
+  "start": 14.687,
+  "end": 14.784
+ },
+ {
+  "text": "the",
+  "start": 14.795,
+  "end": 14.87
+ },
+ {
+  "text": "sway",
+  "start": 14.881,
+  "end": 15.28
+ },
+ {
+  "text": "Now",
+  "start": 15.385,
+  "end": 15.568
+ },
+ {
+  "text": "their",
+  "start": 15.579,
+  "end": 15.719
+ },
+ {
+  "text": "footsteps",
+  "start": 15.73,
+  "end": 16.247
+ },
+ {
+  "text": "keep",
+  "start": 16.258,
+  "end": 16.548
+ },
+ {
+  "text": "pushing",
+  "start": 16.559,
+  "end": 16.904
+ },
+ {
+  "text": "the",
+  "start": 16.915,
+  "end": 17.001
+ },
+ {
+  "text": "bridge",
+  "start": 17.012,
+  "end": 17.346
+ },
+ {
+  "text": "the",
+  "start": 17.357,
+  "end": 17.421
+ },
+ {
+  "text": "same",
+  "start": 17.432,
+  "end": 17.691
+ },
+ {
+  "text": "way",
+  "start": 17.701,
+  "end": 18.003
+ },
+ {
+  "text": "The",
+  "start": 18.106,
+  "end": 18.16
+ },
+ {
+  "text": "sway",
+  "start": 18.171,
+  "end": 18.441
+ },
+ {
+  "text": "grows",
+  "start": 18.451,
+  "end": 18.925
+ },
+ {
+  "text": "So",
+  "start": 19.031,
+  "end": 19.171
+ },
+ {
+  "text": "do",
+  "start": 19.182,
+  "end": 19.365
+ },
+ {
+  "text": "the",
+  "start": 19.376,
+  "end": 19.473
+ },
+ {
+  "text": "pushes",
+  "start": 19.484,
+  "end": 19.99
+ },
+ {
+  "text": "A",
+  "start": 20.09,
+  "end": 20.143
+ },
+ {
+  "text": "loop",
+  "start": 20.154,
+  "end": 20.477
+ },
+ {
+  "text": "Nobody",
+  "start": 20.591,
+  "end": 20.947
+ },
+ {
+  "text": "had",
+  "start": 20.958,
+  "end": 21.152
+ },
+ {
+  "text": "designed",
+  "start": 21.163,
+  "end": 21.615
+ },
+ {
+  "text": "for",
+  "start": 21.626,
+  "end": 21.82
+ },
+ {
+  "text": "it",
+  "start": 21.831,
+  "end": 22.01
+ },
+ {
+  "text": "Two",
+  "start": 22.051,
+  "end": 22.18
+ },
+ {
+  "text": "days",
+  "start": 22.191,
+  "end": 22.439
+ },
+ {
+  "text": "after",
+  "start": 22.45,
+  "end": 22.751
+ },
+ {
+  "text": "opening",
+  "start": 22.762,
+  "end": 23.161
+ },
+ {
+  "text": "the",
+  "start": 23.312,
+  "end": 23.398
+ },
+ {
+  "text": "bridge",
+  "start": 23.409,
+  "end": 23.732
+ },
+ {
+  "text": "was",
+  "start": 23.743,
+  "end": 23.894
+ },
+ {
+  "text": "closed",
+  "start": 23.905,
+  "end": 24.422
+ },
+ {
+  "text": "Engineers",
+  "start": 24.537,
+  "end": 25.011
+ },
+ {
+  "text": "tested",
+  "start": 25.022,
+  "end": 25.366
+ },
+ {
+  "text": "crowds",
+  "start": 25.377,
+  "end": 25.895
+ },
+ {
+  "text": "then",
+  "start": 25.97,
+  "end": 26.21
+ },
+ {
+  "text": "fitted",
+  "start": 26.22,
+  "end": 26.533
+ },
+ {
+  "text": "thirty-seven",
+  "start": 26.544,
+  "end": 27.028
+ },
+ {
+  "text": "fluid",
+  "start": 27.039,
+  "end": 27.319
+ },
+ {
+  "text": "dampers",
+  "start": 27.33,
+  "end": 27.794
+ },
+ {
+  "text": "and",
+  "start": 27.804,
+  "end": 27.944
+ },
+ {
+  "text": "more",
+  "start": 27.955,
+  "end": 28.16
+ },
+ {
+  "text": "than",
+  "start": 28.171,
+  "end": 28.3
+ },
+ {
+  "text": "fifty",
+  "start": 28.311,
+  "end": 28.58
+ },
+ {
+  "text": "tuned",
+  "start": 28.591,
+  "end": 28.828
+ },
+ {
+  "text": "mass",
+  "start": 28.839,
+  "end": 29.076
+ },
+ {
+  "text": "dampers",
+  "start": 29.087,
+  "end": 29.572
+ },
+ {
+  "text": "It",
+  "start": 29.641,
+  "end": 29.813
+ },
+ {
+  "text": "reopened",
+  "start": 29.824,
+  "end": 30.309
+ },
+ {
+  "text": "in",
+  "start": 30.32,
+  "end": 30.471
+ },
+ {
+  "text": "February 2002",
+  "start": 30.481,
+  "end": 31.742
+ },
+ {
+  "text": "The",
+  "start": 31.849,
+  "end": 31.903
+ },
+ {
+  "text": "steel",
+  "start": 31.914,
+  "end": 32.313
+ },
+ {
+  "text": "was",
+  "start": 32.324,
+  "end": 32.517
+ },
+ {
+  "text": "never",
+  "start": 32.528,
+  "end": 32.808
+ },
+ {
+  "text": "the",
+  "start": 32.819,
+  "end": 32.905
+ },
+ {
+  "text": "problem",
+  "start": 32.916,
+  "end": 33.444
+ },
+ {
+  "text": "The",
+  "start": 33.569,
+  "end": 33.634
+ },
+ {
+  "text": "crowd",
+  "start": 33.645,
+  "end": 34.054
+ },
+ {
+  "text": "was",
+  "start": 34.065,
+  "end": 34.216
+ },
+ {
+  "text": "a",
+  "start": 34.226,
+  "end": 34.302
+ },
+ {
+  "text": "part",
+  "start": 34.313,
+  "end": 34.614
+ },
+ {
+  "text": "nobody",
+  "start": 34.625,
+  "end": 34.991
+ },
+ {
+  "text": "had",
+  "start": 35.002,
+  "end": 35.153
+ },
+ {
+  "text": "counted",
+  "start": 35.164,
+  "end": 35.66
+ },
+ {
+  "text": "Have",
+  "start": 35.714,
+  "end": 35.854
+ },
+ {
+  "text": "you",
+  "start": 35.865,
+  "end": 36.038
+ },
+ {
+  "text": "ever",
+  "start": 36.048,
+  "end": 36.307
+ },
+ {
+  "text": "felt",
+  "start": 36.318,
+  "end": 36.576
+ },
+ {
+  "text": "a",
+  "start": 36.587,
+  "end": 36.652
+ },
+ {
+  "text": "crowd",
+  "start": 36.663,
+  "end": 37.126
+ },
+ {
+  "text": "make",
+  "start": 37.137,
+  "end": 37.32
+ },
+ {
+  "text": "something",
+  "start": 37.331,
+  "end": 37.665
+ },
+ {
+  "text": "move",
+  "start": 37.676,
+  "end": 38.064
+ },
+ {
+  "text": "Tell",
+  "start": 38.157,
+  "end": 38.329
+ },
+ {
+  "text": "us",
+  "start": 38.34,
+  "end": 38.491
+ },
+ {
+  "text": "where",
+  "start": 38.502,
+  "end": 38.857
+ }
+]

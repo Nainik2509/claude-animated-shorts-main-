@@ -1,0 +1,385 @@
+[
+ {
+  "t": 0.0,
+  "id": "1796",
+  "db": -5,
+  "why": "whoosh: camera pushes up the leg"
+ },
+ {
+  "t": 0.6,
+  "id": "1417",
+  "db": -11,
+  "why": "thermometer mercury ticks up"
+ },
+ {
+  "t": 1.5,
+  "id": "1417",
+  "db": -11,
+  "why": "thermometer mercury ticks up"
+ },
+ {
+  "t": 3.1,
+  "id": "0303",
+  "db": -9,
+  "why": "the tower grows"
+ },
+ {
+  "t": 3.85,
+  "id": "1796",
+  "db": -7,
+  "why": "crane up the tower"
+ },
+ {
+  "t": 4.2,
+  "id": "1417",
+  "db": -10,
+  "why": "330 M counter ticks"
+ },
+ {
+  "t": 4.5,
+  "id": "1417",
+  "db": -10,
+  "why": "330 M counter ticks"
+ },
+ {
+  "t": 4.78,
+  "id": "2531",
+  "db": -9,
+  "why": "330 M bell"
+ },
+ {
+  "t": 5.15,
+  "id": "0648",
+  "db": -7,
+  "why": "PUDDLED IRON plaque pops"
+ },
+ {
+  "t": 6.15,
+  "id": "0648",
+  "db": -7,
+  "why": "COLD tag pops"
+ },
+ {
+  "t": 6.97,
+  "id": "0648",
+  "db": -7,
+  "why": "HOT tag pops"
+ },
+ {
+  "t": 7.27,
+  "id": "0952",
+  "db": -9,
+  "why": "hot bar sizzles and sparks"
+ },
+ {
+  "t": 7.42,
+  "id": "0303",
+  "db": -8,
+  "why": "hot bar stretches"
+ },
+ {
+  "t": 7.9,
+  "id": "1796",
+  "db": -7,
+  "why": "cut to the sign stage"
+ },
+ {
+  "t": 7.82,
+  "id": "0648",
+  "db": -7,
+  "why": "POPULAR sign pops"
+ },
+ {
+  "t": 9.25,
+  "id": "1417",
+  "db": -10,
+  "why": "15 CM ruler grows"
+ },
+ {
+  "t": 9.5,
+  "id": "1417",
+  "db": -10,
+  "why": "15 CM ruler grows"
+ },
+ {
+  "t": 10.99,
+  "id": "0648",
+  "db": -7,
+  "why": "OFFICIAL SITE sign pops"
+ },
+ {
+  "t": 11.97,
+  "id": "1417",
+  "db": -10,
+  "why": "tiny ruler ticks"
+ },
+ {
+  "t": 11.55,
+  "id": "1796",
+  "db": -7,
+  "why": "wide: host looks between the signs"
+ },
+ {
+  "t": 12.88,
+  "id": "1796",
+  "db": -7,
+  "why": "crane up toward the tower"
+ },
+ {
+  "t": 13.17,
+  "id": "0648",
+  "db": -6,
+  "why": "question mark pops"
+ },
+ {
+  "t": 14.4,
+  "id": "1796",
+  "db": -7,
+  "why": "golden sun cut"
+ },
+ {
+  "t": 15.4,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the plan view"
+ },
+ {
+  "t": 15.45,
+  "id": "2086",
+  "db": -9,
+  "why": "sun beam lights one side"
+ },
+ {
+  "t": 16.09,
+  "id": "0648",
+  "db": -7,
+  "why": "1 OF 4 pops"
+ },
+ {
+  "t": 17.36,
+  "id": "0952",
+  "db": -10,
+  "why": "the lit leg heats up"
+ },
+ {
+  "t": 18.1,
+  "id": "0648",
+  "db": -7,
+  "why": "EXAGGERATED tag pops"
+ },
+ {
+  "t": 18.25,
+  "id": "0302",
+  "db": -8,
+  "why": "metal stretches"
+ },
+ {
+  "t": 18.5,
+  "id": "1417",
+  "db": -10,
+  "why": "stretch ticks"
+ },
+ {
+  "t": 19.25,
+  "id": "1796",
+  "db": -7,
+  "why": "wide: the tower leans away"
+ },
+ {
+  "t": 19.5,
+  "id": "0302",
+  "db": -6,
+  "why": "tower groans as it leans"
+ },
+ {
+  "t": 19.3,
+  "id": "0648",
+  "db": -8,
+  "why": "EXAGGERATED tag pops"
+ },
+ {
+  "t": 20.9,
+  "id": "1796",
+  "db": -7,
+  "why": "time-lapse whoosh"
+ },
+ {
+  "t": 21.1,
+  "id": "1417",
+  "db": -11,
+  "why": "time-lapse clock tick"
+ },
+ {
+  "t": 21.9,
+  "id": "1417",
+  "db": -11,
+  "why": "time-lapse clock tick"
+ },
+ {
+  "t": 22.7,
+  "id": "1417",
+  "db": -11,
+  "why": "time-lapse clock tick"
+ },
+ {
+  "t": 23.5,
+  "id": "1417",
+  "db": -11,
+  "why": "time-lapse clock tick"
+ },
+ {
+  "t": 22.25,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the top: the tip draws the circle"
+ },
+ {
+  "t": 24.3,
+  "id": "2086",
+  "db": -7,
+  "why": "the ring closes"
+ },
+ {
+  "t": 24.73,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to winter"
+ },
+ {
+  "t": 24.8,
+  "id": "0648",
+  "db": -8,
+  "why": "WINTER tag pops"
+ },
+ {
+  "t": 25.05,
+  "id": "0302",
+  "db": -9,
+  "why": "frost: the tower shrinks"
+ },
+ {
+  "t": 26.0,
+  "id": "1796",
+  "db": -7,
+  "why": "cut: the wind arrives"
+ },
+ {
+  "t": 26.5,
+  "id": "0302",
+  "db": -8,
+  "why": "tower creaks in the wind"
+ },
+ {
+  "t": 27.82,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the curved legs"
+ },
+ {
+  "t": 28.24,
+  "id": "0648",
+  "db": -7,
+  "why": "NOT STIFF tag pops"
+ },
+ {
+  "t": 28.0,
+  "id": "2086",
+  "db": -9,
+  "why": "the blueprint curve glows"
+ },
+ {
+  "t": 29.16,
+  "id": "0648",
+  "db": -7,
+  "why": "BUILT TO MOVE pops"
+ },
+ {
+  "t": 29.35,
+  "id": "0302",
+  "db": -10,
+  "why": "graceful sway"
+ },
+ {
+  "t": 30.12,
+  "id": "1796",
+  "db": -7,
+  "why": "wide: signs"
+ },
+ {
+  "t": 30.46,
+  "id": "2086",
+  "db": -6,
+  "why": "sign 1 chime"
+ },
+ {
+  "t": 30.81,
+  "id": "2086",
+  "db": -6,
+  "why": "sign 2 chime"
+ },
+ {
+  "t": 31.25,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the host close-up"
+ },
+ {
+  "t": 32.95,
+  "id": "1796",
+  "db": -8,
+  "why": "pull back to the reveal"
+ },
+ {
+  "t": 33.08,
+  "id": "2086",
+  "db": -7,
+  "why": "YES highlight chime"
+ },
+ {
+  "t": 33.82,
+  "id": "2086",
+  "db": -7,
+  "why": "NEVER highlight chime"
+ },
+ {
+  "t": 34.1,
+  "id": "2363",
+  "db": -11,
+  "why": "applause"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -5,
+  "why": "park wind",
+  "bed": true
+ },
+ {
+  "t": 0,
+  "id": "0935",
+  "db": -9,
+  "why": "birds in the park",
+  "bed": true
+ },
+ {
+  "t": 14.45,
+  "id": "3115",
+  "db": -10,
+  "why": "low rumble under the twist",
+  "bed": true
+ },
+ {
+  "t": 24.73,
+  "id": "0904",
+  "db": -1,
+  "why": "winter and strong wind",
+  "bed": true
+ },
+ {
+  "t": 27.9,
+  "id": "0935",
+  "db": -8,
+  "why": "birds after the twist",
+  "bed": true
+ }
+]

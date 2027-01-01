@@ -1,0 +1,14 @@
+BigSoundBank recordings only (CC0 / WTFPL / public domain, see films/ai-photo-rescue/sfx/LICENSE.txt; every id was already licence-checked there). No new licence added. Recordings used:
+0302  frost: the tower shrinks; graceful sway; metal stretches; tower creaks in the wind; tower groans as it leans
+0303  hot bar stretches; the tower grows
+0648  1 OF 4 pops; BUILT TO MOVE pops; COLD tag pops; EXAGGERATED tag pops; HOT tag pops; NOT STIFF tag pops; OFFICIAL SITE sign pops; POPULAR sign pops; PUDDLED IRON plaque pops; WINTER tag pops; question mark pops
+0904  park wind (bed); winter and strong wind (bed)
+0935  birds after the twist (bed); birds in the park (bed)
+0952  hot bar sizzles and sparks; the lit leg heats up
+1417  15 CM ruler grows; 330 M counter ticks; stretch ticks; thermometer mercury ticks up; time-lapse clock tick; tiny ruler ticks
+1796  crane up the tower; crane up toward the tower; cut to the sign stage; cut: the wind arrives; golden sun cut; pull back to the reveal; time-lapse whoosh; whoosh: camera pushes up the leg; wide: host looks between the signs; wide: signs; wide: the tower leans away
+1798  cut to the curved legs; cut to the host close-up; cut to the plan view; cut to the top: the tip draws the circle; cut to winter
+2086  NEVER highlight chime; YES highlight chime; sign 1 chime; sign 2 chime; sun beam lights one side; the blueprint curve glows; the ring closes
+2363  applause
+2531  330 M bell
+3115  low rumble under the twist (bed)

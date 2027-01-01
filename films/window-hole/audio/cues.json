@@ -1,0 +1,183 @@
+[
+ {
+  "t": 0.0,
+  "id": "1796",
+  "db": -6,
+  "why": "push in on the hole"
+ },
+ {
+  "t": 2.18,
+  "id": "0648",
+  "db": -7,
+  "why": "ON PURPOSE board pops"
+ },
+ {
+  "t": 2.97,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the pane demo"
+ },
+ {
+  "t": 3.17,
+  "id": "1796",
+  "db": -10,
+  "why": "panes pull apart"
+ },
+ {
+  "t": 4.64,
+  "id": "0648",
+  "db": -9,
+  "why": "pane name 1 pops"
+ },
+ {
+  "t": 4.82,
+  "id": "0648",
+  "db": -9,
+  "why": "pane name 2 pops"
+ },
+ {
+  "t": 5.0,
+  "id": "0648",
+  "db": -9,
+  "why": "pane name 3 pops"
+ },
+ {
+  "t": 6.68,
+  "id": "1798",
+  "db": -10,
+  "why": "push to the middle pane"
+ },
+ {
+  "t": 7.09,
+  "id": "2086",
+  "db": -10,
+  "why": "the hole: chime"
+ },
+ {
+  "t": 8.72,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the worried passenger"
+ },
+ {
+  "t": 8.97,
+  "id": "0648",
+  "db": -7,
+  "why": "LEAK? board pops"
+ },
+ {
+  "t": 10.26,
+  "id": "0648",
+  "db": -4,
+  "why": "NO board slams in"
+ },
+ {
+  "t": 10.64,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the side view"
+ },
+ {
+  "t": 10.79,
+  "id": "1417",
+  "db": -10,
+  "why": "cabin arrows arrive"
+ },
+ {
+  "t": 11.07,
+  "id": "1417",
+  "db": -10,
+  "why": "cabin arrows arrive"
+ },
+ {
+  "t": 11.35,
+  "id": "1417",
+  "db": -10,
+  "why": "cabin arrows arrive"
+ },
+ {
+  "t": 13.17,
+  "id": "1798",
+  "db": -11,
+  "why": "swing to the outside air"
+ },
+ {
+  "t": 13.67,
+  "id": "0648",
+  "db": -9,
+  "why": "PUSH gauge pops"
+ },
+ {
+  "t": 15.54,
+  "id": "1796",
+  "db": -10,
+  "why": "push flows through the hole"
+ },
+ {
+  "t": 17.64,
+  "id": "0303",
+  "db": -9,
+  "why": "outer pane takes the load"
+ },
+ {
+  "t": 18.48,
+  "id": "0648",
+  "db": -7,
+  "why": "TAKES THE LOAD pops"
+ },
+ {
+  "t": 19.32,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: what if a pane fails"
+ },
+ {
+  "t": 20.22,
+  "id": "1588",
+  "db": -9,
+  "why": "ghost crack"
+ },
+ {
+  "t": 21.57,
+  "id": "2086",
+  "db": -8,
+  "why": "FARTHEST FROM YOU chime"
+ },
+ {
+  "t": 22.6,
+  "id": "1798",
+  "db": -9,
+  "why": "back at the window"
+ },
+ {
+  "t": 24.43,
+  "id": "1796",
+  "db": -10,
+  "why": "fog drawn into the hole"
+ },
+ {
+  "t": 25.89,
+  "id": "2086",
+  "db": -9,
+  "why": "NO FOG chime"
+ },
+ {
+  "t": 26.95,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the passenger"
+ },
+ {
+  "t": 29.2,
+  "id": "1796",
+  "db": -9,
+  "why": "pull back reveal"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -6,
+  "why": "air outside the cabin",
+  "bed": true
+ }
+]

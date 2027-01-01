@@ -1,0 +1,19 @@
+BigSoundBank recordings only (films/ai-photo-rescue/sfx; no synthesis, no music). Every id below had its BigSoundBank page opened on 2026-12-08 (ids already used in earlier films were re-opened too): titles as listed, licence line on each page: "CC0 (public domain): Free and royalty-free". Titles come from those pages; the roles are my choices and NOBODY HAS LISTENED to the final mix yet. Stand-ins and caveats: champagne cork = every board pop; Beach: Small Waves = river water (it is a sea-shore recording); Outside Talks #2 is French-speaking chatter used only as a crowd murmur bed; Man Footsteps on the Wooden Floor = steps on a steel deck; Metal Gate / Creaking Door = bridge groans; Metal barrier closures = barrier and damper clunks; Marching in #2 = a crowd stepping together.
+0165  Man Footsteps on the Wooden Floor: many feet on the deck (bed)
+0236  Shouts and Applauses of Teens #1: the two beans cheer
+0265  Beach: Small Waves: river below the calm bridge (bed); river water under the deck (bed)
+0302  Creaking Door #1: second groan as the crowd leans the other way
+0303  Grinding Metal Gate #1 (metal groan): orange push arrow swells (1/1); the packed deck groans as it sways (hook)
+0648  Champagne cork #2 (board pop): 2 DAYS AFTER OPENING board pops; 7 CM board pops; CROWD TEST board pops; FELT A CROWD MOVE IT? board pops; FLUID DAMPERS 37 board pops; NOT IN THE PLAN board pops; PARTS board pops; PUSH board pops; REOPENED FEB 2002 board pops; SAME STEP board pops; SIDEWAYS board pops; STEEL FINE board pops; STEP WIDER board pops; TELL US WHERE board pops; TUNED MASS DAMPERS 50+ board pops; UP TO 2,000 board pops
+0904  Wind in the Trees: wind over the river (bed)
+1417  Beep of a Cash Register #1 (tick): CROWD row appears with a question mark; counter ticks up (1/3); counter ticks up (2/3); counter ticks up (3/3)
+1588  Gavel, 1 blow (stamp): CLOSED stamp
+1796  Whoosh #4: cut: the straight deck from above; cut: to the crowd streaming onto the bridge
+1798  Whoosh #10 (cut): cut: row of worried walkers; cut: top-down view of the deck
+2086  Chimes "Dream" #8: A LOOP: the ring closes; REOPENED chime; STEP IN TIME and PUSH light up; SWAY lights up; the pointer reaches the 7 mark
+2338  Bass Tom #1 (thud): NOT COUNTED stamp; footlights flash together (1/4); footlights flash together (2/4); footlights flash together (3/4); footlights flash together (4/4)
+2358  Metal barrier: Closure #1: damper clunks into place (1/2); orange weight swings into place (1/1)
+2359  Metal Barrier: Closure #2: barrier leaves swing shut; damper clunks into place (2/2)
+2363  Applause #1: the crowd applauds the reopening
+2969  Outside Talks #2 (about a hundred people chatting outdoors): a calmer crowd after the reopening (bed); the crowd talks and murmurs on the bridge (bed)
+3024  Marching in #2 (12 pairs of boots): the crowd marches in step (bed)

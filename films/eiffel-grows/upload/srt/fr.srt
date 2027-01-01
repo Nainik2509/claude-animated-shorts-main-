@@ -1,0 +1,75 @@
+1
+00:00:00,054 --> 00:00:01,916
+Votre monument préféré devient plus grand.
+
+2
+00:00:01,936 --> 00:00:03,870
+Chaque jour de chaleur, la tour Eiffel grandit.
+
+3
+00:00:03,890 --> 00:00:05,970
+Elle fait 330 mètres de fer puddlé,
+
+4
+00:00:05,990 --> 00:00:07,896
+et le fer se dilate quand il chauffe.
+
+5
+00:00:07,916 --> 00:00:10,338
+Les idées reçues disent jusqu'à quinze centimètres.
+
+6
+00:00:10,358 --> 00:00:12,868
+Le site de la tour dit quelques millimètres.
+
+7
+00:00:12,888 --> 00:00:14,361
+Alors d'où vient le quinze ?
+
+8
+00:00:14,381 --> 00:00:16,902
+Le soleil ne frappe qu'un des quatre côtés de la tour.
+
+9
+00:00:16,922 --> 00:00:18,770
+Ce côté chauffe, s'étire,
+
+10
+00:00:18,790 --> 00:00:20,927
+et pousse toute la tour loin du soleil.
+
+11
+00:00:20,947 --> 00:00:22,779
+Au fil d'une journée claire, le sommet
+
+12
+00:00:22,799 --> 00:00:24,713
+trace un cercle de quinze centimètres.
+
+13
+00:00:24,733 --> 00:00:25,910
+L'hiver la fait rétrécir,
+
+14
+00:00:25,930 --> 00:00:27,800
+et le vent fort la fait aussi osciller.
+
+15
+00:00:27,820 --> 00:00:28,940
+Elle n'a pas été construite rigide.
+
+16
+00:00:28,960 --> 00:00:30,097
+Elle a été construite pour bouger.
+
+17
+00:00:30,117 --> 00:00:31,294
+Commentez 1 ou 2 :
+
+18
+00:00:31,314 --> 00:00:33,056
+avez-vous cru aux quinze centimètres ?
+
+19
+00:00:33,076 --> 00:00:34,764
+Un, oui. Deux, jamais.

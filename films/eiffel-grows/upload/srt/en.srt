@@ -1,0 +1,75 @@
+1
+00:00:00,054 --> 00:00:01,916
+Your favourite landmark gets taller.
+
+2
+00:00:01,936 --> 00:00:03,870
+Every hot day, the Eiffel Tower grows.
+
+3
+00:00:03,890 --> 00:00:05,970
+It's 330 metres of puddled iron,
+
+4
+00:00:05,990 --> 00:00:07,896
+and iron expands when it heats up.
+
+5
+00:00:07,916 --> 00:00:10,338
+Popular facts say up to fifteen centimetres.
+
+6
+00:00:10,358 --> 00:00:12,868
+The tower's own website says a few millimetres.
+
+7
+00:00:12,888 --> 00:00:14,361
+So where does fifteen come from?
+
+8
+00:00:14,381 --> 00:00:16,902
+The sun only hits one of the tower's four sides.
+
+9
+00:00:16,922 --> 00:00:18,770
+That side heats up, stretches,
+
+10
+00:00:18,790 --> 00:00:20,927
+and pushes the whole tower away from the sun.
+
+11
+00:00:20,947 --> 00:00:22,779
+Over a clear day, the top traces
+
+12
+00:00:22,799 --> 00:00:24,713
+a circle fifteen centimetres wide.
+
+13
+00:00:24,733 --> 00:00:25,910
+Winter shrinks it back,
+
+14
+00:00:25,930 --> 00:00:27,800
+and strong wind makes it sway too.
+
+15
+00:00:27,820 --> 00:00:28,940
+It wasn't built stiff.
+
+16
+00:00:28,960 --> 00:00:30,097
+It was built to move.
+
+17
+00:00:30,117 --> 00:00:31,294
+Comment 1 or 2:
+
+18
+00:00:31,314 --> 00:00:33,056
+did you believe fifteen centimetres?
+
+19
+00:00:33,076 --> 00:00:34,764
+One, yes. Two, never.

@@ -1,0 +1,75 @@
+1
+00:00:00,054 --> 00:00:01,916
+Tu monumento favorito se hace más alto.
+
+2
+00:00:01,936 --> 00:00:03,870
+Cada día de calor, la Torre Eiffel crece.
+
+3
+00:00:03,890 --> 00:00:05,970
+Son 330 metros de hierro pudelado,
+
+4
+00:00:05,990 --> 00:00:07,896
+y el hierro se dilata cuando se calienta.
+
+5
+00:00:07,916 --> 00:00:10,338
+Los datos populares dicen hasta quince centímetros.
+
+6
+00:00:10,358 --> 00:00:12,868
+La web de la propia torre dice unos pocos milímetros.
+
+7
+00:00:12,888 --> 00:00:14,361
+Entonces, ¿de dónde sale el quince?
+
+8
+00:00:14,381 --> 00:00:16,902
+El sol solo da en uno de los cuatro lados de la torre.
+
+9
+00:00:16,922 --> 00:00:18,770
+Ese lado se calienta, se estira,
+
+10
+00:00:18,790 --> 00:00:20,927
+y empuja toda la torre lejos del sol.
+
+11
+00:00:20,947 --> 00:00:22,779
+En un día despejado, la cima
+
+12
+00:00:22,799 --> 00:00:24,713
+dibuja un círculo de quince centímetros.
+
+13
+00:00:24,733 --> 00:00:25,910
+El invierno la encoge de nuevo,
+
+14
+00:00:25,930 --> 00:00:27,800
+y el viento fuerte también la hace oscilar.
+
+15
+00:00:27,820 --> 00:00:28,940
+No se construyó rígida.
+
+16
+00:00:28,960 --> 00:00:30,097
+Se construyó para moverse.
+
+17
+00:00:30,117 --> 00:00:31,294
+Comenta 1 o 2:
+
+18
+00:00:31,314 --> 00:00:33,056
+¿creías lo de quince centímetros?
+
+19
+00:00:33,076 --> 00:00:34,764
+Uno, sí. Dos, nunca.
