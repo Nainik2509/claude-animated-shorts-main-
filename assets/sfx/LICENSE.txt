@@ -1,0 +1,20 @@
+Source: BigSoundBank.com by Joseph Sardin. Licence page: https://bigsoundbank.com/licenses.html
+Released under CC0 1.0, WTFPL or a Public Domain Dedication. Commercial use allowed, no attribution required.
+Sounds marked Free and Royalty Free are not registered in Content ID. If a claim appears, dispute it citing the licence page and the sound number.
+Optional credit: Additional sounds: Joseph SARDIN - BigSoundBank.com
+Used in loyal-dog and dark-forest: 0097 0112 0128 0137 0218 0232 0572 0682 0705 0873 0904 1060 1103 1301 1405 1544 1798 1880 1930 2452 2460 2461 2857 3205 3459 (each page checked 2026-11-07).
+Added for instagram (each page checked 2026-11-07): 0194 0236 0448 0462 1074 1734 1742 1796 2363 2531 2969
+Added for east-india (each page checked 2026-11-08): 1482 1483 1489 1633 1685 1808 2314 2338 2402 2728 2797 3024 3263
+Added for pringles and bitcoin (each page checked 2026-11-08): 0187 0229 0491 0579 0648 1305 1417 1430 1523 1588 1590 1670 2086 2371 2573 2672 3577
+Own synthesized (Sticky Tales, 2026-11-09, no third-party audio): S001 deep boom, S002 riser.
+Added for pringles v3 (page checked 2026-11-09): 3408
+Own synthesized (2026-11-09): S003 digital glitch, S004 particle zap.
+Added for simulation (page checked 2026-11-09): 0502
+Added for gift-auction (each page checked 2026-11-12, CC0): 1519 1529 1531 3137
+Added for wallet-road (each page checked 2026-11-13, CC0): 0303 0608 1713 2358 2359
+Added for school-bus (each page checked 2026-11-15, CC0): 0007 0935 1258 1442
+Added for onoda (each page checked 2026-11-16, CC0): 0031 0265 0312 1020 2478
+Added for forehead-tattoo (each page checked 2026-11-16, CC0): 0490 2118 2679
+Added for plane-oxygen (each page checked 2026-11-16, CC0): 0032 0337 0747
+Added for rain-car (each page checked 2026-11-17, CC0): 0655 car door slam (inside the car), 1290 rain on puddle, 3113 thunderclap, 3115 thunder
+Added for chenab-bridge (each page checked 2026-11-18, CC0): 0120 high-speed train passage, 0277 train horn, 0900 train passing slowly, 0952 short welds
