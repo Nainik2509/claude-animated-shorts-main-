@@ -1,0 +1,573 @@
+{
+ "fps": 30,
+ "totalFrames": 713,
+ "duration": 23.766666666666666,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 60,
+   "text": "This man is buried in a Pringles can.",
+   "words": [
+    {
+     "text": "This",
+     "start": 0.0,
+     "end": 0.3509,
+     "probability": 0.8386
+    },
+    {
+     "text": "man",
+     "start": 0.3509,
+     "end": 0.5439,
+     "probability": 0.9956
+    },
+    {
+     "text": "is",
+     "start": 0.5439,
+     "end": 0.6842,
+     "probability": 0.9935
+    },
+    {
+     "text": "buried",
+     "start": 0.6842,
+     "end": 0.9123,
+     "probability": 0.9985
+    },
+    {
+     "text": "in",
+     "start": 0.9123,
+     "end": 1.0877,
+     "probability": 0.9958
+    },
+    {
+     "text": "a",
+     "start": 1.0877,
+     "end": 1.1754,
+     "probability": 0.9814
+    },
+    {
+     "text": "Pringles",
+     "start": 1.1754,
+     "end": 1.4912,
+     "probability": 0.9313
+    },
+    {
+     "text": "can.",
+     "start": 1.4912,
+     "end": 1.7544,
+     "probability": 0.7771
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 60,
+   "b": 181,
+   "text": "Fredric Baur was a chemist who designed the Pringles can in 1966.",
+   "words": [
+    {
+     "text": "Fredric",
+     "start": 1.9883,
+     "end": 2.5848,
+     "probability": 0.1415
+    },
+    {
+     "text": "Baur",
+     "start": 2.5848,
+     "end": 2.7778,
+     "probability": 0.1018
+    },
+    {
+     "text": "was",
+     "start": 2.7778,
+     "end": 3.0234,
+     "probability": 0.9734
+    },
+    {
+     "text": "a",
+     "start": 3.0234,
+     "end": 3.1462,
+     "probability": 0.9922
+    },
+    {
+     "text": "chemist",
+     "start": 3.1462,
+     "end": 3.4094,
+     "probability": 0.9888
+    },
+    {
+     "text": "who",
+     "start": 3.4094,
+     "end": 3.655,
+     "probability": 0.974
+    },
+    {
+     "text": "designed",
+     "start": 3.655,
+     "end": 3.9357,
+     "probability": 0.9951
+    },
+    {
+     "text": "the",
+     "start": 3.9357,
+     "end": 4.1287,
+     "probability": 0.9828
+    },
+    {
+     "text": "Pringles",
+     "start": 4.1287,
+     "end": 4.4269,
+     "probability": 0.9939
+    },
+    {
+     "text": "can",
+     "start": 4.4269,
+     "end": 4.6725,
+     "probability": 0.7745
+    },
+    {
+     "text": "in",
+     "start": 4.6725,
+     "end": 4.8304,
+     "probability": 0.9969
+    },
+    {
+     "text": "1966.",
+     "start": 4.8304,
+     "end": 5.5322,
+     "probability": 0.9942
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 181,
+   "b": 278,
+   "text": "Chips used to get crushed in bags. His tube stacked them perfectly.",
+   "words": [
+    {
+     "text": "Chips",
+     "start": 6.0234,
+     "end": 6.4094,
+     "probability": 0.7397
+    },
+    {
+     "text": "used",
+     "start": 6.4094,
+     "end": 6.5848,
+     "probability": 0.9818
+    },
+    {
+     "text": "to",
+     "start": 6.5848,
+     "end": 6.7252,
+     "probability": 0.9992
+    },
+    {
+     "text": "get",
+     "start": 6.7252,
+     "end": 6.8304,
+     "probability": 0.9987
+    },
+    {
+     "text": "crushed",
+     "start": 6.8304,
+     "end": 7.0761,
+     "probability": 0.9988
+    },
+    {
+     "text": "in",
+     "start": 7.0761,
+     "end": 7.269,
+     "probability": 0.9978
+    },
+    {
+     "text": "bags.",
+     "start": 7.269,
+     "end": 7.6024,
+     "probability": 0.9938
+    },
+    {
+     "text": "His",
+     "start": 7.7954,
+     "end": 7.8831,
+     "probability": 0.9929
+    },
+    {
+     "text": "tubes",
+     "start": 7.8831,
+     "end": 8.1287,
+     "probability": 0.8304
+    },
+    {
+     "text": "stacked",
+     "start": 8.1287,
+     "end": 8.4269,
+     "probability": 0.9454
+    },
+    {
+     "text": "them",
+     "start": 8.4269,
+     "end": 8.6375,
+     "probability": 0.9912
+    },
+    {
+     "text": "perfectly.",
+     "start": 8.6375,
+     "end": 8.9532,
+     "probability": 0.9977
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 278,
+   "b": 374,
+   "text": "He was so proud of it, he told his kids his final wish.",
+   "words": [
+    {
+     "text": "He",
+     "start": 9.269,
+     "end": 9.462,
+     "probability": 0.746
+    },
+    {
+     "text": "was",
+     "start": 9.462,
+     "end": 9.5673,
+     "probability": 0.9939
+    },
+    {
+     "text": "so",
+     "start": 9.5673,
+     "end": 9.848,
+     "probability": 0.9848
+    },
+    {
+     "text": "proud",
+     "start": 9.848,
+     "end": 10.1462,
+     "probability": 0.9876
+    },
+    {
+     "text": "of",
+     "start": 10.1462,
+     "end": 10.2866,
+     "probability": 0.9954
+    },
+    {
+     "text": "it.",
+     "start": 10.2866,
+     "end": 10.462,
+     "probability": 0.9977
+    },
+    {
+     "text": "He",
+     "start": 10.655,
+     "end": 10.7427,
+     "probability": 0.9858
+    },
+    {
+     "text": "told",
+     "start": 10.7427,
+     "end": 10.9006,
+     "probability": 0.9981
+    },
+    {
+     "text": "his",
+     "start": 10.9006,
+     "end": 11.1111,
+     "probability": 0.9955
+    },
+    {
+     "text": "kids",
+     "start": 11.1111,
+     "end": 11.3217,
+     "probability": 0.9926
+    },
+    {
+     "text": "his",
+     "start": 11.3217,
+     "end": 11.5322,
+     "probability": 0.9937
+    },
+    {
+     "text": "final",
+     "start": 11.5322,
+     "end": 11.9006,
+     "probability": 0.996
+    },
+    {
+     "text": "wish.",
+     "start": 11.9006,
+     "end": 12.1638,
+     "probability": 0.9983
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 374,
+   "b": 482,
+   "text": "When he died in 2008, they stopped at a store on the way to the funeral home.",
+   "words": [
+    {
+     "text": "When",
+     "start": 12.4561,
+     "end": 12.7544,
+     "probability": 0.9215
+    },
+    {
+     "text": "he",
+     "start": 12.7544,
+     "end": 12.8772,
+     "probability": 0.9979
+    },
+    {
+     "text": "died",
+     "start": 12.8772,
+     "end": 13.0877,
+     "probability": 0.9893
+    },
+    {
+     "text": "in",
+     "start": 13.0877,
+     "end": 13.2281,
+     "probability": 0.9969
+    },
+    {
+     "text": "2008,",
+     "start": 13.2281,
+     "end": 13.7544,
+     "probability": 0.9936
+    },
+    {
+     "text": "they",
+     "start": 13.9474,
+     "end": 14.0175,
+     "probability": 0.9923
+    },
+    {
+     "text": "stopped",
+     "start": 14.0175,
+     "end": 14.2982,
+     "probability": 0.9973
+    },
+    {
+     "text": "at",
+     "start": 14.2982,
+     "end": 14.4386,
+     "probability": 0.9884
+    },
+    {
+     "text": "a",
+     "start": 14.4386,
+     "end": 14.5263,
+     "probability": 0.9891
+    },
+    {
+     "text": "store",
+     "start": 14.5263,
+     "end": 14.7544,
+     "probability": 0.9985
+    },
+    {
+     "text": "on",
+     "start": 14.7544,
+     "end": 14.9649,
+     "probability": 0.993
+    },
+    {
+     "text": "the",
+     "start": 14.9649,
+     "end": 15.0702,
+     "probability": 0.9905
+    },
+    {
+     "text": "way",
+     "start": 15.0702,
+     "end": 15.193,
+     "probability": 0.9994
+    },
+    {
+     "text": "to",
+     "start": 15.193,
+     "end": 15.2982,
+     "probability": 0.9943
+    },
+    {
+     "text": "the",
+     "start": 15.2982,
+     "end": 15.386,
+     "probability": 0.9918
+    },
+    {
+     "text": "funeral",
+     "start": 15.386,
+     "end": 15.5789,
+     "probability": 0.9922
+    },
+    {
+     "text": "home.",
+     "start": 15.5789,
+     "end": 15.8596,
+     "probability": 0.9718
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 482,
+   "b": 555,
+   "text": "They bought a can. They argued about the flavor.",
+   "words": [
+    {
+     "text": "They",
+     "start": 16.0526,
+     "end": 16.3684,
+     "probability": 0.801
+    },
+    {
+     "text": "bought",
+     "start": 16.3684,
+     "end": 16.5088,
+     "probability": 0.976
+    },
+    {
+     "text": "a",
+     "start": 16.5088,
+     "end": 16.6491,
+     "probability": 0.9963
+    },
+    {
+     "text": "can.",
+     "start": 16.6491,
+     "end": 16.9649,
+     "probability": 0.9887
+    },
+    {
+     "text": "They",
+     "start": 17.1579,
+     "end": 17.2281,
+     "probability": 0.992
+    },
+    {
+     "text": "argued",
+     "start": 17.2281,
+     "end": 17.5439,
+     "probability": 0.9962
+    },
+    {
+     "text": "about",
+     "start": 17.5439,
+     "end": 17.7544,
+     "probability": 0.9972
+    },
+    {
+     "text": "the",
+     "start": 17.7544,
+     "end": 17.9123,
+     "probability": 0.9987
+    },
+    {
+     "text": "flavor.",
+     "start": 17.9123,
+     "end": 18.1404,
+     "probability": 0.8587
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 555,
+   "b": 596,
+   "text": "They picked Original.",
+   "words": [
+    {
+     "text": "They",
+     "start": 18.5088,
+     "end": 18.8246,
+     "probability": 0.6704
+    },
+    {
+     "text": "picked",
+     "start": 18.8246,
+     "end": 19.0877,
+     "probability": 0.9705
+    },
+    {
+     "text": "original.",
+     "start": 19.0877,
+     "end": 19.5263,
+     "probability": 0.6589
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 596,
+   "b": 713,
+   "text": "And part of him rests inside his greatest invention.",
+   "words": [
+    {
+     "text": "And",
+     "start": 19.8831,
+     "end": 20.1287,
+     "probability": 0.1756
+    },
+    {
+     "text": "part",
+     "start": 20.1287,
+     "end": 20.2866,
+     "probability": 0.9912
+    },
+    {
+     "text": "of",
+     "start": 20.2866,
+     "end": 20.4094,
+     "probability": 0.9994
+    },
+    {
+     "text": "him",
+     "start": 20.4094,
+     "end": 20.5146,
+     "probability": 0.9973
+    },
+    {
+     "text": "rests",
+     "start": 20.5146,
+     "end": 20.7954,
+     "probability": 0.9909
+    },
+    {
+     "text": "inside",
+     "start": 20.7954,
+     "end": 21.2164,
+     "probability": 0.9934
+    },
+    {
+     "text": "his",
+     "start": 21.2164,
+     "end": 21.4269,
+     "probability": 0.9948
+    },
+    {
+     "text": "greatest",
+     "start": 21.4269,
+     "end": 21.7076,
+     "probability": 0.9931
+    },
+    {
+     "text": "invention.",
+     "start": 21.7076,
+     "end": 22.0936,
+     "probability": 0.9968
+    }
+   ]
+  }
+ ],
+ "speed": 1.14
+}

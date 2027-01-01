@@ -1,0 +1,1627 @@
+{
+ "fps": 30,
+ "totalFrames": 2717,
+ "duration": 90.56666666666666,
+ "voice": "friend's short katha_granth.mp4 full narration, used with his permission; video is for him only",
+ "timingSource": "whisper small (hi) segment windows, words distributed by length",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "text": "Ramayan ka ek aisa prasang, jo sunkar aap hairaan reh jaayenge!",
+   "words": [
+    {
+     "text": "Ramayan",
+     "start": 0.0,
+     "end": 0.402
+    },
+    {
+     "text": "ka",
+     "start": 0.436,
+     "end": 0.615
+    },
+    {
+     "text": "ek",
+     "start": 0.63,
+     "end": 0.809
+    },
+    {
+     "text": "aisa",
+     "start": 0.824,
+     "end": 1.092
+    },
+    {
+     "text": "prasang,",
+     "start": 1.115,
+     "end": 1.561
+    },
+    {
+     "text": "jo",
+     "start": 1.6,
+     "end": 1.779
+    },
+    {
+     "text": "sunkar",
+     "start": 1.794,
+     "end": 2.151
+    },
+    {
+     "text": "aap",
+     "start": 2.182,
+     "end": 2.405
+    },
+    {
+     "text": "hairaan",
+     "start": 2.425,
+     "end": 2.826
+    },
+    {
+     "text": "reh",
+     "start": 2.861,
+     "end": 3.084
+    },
+    {
+     "text": "jaayenge!",
+     "start": 3.104,
+     "end": 3.594
+    }
+   ],
+   "b": 119
+  },
+  {
+   "id": 2,
+   "a": 119,
+   "text": "Kaha jaata hai, Ravan Lanka mein Sita Mata ko nahi,",
+   "words": [
+    {
+     "text": "Kaha",
+     "start": 4.06,
+     "end": 4.346
+    },
+    {
+     "text": "jaata",
+     "start": 4.371,
+     "end": 4.704
+    },
+    {
+     "text": "hai,",
+     "start": 4.733,
+     "end": 5.019
+    },
+    {
+     "text": "Ravan",
+     "start": 5.044,
+     "end": 5.378
+    },
+    {
+     "text": "Lanka",
+     "start": 5.407,
+     "end": 5.74
+    },
+    {
+     "text": "mein",
+     "start": 5.769,
+     "end": 6.055
+    },
+    {
+     "text": "Sita",
+     "start": 6.08,
+     "end": 6.366
+    },
+    {
+     "text": "Mata",
+     "start": 6.391,
+     "end": 6.676
+    },
+    {
+     "text": "ko",
+     "start": 6.701,
+     "end": 6.892
+    },
+    {
+     "text": "nahi,",
+     "start": 6.908,
+     "end": 7.242
+    }
+   ],
+   "b": 218
+  },
+  {
+   "id": 3,
+   "a": 218,
+   "text": "balki unki ek chhaya ko lekar gaya tha.",
+   "words": [
+    {
+     "text": "balki",
+     "start": 7.38,
+     "end": 7.635
+    },
+    {
+     "text": "unki",
+     "start": 7.657,
+     "end": 7.876
+    },
+    {
+     "text": "ek",
+     "start": 7.895,
+     "end": 8.041
+    },
+    {
+     "text": "chhaya",
+     "start": 8.053,
+     "end": 8.345
+    },
+    {
+     "text": "ko",
+     "start": 8.37,
+     "end": 8.516
+    },
+    {
+     "text": "lekar",
+     "start": 8.529,
+     "end": 8.784
+    },
+    {
+     "text": "gaya",
+     "start": 8.806,
+     "end": 9.024
+    },
+    {
+     "text": "tha.",
+     "start": 9.043,
+     "end": 9.262
+    }
+   ],
+   "b": 289
+  },
+  {
+   "id": 4,
+   "a": 289,
+   "text": "Toh phir asli Sita Mata kahan thin?",
+   "words": [
+    {
+     "text": "Toh",
+     "start": 9.72,
+     "end": 9.927
+    },
+    {
+     "text": "phir",
+     "start": 9.945,
+     "end": 10.193
+    },
+    {
+     "text": "asli",
+     "start": 10.215,
+     "end": 10.463
+    },
+    {
+     "text": "Sita",
+     "start": 10.485,
+     "end": 10.733
+    },
+    {
+     "text": "Mata",
+     "start": 10.754,
+     "end": 11.003
+    },
+    {
+     "text": "kahan",
+     "start": 11.024,
+     "end": 11.314
+    },
+    {
+     "text": "thin?",
+     "start": 11.339,
+     "end": 11.629
+    }
+   ],
+   "b": 403
+  },
+  {
+   "id": 5,
+   "a": 403,
+   "text": "Adhyatma Ramayan aur Tulsidas ji ke Ramcharitmanas ke anusaar,",
+   "words": [
+    {
+     "text": "Adhyatma",
+     "start": 13.52,
+     "end": 13.977
+    },
+    {
+     "text": "Ramayan",
+     "start": 14.017,
+     "end": 14.429
+    },
+    {
+     "text": "aur",
+     "start": 14.465,
+     "end": 14.693
+    },
+    {
+     "text": "Tulsidas",
+     "start": 14.713,
+     "end": 15.171
+    },
+    {
+     "text": "ji",
+     "start": 15.211,
+     "end": 15.394
+    },
+    {
+     "text": "ke",
+     "start": 15.409,
+     "end": 15.592
+    },
+    {
+     "text": "Ramcharitmanas",
+     "start": 15.608,
+     "end": 16.34
+    },
+    {
+     "text": "ke",
+     "start": 16.404,
+     "end": 16.587
+    },
+    {
+     "text": "anusaar,",
+     "start": 16.603,
+     "end": 17.06
+    }
+   ],
+   "b": 521
+  },
+  {
+   "id": 6,
+   "a": 521,
+   "text": "yeh sab Shri Ram ki ek gupt leela thi.",
+   "words": [
+    {
+     "text": "yeh",
+     "start": 17.46,
+     "end": 17.667
+    },
+    {
+     "text": "sab",
+     "start": 17.685,
+     "end": 17.892
+    },
+    {
+     "text": "Shri",
+     "start": 17.91,
+     "end": 18.158
+    },
+    {
+     "text": "Ram",
+     "start": 18.179,
+     "end": 18.386
+    },
+    {
+     "text": "ki",
+     "start": 18.404,
+     "end": 18.57
+    },
+    {
+     "text": "ek",
+     "start": 18.584,
+     "end": 18.749
+    },
+    {
+     "text": "gupt",
+     "start": 18.764,
+     "end": 19.012
+    },
+    {
+     "text": "leela",
+     "start": 19.034,
+     "end": 19.323
+    },
+    {
+     "text": "thi.",
+     "start": 19.348,
+     "end": 19.596
+    }
+   ],
+   "b": 600
+  },
+  {
+   "id": 7,
+   "a": 600,
+   "text": "Panchvati mein, swarn mrig ke aane se pehle, Shri Ram ne Sita se ekaant mein kaha,",
+   "words": [
+    {
+     "text": "Panchvati",
+     "start": 20.1,
+     "end": 20.547
+    },
+    {
+     "text": "mein,",
+     "start": 20.586,
+     "end": 20.871
+    },
+    {
+     "text": "swarn",
+     "start": 20.895,
+     "end": 21.18
+    },
+    {
+     "text": "mrig",
+     "start": 21.205,
+     "end": 21.449
+    },
+    {
+     "text": "ke",
+     "start": 21.47,
+     "end": 21.633
+    },
+    {
+     "text": "aane",
+     "start": 21.647,
+     "end": 21.891
+    },
+    {
+     "text": "se",
+     "start": 21.912,
+     "end": 22.074
+    },
+    {
+     "text": "pehle,",
+     "start": 22.089,
+     "end": 22.414
+    },
+    {
+     "text": "Shri",
+     "start": 22.442,
+     "end": 22.686
+    },
+    {
+     "text": "Ram",
+     "start": 22.707,
+     "end": 22.911
+    },
+    {
+     "text": "ne",
+     "start": 22.928,
+     "end": 23.091
+    },
+    {
+     "text": "Sita",
+     "start": 23.105,
+     "end": 23.349
+    },
+    {
+     "text": "se",
+     "start": 23.37,
+     "end": 23.533
+    },
+    {
+     "text": "ekaant",
+     "start": 23.547,
+     "end": 23.872
+    },
+    {
+     "text": "mein",
+     "start": 23.901,
+     "end": 24.144
+    },
+    {
+     "text": "kaha,",
+     "start": 24.166,
+     "end": 24.45
+    }
+   ],
+   "b": 732
+  },
+  {
+   "id": 8,
+   "a": 732,
+   "text": "Ab main ek leela karunga. Jab tak rakshason ka naash na ho, tum agni mein nivaas karo,",
+   "words": [
+    {
+     "text": "Ab",
+     "start": 24.5,
+     "end": 24.675
+    },
+    {
+     "text": "main",
+     "start": 24.691,
+     "end": 24.953
+    },
+    {
+     "text": "ek",
+     "start": 24.976,
+     "end": 25.152
+    },
+    {
+     "text": "leela",
+     "start": 25.167,
+     "end": 25.473
+    },
+    {
+     "text": "karunga.",
+     "start": 25.5,
+     "end": 25.938
+    },
+    {
+     "text": "Jab",
+     "start": 25.976,
+     "end": 26.195
+    },
+    {
+     "text": "tak",
+     "start": 26.215,
+     "end": 26.434
+    },
+    {
+     "text": "rakshason",
+     "start": 26.453,
+     "end": 26.935
+    },
+    {
+     "text": "ka",
+     "start": 26.977,
+     "end": 27.152
+    },
+    {
+     "text": "naash",
+     "start": 27.167,
+     "end": 27.474
+    },
+    {
+     "text": "na",
+     "start": 27.5,
+     "end": 27.676
+    },
+    {
+     "text": "ho,",
+     "start": 27.691,
+     "end": 27.91
+    },
+    {
+     "text": "tum",
+     "start": 27.929,
+     "end": 28.148
+    },
+    {
+     "text": "agni",
+     "start": 28.167,
+     "end": 28.43
+    },
+    {
+     "text": "mein",
+     "start": 28.453,
+     "end": 28.716
+    },
+    {
+     "text": "nivaas",
+     "start": 28.739,
+     "end": 29.089
+    },
+    {
+     "text": "karo,",
+     "start": 29.12,
+     "end": 29.426
+    }
+   ],
+   "b": 892
+  },
+  {
+   "id": 9,
+   "a": 892,
+   "text": "aur apni chhaya yahin mere paas chhod jao.",
+   "words": [
+    {
+     "text": "aur",
+     "start": 29.82,
+     "end": 30.047
+    },
+    {
+     "text": "apni",
+     "start": 30.067,
+     "end": 30.339
+    },
+    {
+     "text": "chhaya",
+     "start": 30.363,
+     "end": 30.726
+    },
+    {
+     "text": "yahin",
+     "start": 30.757,
+     "end": 31.075
+    },
+    {
+     "text": "mere",
+     "start": 31.103,
+     "end": 31.375
+    },
+    {
+     "text": "paas",
+     "start": 31.399,
+     "end": 31.671
+    },
+    {
+     "text": "chhod",
+     "start": 31.695,
+     "end": 32.012
+    },
+    {
+     "text": "jao.",
+     "start": 32.04,
+     "end": 32.312
+    }
+   ],
+   "b": 982
+  },
+  {
+   "id": 10,
+   "a": 982,
+   "text": "Sita Mata ne Prabhu ki aagya maani, aur agni mein sama gayin.",
+   "words": [
+    {
+     "text": "Sita",
+     "start": 32.82,
+     "end": 33.045
+    },
+    {
+     "text": "Mata",
+     "start": 33.064,
+     "end": 33.289
+    },
+    {
+     "text": "ne",
+     "start": 33.309,
+     "end": 33.459
+    },
+    {
+     "text": "Prabhu",
+     "start": 33.472,
+     "end": 33.771
+    },
+    {
+     "text": "ki",
+     "start": 33.798,
+     "end": 33.947
+    },
+    {
+     "text": "aagya",
+     "start": 33.96,
+     "end": 34.223
+    },
+    {
+     "text": "maani,",
+     "start": 34.246,
+     "end": 34.545
+    },
+    {
+     "text": "aur",
+     "start": 34.571,
+     "end": 34.759
+    },
+    {
+     "text": "agni",
+     "start": 34.775,
+     "end": 35.0
+    },
+    {
+     "text": "mein",
+     "start": 35.019,
+     "end": 35.244
+    },
+    {
+     "text": "sama",
+     "start": 35.264,
+     "end": 35.489
+    },
+    {
+     "text": "gayin.",
+     "start": 35.508,
+     "end": 35.808
+    }
+   ],
+   "b": 1073
+  },
+  {
+   "id": 11,
+   "a": 1073,
+   "text": "Aur unki jagah reh gayin, bilkul unhi jaisi Maya Sita.",
+   "words": [
+    {
+     "text": "Aur",
+     "start": 35.86,
+     "end": 36.129
+    },
+    {
+     "text": "unki",
+     "start": 36.153,
+     "end": 36.476
+    },
+    {
+     "text": "jagah",
+     "start": 36.504,
+     "end": 36.881
+    },
+    {
+     "text": "reh",
+     "start": 36.914,
+     "end": 37.184
+    },
+    {
+     "text": "gayin,",
+     "start": 37.207,
+     "end": 37.638
+    },
+    {
+     "text": "bilkul",
+     "start": 37.676,
+     "end": 38.107
+    },
+    {
+     "text": "unhi",
+     "start": 38.144,
+     "end": 38.468
+    },
+    {
+     "text": "jaisi",
+     "start": 38.496,
+     "end": 38.873
+    },
+    {
+     "text": "Maya",
+     "start": 38.906,
+     "end": 39.229
+    },
+    {
+     "text": "Sita.",
+     "start": 39.257,
+     "end": 39.634
+    }
+   ],
+   "b": 1204
+  },
+  {
+   "id": 12,
+   "a": 1204,
+   "text": "Yeh rahasya Lakshman ji ko bhi nahi pata tha!",
+   "words": [
+    {
+     "text": "Yeh",
+     "start": 40.22,
+     "end": 40.376
+    },
+    {
+     "text": "rahasya",
+     "start": 40.389,
+     "end": 40.669
+    },
+    {
+     "text": "Lakshman",
+     "start": 40.693,
+     "end": 41.005
+    },
+    {
+     "text": "ji",
+     "start": 41.032,
+     "end": 41.156
+    },
+    {
+     "text": "ko",
+     "start": 41.167,
+     "end": 41.291
+    },
+    {
+     "text": "bhi",
+     "start": 41.302,
+     "end": 41.458
+    },
+    {
+     "text": "nahi",
+     "start": 41.471,
+     "end": 41.658
+    },
+    {
+     "text": "pata",
+     "start": 41.674,
+     "end": 41.861
+    },
+    {
+     "text": "tha!",
+     "start": 41.877,
+     "end": 42.064
+    }
+   ],
+   "b": 1274
+  },
+  {
+   "id": 13,
+   "a": 1274,
+   "text": "Phir aaya sone ka hiran, aur Ram uske peeche chale gaye.",
+   "words": [
+    {
+     "text": "Phir",
+     "start": 42.58,
+     "end": 42.825
+    },
+    {
+     "text": "aaya",
+     "start": 42.846,
+     "end": 43.092
+    },
+    {
+     "text": "sone",
+     "start": 43.113,
+     "end": 43.358
+    },
+    {
+     "text": "ka",
+     "start": 43.379,
+     "end": 43.543
+    },
+    {
+     "text": "hiran,",
+     "start": 43.557,
+     "end": 43.884
+    },
+    {
+     "text": "aur",
+     "start": 43.912,
+     "end": 44.117
+    },
+    {
+     "text": "Ram",
+     "start": 44.134,
+     "end": 44.339
+    },
+    {
+     "text": "uske",
+     "start": 44.356,
+     "end": 44.602
+    },
+    {
+     "text": "peeche",
+     "start": 44.623,
+     "end": 44.95
+    },
+    {
+     "text": "chale",
+     "start": 44.978,
+     "end": 45.264
+    },
+    {
+     "text": "gaye.",
+     "start": 45.289,
+     "end": 45.575
+    }
+   ],
+   "b": 1378
+  },
+  {
+   "id": 14,
+   "a": 1378,
+   "text": "Ravan sadhu ka vesh dharkar aaya, aur Sita ka haran kar le gaya!",
+   "words": [
+    {
+     "text": "Ravan",
+     "start": 46.04,
+     "end": 46.339
+    },
+    {
+     "text": "sadhu",
+     "start": 46.365,
+     "end": 46.664
+    },
+    {
+     "text": "ka",
+     "start": 46.69,
+     "end": 46.861
+    },
+    {
+     "text": "vesh",
+     "start": 46.875,
+     "end": 47.132
+    },
+    {
+     "text": "dharkar",
+     "start": 47.154,
+     "end": 47.538
+    },
+    {
+     "text": "aaya,",
+     "start": 47.572,
+     "end": 47.87
+    },
+    {
+     "text": "aur",
+     "start": 47.896,
+     "end": 48.11
+    },
+    {
+     "text": "Sita",
+     "start": 48.128,
+     "end": 48.385
+    },
+    {
+     "text": "ka",
+     "start": 48.407,
+     "end": 48.578
+    },
+    {
+     "text": "haran",
+     "start": 48.593,
+     "end": 48.891
+    },
+    {
+     "text": "kar",
+     "start": 48.917,
+     "end": 49.131
+    },
+    {
+     "text": "le",
+     "start": 49.149,
+     "end": 49.32
+    },
+    {
+     "text": "gaya!",
+     "start": 49.335,
+     "end": 49.634
+    }
+   ],
+   "b": 1487
+  },
+  {
+   "id": 15,
+   "a": 1487,
+   "text": "Duniya ne samjha, Ravan ne Janaki ko chheen liya,",
+   "words": [
+    {
+     "text": "Duniya",
+     "start": 49.66,
+     "end": 50.069
+    },
+    {
+     "text": "ne",
+     "start": 50.105,
+     "end": 50.309
+    },
+    {
+     "text": "samjha,",
+     "start": 50.327,
+     "end": 50.787
+    },
+    {
+     "text": "Ravan",
+     "start": 50.827,
+     "end": 51.185
+    },
+    {
+     "text": "ne",
+     "start": 51.217,
+     "end": 51.421
+    },
+    {
+     "text": "Janaki",
+     "start": 51.439,
+     "end": 51.848
+    },
+    {
+     "text": "ko",
+     "start": 51.884,
+     "end": 52.088
+    },
+    {
+     "text": "chheen",
+     "start": 52.106,
+     "end": 52.515
+    },
+    {
+     "text": "liya,",
+     "start": 52.551,
+     "end": 52.909
+    }
+   ],
+   "b": 1594
+  },
+  {
+   "id": 16,
+   "a": 1594,
+   "text": "par woh toh keval unki chhaya thi.",
+   "words": [
+    {
+     "text": "par",
+     "start": 53.22,
+     "end": 53.395
+    },
+    {
+     "text": "woh",
+     "start": 53.41,
+     "end": 53.586
+    },
+    {
+     "text": "toh",
+     "start": 53.601,
+     "end": 53.776
+    },
+    {
+     "text": "keval",
+     "start": 53.791,
+     "end": 54.037
+    },
+    {
+     "text": "unki",
+     "start": 54.058,
+     "end": 54.268
+    },
+    {
+     "text": "chhaya",
+     "start": 54.287,
+     "end": 54.567
+    },
+    {
+     "text": "thi.",
+     "start": 54.591,
+     "end": 54.802
+    }
+   ],
+   "b": 1657
+  },
+  {
+   "id": 17,
+   "a": 1657,
+   "text": "Asli Sita Mata Agni Dev ki suraksha mein thin.",
+   "words": [
+    {
+     "text": "Asli",
+     "start": 55.32,
+     "end": 55.561
+    },
+    {
+     "text": "Sita",
+     "start": 55.581,
+     "end": 55.822
+    },
+    {
+     "text": "Mata",
+     "start": 55.843,
+     "end": 56.083
+    },
+    {
+     "text": "Agni",
+     "start": 56.104,
+     "end": 56.345
+    },
+    {
+     "text": "Dev",
+     "start": 56.366,
+     "end": 56.566
+    },
+    {
+     "text": "ki",
+     "start": 56.584,
+     "end": 56.744
+    },
+    {
+     "text": "suraksha",
+     "start": 56.758,
+     "end": 57.159
+    },
+    {
+     "text": "mein",
+     "start": 57.194,
+     "end": 57.434
+    },
+    {
+     "text": "thin.",
+     "start": 57.455,
+     "end": 57.736
+    }
+   ],
+   "b": 1746
+  },
+  {
+   "id": 18,
+   "a": 1746,
+   "text": "Yuddh samaapt hua, aur Ravan ka ant ho gaya.",
+   "words": [
+    {
+     "text": "Yuddh",
+     "start": 58.3,
+     "end": 58.591
+    },
+    {
+     "text": "samaapt",
+     "start": 58.616,
+     "end": 58.99
+    },
+    {
+     "text": "hua,",
+     "start": 59.023,
+     "end": 59.272
+    },
+    {
+     "text": "aur",
+     "start": 59.294,
+     "end": 59.502
+    },
+    {
+     "text": "Ravan",
+     "start": 59.52,
+     "end": 59.811
+    },
+    {
+     "text": "ka",
+     "start": 59.836,
+     "end": 60.003
+    },
+    {
+     "text": "ant",
+     "start": 60.017,
+     "end": 60.225
+    },
+    {
+     "text": "ho",
+     "start": 60.243,
+     "end": 60.409
+    },
+    {
+     "text": "gaya.",
+     "start": 60.424,
+     "end": 60.715
+    }
+   ],
+   "b": 1832
+  },
+  {
+   "id": 19,
+   "a": 1832,
+   "text": "Phir jab Sita Mata ne agni mein pravesh kiya,",
+   "words": [
+    {
+     "text": "Phir",
+     "start": 61.16,
+     "end": 61.401
+    },
+    {
+     "text": "jab",
+     "start": 61.422,
+     "end": 61.623
+    },
+    {
+     "text": "Sita",
+     "start": 61.64,
+     "end": 61.881
+    },
+    {
+     "text": "Mata",
+     "start": 61.902,
+     "end": 62.143
+    },
+    {
+     "text": "ne",
+     "start": 62.164,
+     "end": 62.324
+    },
+    {
+     "text": "agni",
+     "start": 62.338,
+     "end": 62.579
+    },
+    {
+     "text": "mein",
+     "start": 62.6,
+     "end": 62.841
+    },
+    {
+     "text": "pravesh",
+     "start": 62.862,
+     "end": 63.223
+    },
+    {
+     "text": "kiya,",
+     "start": 63.255,
+     "end": 63.536
+    }
+   ],
+   "b": 1904
+  },
+  {
+   "id": 20,
+   "a": 1904,
+   "text": "toh Maya Sita usi agni mein sama gayin,",
+   "words": [
+    {
+     "text": "toh",
+     "start": 63.56,
+     "end": 63.769
+    },
+    {
+     "text": "Maya",
+     "start": 63.787,
+     "end": 64.038
+    },
+    {
+     "text": "Sita",
+     "start": 64.06,
+     "end": 64.31
+    },
+    {
+     "text": "usi",
+     "start": 64.332,
+     "end": 64.541
+    },
+    {
+     "text": "agni",
+     "start": 64.559,
+     "end": 64.81
+    },
+    {
+     "text": "mein",
+     "start": 64.832,
+     "end": 65.082
+    },
+    {
+     "text": "sama",
+     "start": 65.104,
+     "end": 65.355
+    },
+    {
+     "text": "gayin,",
+     "start": 65.377,
+     "end": 65.711
+    }
+   ],
+   "b": 1974
+  },
+  {
+   "id": 21,
+   "a": 1974,
+   "text": "aur Agni Dev ne swayam prakat hokar,",
+   "words": [
+    {
+     "text": "aur",
+     "start": 65.9,
+     "end": 66.143
+    },
+    {
+     "text": "Agni",
+     "start": 66.164,
+     "end": 66.455
+    },
+    {
+     "text": "Dev",
+     "start": 66.48,
+     "end": 66.723
+    },
+    {
+     "text": "ne",
+     "start": 66.744,
+     "end": 66.938
+    },
+    {
+     "text": "swayam",
+     "start": 66.955,
+     "end": 67.343
+    },
+    {
+     "text": "prakat",
+     "start": 67.376,
+     "end": 67.764
+    },
+    {
+     "text": "hokar,",
+     "start": 67.798,
+     "end": 68.186
+    }
+   ],
+   "b": 2053
+  },
+  {
+   "id": 22,
+   "a": 2053,
+   "text": "asli Sita ko Shri Ram ko lauta diya!",
+   "words": [
+    {
+     "text": "asli",
+     "start": 68.52,
+     "end": 68.78
+    },
+    {
+     "text": "Sita",
+     "start": 68.803,
+     "end": 69.063
+    },
+    {
+     "text": "ko",
+     "start": 69.085,
+     "end": 69.259
+    },
+    {
+     "text": "Shri",
+     "start": 69.274,
+     "end": 69.534
+    },
+    {
+     "text": "Ram",
+     "start": 69.556,
+     "end": 69.773
+    },
+    {
+     "text": "ko",
+     "start": 69.792,
+     "end": 69.965
+    },
+    {
+     "text": "lauta",
+     "start": 69.98,
+     "end": 70.284
+    },
+    {
+     "text": "diya!",
+     "start": 70.31,
+     "end": 70.614
+    }
+   ],
+   "b": 2135
+  },
+  {
+   "id": 23,
+   "a": 2135,
+   "text": "Is katha mein Agni Pariksha ka arth hi badal jaata hai.",
+   "words": [
+    {
+     "text": "Is",
+     "start": 71.26,
+     "end": 71.421
+    },
+    {
+     "text": "katha",
+     "start": 71.436,
+     "end": 71.718
+    },
+    {
+     "text": "mein",
+     "start": 71.743,
+     "end": 71.985
+    },
+    {
+     "text": "Agni",
+     "start": 72.006,
+     "end": 72.248
+    },
+    {
+     "text": "Pariksha",
+     "start": 72.269,
+     "end": 72.673
+    },
+    {
+     "text": "ka",
+     "start": 72.708,
+     "end": 72.87
+    },
+    {
+     "text": "arth",
+     "start": 72.884,
+     "end": 73.126
+    },
+    {
+     "text": "hi",
+     "start": 73.147,
+     "end": 73.308
+    },
+    {
+     "text": "badal",
+     "start": 73.322,
+     "end": 73.605
+    },
+    {
+     "text": "jaata",
+     "start": 73.63,
+     "end": 73.912
+    },
+    {
+     "text": "hai.",
+     "start": 73.937,
+     "end": 74.179
+    }
+   ],
+   "b": 2237
+  },
+  {
+   "id": 24,
+   "a": 2237,
+   "text": "Ravan ne Sita ki chhaya ko chhua tha,",
+   "words": [
+    {
+     "text": "Ravan",
+     "start": 74.66,
+     "end": 74.932
+    },
+    {
+     "text": "ne",
+     "start": 74.955,
+     "end": 75.11
+    },
+    {
+     "text": "Sita",
+     "start": 75.124,
+     "end": 75.357
+    },
+    {
+     "text": "ki",
+     "start": 75.377,
+     "end": 75.532
+    },
+    {
+     "text": "chhaya",
+     "start": 75.546,
+     "end": 75.856
+    },
+    {
+     "text": "ko",
+     "start": 75.883,
+     "end": 76.038
+    },
+    {
+     "text": "chhua",
+     "start": 76.052,
+     "end": 76.323
+    },
+    {
+     "text": "tha,",
+     "start": 76.347,
+     "end": 76.58
+    }
+   ],
+   "b": 2295
+  },
+  {
+   "id": 25,
+   "a": 2295,
+   "text": "unke divya swaroop ko nahi.",
+   "words": [
+    {
+     "text": "unke",
+     "start": 76.6,
+     "end": 76.955
+    },
+    {
+     "text": "divya",
+     "start": 76.985,
+     "end": 77.399
+    },
+    {
+     "text": "swaroop",
+     "start": 77.435,
+     "end": 77.967
+    },
+    {
+     "text": "ko",
+     "start": 78.013,
+     "end": 78.25
+    },
+    {
+     "text": "nahi.",
+     "start": 78.27,
+     "end": 78.684
+    }
+   ],
+   "b": 2360
+  },
+  {
+   "id": 26,
+   "a": 2360,
+   "text": "Yeh prasang Valmiki Ramayan mein nahi,",
+   "words": [
+    {
+     "text": "Yeh",
+     "start": 78.78,
+     "end": 78.995
+    },
+    {
+     "text": "prasang",
+     "start": 79.013,
+     "end": 79.4
+    },
+    {
+     "text": "Valmiki",
+     "start": 79.433,
+     "end": 79.82
+    },
+    {
+     "text": "Ramayan",
+     "start": 79.853,
+     "end": 80.24
+    },
+    {
+     "text": "mein",
+     "start": 80.273,
+     "end": 80.531
+    },
+    {
+     "text": "nahi,",
+     "start": 80.553,
+     "end": 80.854
+    }
+   ],
+   "b": 2426
+  },
+  {
+   "id": 27,
+   "a": 2426,
+   "text": "balki baad ki bhakti parampara mein milta hai.",
+   "words": [
+    {
+     "text": "balki",
+     "start": 80.96,
+     "end": 81.185
+    },
+    {
+     "text": "baad",
+     "start": 81.204,
+     "end": 81.397
+    },
+    {
+     "text": "ki",
+     "start": 81.414,
+     "end": 81.542
+    },
+    {
+     "text": "bhakti",
+     "start": 81.553,
+     "end": 81.81
+    },
+    {
+     "text": "parampara",
+     "start": 81.833,
+     "end": 82.186
+    },
+    {
+     "text": "mein",
+     "start": 82.217,
+     "end": 82.409
+    },
+    {
+     "text": "milta",
+     "start": 82.426,
+     "end": 82.651
+    },
+    {
+     "text": "hai.",
+     "start": 82.671,
+     "end": 82.863
+    }
+   ],
+   "b": 2494
+  },
+  {
+   "id": 28,
+   "a": 2494,
+   "text": "Aap kya maante hain?",
+   "words": [
+    {
+     "text": "Aap",
+     "start": 83.24,
+     "end": 83.409
+    },
+    {
+     "text": "kya",
+     "start": 83.424,
+     "end": 83.593
+    },
+    {
+     "text": "maante",
+     "start": 83.608,
+     "end": 83.879
+    },
+    {
+     "text": "hain?",
+     "start": 83.902,
+     "end": 84.139
+    }
+   ],
+   "b": 2531
+  },
+  {
+   "id": 29,
+   "a": 2531,
+   "text": "Ravan ke paas asli Sita thi,",
+   "words": [
+    {
+     "text": "Ravan",
+     "start": 84.46,
+     "end": 84.747
+    },
+    {
+     "text": "ke",
+     "start": 84.772,
+     "end": 84.936
+    },
+    {
+     "text": "paas",
+     "start": 84.95,
+     "end": 85.196
+    },
+    {
+     "text": "asli",
+     "start": 85.218,
+     "end": 85.464
+    },
+    {
+     "text": "Sita",
+     "start": 85.485,
+     "end": 85.731
+    },
+    {
+     "text": "thi,",
+     "start": 85.753,
+     "end": 85.999
+    }
+   ],
+   "b": 2581
+  },
+  {
+   "id": 30,
+   "a": 2581,
+   "text": "ya Maya Sita? Comment mein zaroor bataiye.",
+   "words": [
+    {
+     "text": "ya",
+     "start": 86.14,
+     "end": 86.3
+    },
+    {
+     "text": "Maya",
+     "start": 86.314,
+     "end": 86.555
+    },
+    {
+     "text": "Sita?",
+     "start": 86.576,
+     "end": 86.857
+    },
+    {
+     "text": "Comment",
+     "start": 86.881,
+     "end": 87.242
+    },
+    {
+     "text": "mein",
+     "start": 87.274,
+     "end": 87.514
+    },
+    {
+     "text": "zaroor",
+     "start": 87.535,
+     "end": 87.856
+    },
+    {
+     "text": "bataiye.",
+     "start": 87.884,
+     "end": 88.285
+    }
+   ],
+   "b": 2662
+  },
+  {
+   "id": 31,
+   "a": 2662,
+   "text": "Jai Shri Ram!",
+   "words": [
+    {
+     "text": "Jai",
+     "start": 88.82,
+     "end": 88.988
+    },
+    {
+     "text": "Shri",
+     "start": 89.002,
+     "end": 89.204
+    },
+    {
+     "text": "Ram!",
+     "start": 89.221,
+     "end": 89.422
+    }
+   ],
+   "b": 2717
+  }
+ ]
+}

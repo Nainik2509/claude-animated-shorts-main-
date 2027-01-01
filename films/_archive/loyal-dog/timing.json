@@ -1,0 +1,687 @@
+{
+ "fps": 30,
+ "totalFrames": 826,
+ "duration": 27.533333333333335,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 97,
+   "text": "A farmer returned from the market to find his front door open.",
+   "words": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.2703,
+     "probability": 0.7587
+    },
+    {
+     "text": "farmer",
+     "start": 0.2703,
+     "end": 0.4826,
+     "probability": 0.9959
+    },
+    {
+     "text": "returned",
+     "start": 0.4826,
+     "end": 0.9266,
+     "probability": 0.9951
+    },
+    {
+     "text": "from",
+     "start": 0.9266,
+     "end": 1.1583,
+     "probability": 0.9961
+    },
+    {
+     "text": "the",
+     "start": 1.1583,
+     "end": 1.2741,
+     "probability": 0.9973
+    },
+    {
+     "text": "market",
+     "start": 1.2741,
+     "end": 1.5444,
+     "probability": 0.9974
+    },
+    {
+     "text": "to",
+     "start": 1.5444,
+     "end": 1.7761,
+     "probability": 0.9941
+    },
+    {
+     "text": "find",
+     "start": 1.7761,
+     "end": 1.9305,
+     "probability": 0.9988
+    },
+    {
+     "text": "his",
+     "start": 1.9305,
+     "end": 2.0849,
+     "probability": 0.9986
+    },
+    {
+     "text": "front",
+     "start": 2.0849,
+     "end": 2.3166,
+     "probability": 0.9965
+    },
+    {
+     "text": "door",
+     "start": 2.3166,
+     "end": 2.5676,
+     "probability": 0.9976
+    },
+    {
+     "text": "open.",
+     "start": 2.5676,
+     "end": 2.9537,
+     "probability": 0.9964
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 97,
+   "b": 197,
+   "text": "His dog sat by the cradle, mouth soaked in blood.",
+   "words": [
+    {
+     "text": "His",
+     "start": 3.2175,
+     "end": 3.6229,
+     "probability": 0.8052
+    },
+    {
+     "text": "dog",
+     "start": 3.6229,
+     "end": 3.8738,
+     "probability": 0.9494
+    },
+    {
+     "text": "sat",
+     "start": 3.8738,
+     "end": 4.202,
+     "probability": 0.9797
+    },
+    {
+     "text": "by",
+     "start": 4.202,
+     "end": 4.3951,
+     "probability": 0.9985
+    },
+    {
+     "text": "the",
+     "start": 4.3951,
+     "end": 4.5302,
+     "probability": 0.9959
+    },
+    {
+     "text": "cradle,",
+     "start": 4.5302,
+     "end": 4.8584,
+     "probability": 0.9881
+    },
+    {
+     "text": "mouth",
+     "start": 5.4182,
+     "end": 5.5148,
+     "probability": 0.9649
+    },
+    {
+     "text": "soaked",
+     "start": 5.5148,
+     "end": 5.8816,
+     "probability": 0.9925
+    },
+    {
+     "text": "in",
+     "start": 5.8816,
+     "end": 6.0939,
+     "probability": 0.9986
+    },
+    {
+     "text": "blood.",
+     "start": 6.0939,
+     "end": 6.3256,
+     "probability": 0.9988
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 197,
+   "b": 280,
+   "text": "The cradle was flipped over, and his baby was gone.",
+   "words": [
+    {
+     "text": "The",
+     "start": 6.5637,
+     "end": 6.834,
+     "probability": 0.9395
+    },
+    {
+     "text": "cradle",
+     "start": 6.834,
+     "end": 7.1236,
+     "probability": 0.9839
+    },
+    {
+     "text": "was",
+     "start": 7.1236,
+     "end": 7.2973,
+     "probability": 0.9966
+    },
+    {
+     "text": "flipped",
+     "start": 7.2973,
+     "end": 7.529,
+     "probability": 0.9959
+    },
+    {
+     "text": "over,",
+     "start": 7.529,
+     "end": 7.8764,
+     "probability": 0.9986
+    },
+    {
+     "text": "and",
+     "start": 7.8764,
+     "end": 8.166,
+     "probability": 0.6699
+    },
+    {
+     "text": "his",
+     "start": 8.166,
+     "end": 8.2625,
+     "probability": 0.9955
+    },
+    {
+     "text": "baby",
+     "start": 8.2625,
+     "end": 8.5714,
+     "probability": 0.9958
+    },
+    {
+     "text": "was",
+     "start": 8.5714,
+     "end": 8.8031,
+     "probability": 0.9988
+    },
+    {
+     "text": "gone.",
+     "start": 8.8031,
+     "end": 9.0734,
+     "probability": 0.9993
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 280,
+   "b": 313,
+   "text": "He thought the worst.",
+   "words": [
+    {
+     "text": "He",
+     "start": 9.3308,
+     "end": 9.5431,
+     "probability": 0.1596
+    },
+    {
+     "text": "thought",
+     "start": 9.5431,
+     "end": 9.7748,
+     "probability": 0.9859
+    },
+    {
+     "text": "the",
+     "start": 9.7748,
+     "end": 9.9679,
+     "probability": 0.9878
+    },
+    {
+     "text": "worst.",
+     "start": 9.9679,
+     "end": 10.1802,
+     "probability": 0.9942
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 313,
+   "b": 418,
+   "text": "In one second of rage, he swung his axe and killed the dog.",
+   "words": [
+    {
+     "text": "In",
+     "start": 10.4247,
+     "end": 10.6371,
+     "probability": 0.9361
+    },
+    {
+     "text": "one",
+     "start": 10.6371,
+     "end": 10.8687,
+     "probability": 0.9341
+    },
+    {
+     "text": "second",
+     "start": 10.8687,
+     "end": 11.139,
+     "probability": 0.9964
+    },
+    {
+     "text": "of",
+     "start": 11.139,
+     "end": 11.332,
+     "probability": 0.996
+    },
+    {
+     "text": "rage,",
+     "start": 11.332,
+     "end": 11.583,
+     "probability": 0.9337
+    },
+    {
+     "text": "he",
+     "start": 11.7954,
+     "end": 11.9112,
+     "probability": 0.9954
+    },
+    {
+     "text": "swung",
+     "start": 11.9112,
+     "end": 12.278,
+     "probability": 0.9979
+    },
+    {
+     "text": "his",
+     "start": 12.278,
+     "end": 12.4903,
+     "probability": 0.9975
+    },
+    {
+     "text": "axe",
+     "start": 12.4903,
+     "end": 12.7606,
+     "probability": 0.9159
+    },
+    {
+     "text": "and",
+     "start": 12.7606,
+     "end": 13.0888,
+     "probability": 0.9538
+    },
+    {
+     "text": "killed",
+     "start": 13.0888,
+     "end": 13.2819,
+     "probability": 0.9944
+    },
+    {
+     "text": "the",
+     "start": 13.2819,
+     "end": 13.4749,
+     "probability": 0.9955
+    },
+    {
+     "text": "dog.",
+     "start": 13.4749,
+     "end": 13.6873,
+     "probability": 0.9949
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 418,
+   "b": 452,
+   "text": "Then he heard a cry.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 13.9318,
+     "end": 14.2406,
+     "probability": 0.7581
+    },
+    {
+     "text": "he",
+     "start": 14.2406,
+     "end": 14.3565,
+     "probability": 0.8599
+    },
+    {
+     "text": "heard",
+     "start": 14.3565,
+     "end": 14.453,
+     "probability": 0.9903
+    },
+    {
+     "text": "a",
+     "start": 14.453,
+     "end": 14.5881,
+     "probability": 0.9967
+    },
+    {
+     "text": "cry.",
+     "start": 14.5881,
+     "end": 14.8198,
+     "probability": 0.9959
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 452,
+   "b": 524,
+   "text": "His baby was alive, hidden under the cradle.",
+   "words": [
+    {
+     "text": "His",
+     "start": 15.0579,
+     "end": 15.3282,
+     "probability": 0.8045
+    },
+    {
+     "text": "baby",
+     "start": 15.3282,
+     "end": 15.5985,
+     "probability": 0.9958
+    },
+    {
+     "text": "was",
+     "start": 15.5985,
+     "end": 15.8108,
+     "probability": 0.9982
+    },
+    {
+     "text": "alive,",
+     "start": 15.8108,
+     "end": 16.1969,
+     "probability": 0.9971
+    },
+    {
+     "text": "hidden",
+     "start": 16.4093,
+     "end": 16.5058,
+     "probability": 0.9975
+    },
+    {
+     "text": "under",
+     "start": 16.5058,
+     "end": 16.7761,
+     "probability": 0.9979
+    },
+    {
+     "text": "the",
+     "start": 16.7761,
+     "end": 16.9305,
+     "probability": 0.997
+    },
+    {
+     "text": "cradle.",
+     "start": 16.9305,
+     "end": 17.2201,
+     "probability": 0.9706
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 524,
+   "b": 580,
+   "text": "Next to it lay a dead wolf.",
+   "words": [
+    {
+     "text": "Next",
+     "start": 17.471,
+     "end": 17.8185,
+     "probability": 0.8327
+    },
+    {
+     "text": "to",
+     "start": 17.8185,
+     "end": 18.0309,
+     "probability": 0.9932
+    },
+    {
+     "text": "it",
+     "start": 18.0309,
+     "end": 18.1853,
+     "probability": 0.9971
+    },
+    {
+     "text": "lay",
+     "start": 18.3977,
+     "end": 18.4556,
+     "probability": 0.9852
+    },
+    {
+     "text": "a",
+     "start": 18.4556,
+     "end": 18.61,
+     "probability": 0.9954
+    },
+    {
+     "text": "dead",
+     "start": 18.61,
+     "end": 18.8031,
+     "probability": 0.9847
+    },
+    {
+     "text": "wolf.",
+     "start": 18.8031,
+     "end": 19.0734,
+     "probability": 0.9749
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 580,
+   "b": 710,
+   "text": "You see, the wolf had broken in, and the dog fought it off to protect the child.",
+   "words": [
+    {
+     "text": "You",
+     "start": 19.3372,
+     "end": 19.6847,
+     "probability": 0.9154
+    },
+    {
+     "text": "see,",
+     "start": 19.6847,
+     "end": 19.8391,
+     "probability": 0.9976
+    },
+    {
+     "text": "the",
+     "start": 19.9935,
+     "end": 20.0128,
+     "probability": 0.9942
+    },
+    {
+     "text": "wolf",
+     "start": 20.0128,
+     "end": 20.2831,
+     "probability": 0.9552
+    },
+    {
+     "text": "had",
+     "start": 20.2831,
+     "end": 20.5341,
+     "probability": 0.9945
+    },
+    {
+     "text": "broken",
+     "start": 20.5341,
+     "end": 20.8236,
+     "probability": 0.9955
+    },
+    {
+     "text": "in,",
+     "start": 20.8236,
+     "end": 21.1518,
+     "probability": 0.9962
+    },
+    {
+     "text": "and",
+     "start": 21.3642,
+     "end": 21.5186,
+     "probability": 0.9948
+    },
+    {
+     "text": "the",
+     "start": 21.5186,
+     "end": 21.6152,
+     "probability": 0.996
+    },
+    {
+     "text": "dog",
+     "start": 21.6152,
+     "end": 21.9047,
+     "probability": 0.9972
+    },
+    {
+     "text": "fought",
+     "start": 21.9047,
+     "end": 22.1943,
+     "probability": 0.9582
+    },
+    {
+     "text": "it",
+     "start": 22.1943,
+     "end": 22.3294,
+     "probability": 0.9918
+    },
+    {
+     "text": "off",
+     "start": 22.3294,
+     "end": 22.5032,
+     "probability": 0.9973
+    },
+    {
+     "text": "to",
+     "start": 22.5032,
+     "end": 22.6769,
+     "probability": 0.9967
+    },
+    {
+     "text": "protect",
+     "start": 22.6769,
+     "end": 22.9858,
+     "probability": 0.9994
+    },
+    {
+     "text": "the",
+     "start": 22.9858,
+     "end": 23.1789,
+     "probability": 0.9982
+    },
+    {
+     "text": "child.",
+     "start": 23.1789,
+     "end": 23.4491,
+     "probability": 0.9986
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 710,
+   "b": 766,
+   "text": "The blood wasn’t proof of a crime.",
+   "words": [
+    {
+     "text": "The",
+     "start": 23.6808,
+     "end": 23.9318,
+     "probability": 0.6786
+    },
+    {
+     "text": "blood",
+     "start": 23.9318,
+     "end": 24.1634,
+     "probability": 0.9896
+    },
+    {
+     "text": "wasn't",
+     "start": 24.1634,
+     "end": 24.5688,
+     "probability": 0.9931
+    },
+    {
+     "text": "proof",
+     "start": 24.5688,
+     "end": 24.7426,
+     "probability": 0.9925
+    },
+    {
+     "text": "of",
+     "start": 24.7426,
+     "end": 24.9163,
+     "probability": 0.997
+    },
+    {
+     "text": "a",
+     "start": 24.9163,
+     "end": 25.0321,
+     "probability": 0.9937
+    },
+    {
+     "text": "crime.",
+     "start": 25.0321,
+     "end": 25.2831,
+     "probability": 0.9968
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 766,
+   "b": 826,
+   "text": "It was proof of loyalty.",
+   "words": [
+    {
+     "text": "It",
+     "start": 25.547,
+     "end": 25.8752,
+     "probability": 0.8559
+    },
+    {
+     "text": "was",
+     "start": 25.8752,
+     "end": 25.991,
+     "probability": 0.9989
+    },
+    {
+     "text": "proof",
+     "start": 25.991,
+     "end": 26.242,
+     "probability": 0.9858
+    },
+    {
+     "text": "of",
+     "start": 26.242,
+     "end": 26.4543,
+     "probability": 0.9977
+    },
+    {
+     "text": "loyalty.",
+     "start": 26.4543,
+     "end": 26.7053,
+     "probability": 0.9873
+    }
+   ]
+  }
+ ],
+ "speed": 1.036
+}

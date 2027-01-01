@@ -1,0 +1,726 @@
+{
+ "fps": 30,
+ "totalFrames": 1432,
+ "duration": 47.733333333333334,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 203,
+   "text": "If firecrackers are really the reason Delhi is so polluted, why doesn't its air become clean once the fireworks stop?",
+   "words": [
+    {
+     "text": "If",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "text": "firecrackers",
+     "start": 0.28,
+     "end": 0.98
+    },
+    {
+     "text": "are",
+     "start": 0.98,
+     "end": 1.2
+    },
+    {
+     "text": "really",
+     "start": 1.2,
+     "end": 1.58
+    },
+    {
+     "text": "the",
+     "start": 1.58,
+     "end": 1.78
+    },
+    {
+     "text": "reason",
+     "start": 1.78,
+     "end": 2.1
+    },
+    {
+     "text": "Delhi",
+     "start": 2.1,
+     "end": 2.34
+    },
+    {
+     "text": "is",
+     "start": 2.34,
+     "end": 2.58
+    },
+    {
+     "text": "so",
+     "start": 2.58,
+     "end": 2.76
+    },
+    {
+     "text": "polluted,",
+     "start": 2.76,
+     "end": 3.22
+    },
+    {
+     "text": "why",
+     "start": 3.72,
+     "end": 3.88
+    },
+    {
+     "text": "doesn't",
+     "start": 3.88,
+     "end": 4.14
+    },
+    {
+     "text": "its",
+     "start": 4.14,
+     "end": 4.28
+    },
+    {
+     "text": "air",
+     "start": 4.28,
+     "end": 4.48
+    },
+    {
+     "text": "become",
+     "start": 4.48,
+     "end": 4.76
+    },
+    {
+     "text": "clean",
+     "start": 4.76,
+     "end": 5.18
+    },
+    {
+     "text": "once",
+     "start": 5.18,
+     "end": 5.4
+    },
+    {
+     "text": "the",
+     "start": 5.4,
+     "end": 5.62
+    },
+    {
+     "text": "fireworks",
+     "start": 5.62,
+     "end": 5.98
+    },
+    {
+     "text": "stop?",
+     "start": 5.98,
+     "end": 6.36
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 203,
+   "b": 404,
+   "text": "During Diwali 2026, Delhi's AQI spiked, but within hours it dropped to where it was before.",
+   "words": [
+    {
+     "text": "During",
+     "start": 6.86,
+     "end": 7.1
+    },
+    {
+     "text": "Diwali",
+     "start": 7.1,
+     "end": 7.5
+    },
+    {
+     "text": "2026,",
+     "start": 7.5,
+     "end": 8.48
+    },
+    {
+     "text": "Delhi's",
+     "start": 8.98,
+     "end": 9.26
+    },
+    {
+     "text": "AQI",
+     "start": 9.26,
+     "end": 9.82
+    },
+    {
+     "text": "spiked,",
+     "start": 9.82,
+     "end": 10.22
+    },
+    {
+     "text": "but",
+     "start": 10.64,
+     "end": 10.88
+    },
+    {
+     "text": "within",
+     "start": 10.88,
+     "end": 11.2
+    },
+    {
+     "text": "hours",
+     "start": 11.2,
+     "end": 11.6
+    },
+    {
+     "text": "it",
+     "start": 11.6,
+     "end": 11.88
+    },
+    {
+     "text": "dropped",
+     "start": 11.88,
+     "end": 12.1
+    },
+    {
+     "text": "to",
+     "start": 12.1,
+     "end": 12.3
+    },
+    {
+     "text": "where",
+     "start": 12.3,
+     "end": 12.44
+    },
+    {
+     "text": "it",
+     "start": 12.44,
+     "end": 12.52
+    },
+    {
+     "text": "was",
+     "start": 12.52,
+     "end": 12.66
+    },
+    {
+     "text": "before.",
+     "start": 12.66,
+     "end": 13.06
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 404,
+   "b": 470,
+   "text": "So what's keeping Delhi polluted?",
+   "words": [
+    {
+     "text": "So",
+     "start": 13.56,
+     "end": 13.84
+    },
+    {
+     "text": "what's",
+     "start": 13.84,
+     "end": 14.36
+    },
+    {
+     "text": "keeping",
+     "start": 14.36,
+     "end": 14.64
+    },
+    {
+     "text": "Delhi",
+     "start": 14.64,
+     "end": 14.94
+    },
+    {
+     "text": "polluted?",
+     "start": 14.94,
+     "end": 15.28
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 470,
+   "b": 655,
+   "text": "Look at Mumbai. It's right beside the sea, where fresh coastal winds constantly help push dirty air away.",
+   "words": [
+    {
+     "text": "Look",
+     "start": 15.78,
+     "end": 15.96
+    },
+    {
+     "text": "at",
+     "start": 15.96,
+     "end": 16.1
+    },
+    {
+     "text": "Mumbai.",
+     "start": 16.1,
+     "end": 16.3
+    },
+    {
+     "text": "It's",
+     "start": 16.8,
+     "end": 17.0
+    },
+    {
+     "text": "right",
+     "start": 17.0,
+     "end": 17.24
+    },
+    {
+     "text": "beside",
+     "start": 17.24,
+     "end": 17.56
+    },
+    {
+     "text": "the",
+     "start": 17.56,
+     "end": 17.78
+    },
+    {
+     "text": "sea,",
+     "start": 17.78,
+     "end": 18.02
+    },
+    {
+     "text": "where",
+     "start": 18.02,
+     "end": 18.38
+    },
+    {
+     "text": "fresh",
+     "start": 18.38,
+     "end": 18.68
+    },
+    {
+     "text": "coastal",
+     "start": 18.68,
+     "end": 19.08
+    },
+    {
+     "text": "winds",
+     "start": 19.08,
+     "end": 19.38
+    },
+    {
+     "text": "constantly",
+     "start": 19.38,
+     "end": 19.94
+    },
+    {
+     "text": "help",
+     "start": 19.94,
+     "end": 20.3
+    },
+    {
+     "text": "push",
+     "start": 20.3,
+     "end": 20.54
+    },
+    {
+     "text": "dirty",
+     "start": 20.54,
+     "end": 20.84
+    },
+    {
+     "text": "air",
+     "start": 20.84,
+     "end": 21.06
+    },
+    {
+     "text": "away.",
+     "start": 21.06,
+     "end": 21.42
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 655,
+   "b": 991,
+   "text": "Delhi has no such advantage. It's surrounded by land, with the Himalayas to its north. And in winter, weak winds and cold air trap pollution close to the ground, like a lid over the city.",
+   "words": [
+    {
+     "text": "Delhi",
+     "start": 21.92,
+     "end": 22.0
+    },
+    {
+     "text": "has",
+     "start": 22.0,
+     "end": 22.38
+    },
+    {
+     "text": "no",
+     "start": 22.38,
+     "end": 22.72
+    },
+    {
+     "text": "such",
+     "start": 22.72,
+     "end": 22.96
+    },
+    {
+     "text": "advantage.",
+     "start": 22.96,
+     "end": 23.46
+    },
+    {
+     "text": "It's",
+     "start": 23.96,
+     "end": 24.18
+    },
+    {
+     "text": "surrounded",
+     "start": 24.18,
+     "end": 24.48
+    },
+    {
+     "text": "by",
+     "start": 24.48,
+     "end": 24.74
+    },
+    {
+     "text": "land,",
+     "start": 24.74,
+     "end": 25.14
+    },
+    {
+     "text": "with",
+     "start": 25.14,
+     "end": 25.44
+    },
+    {
+     "text": "the",
+     "start": 25.44,
+     "end": 25.58
+    },
+    {
+     "text": "Himalayas",
+     "start": 25.58,
+     "end": 26.1
+    },
+    {
+     "text": "to",
+     "start": 26.1,
+     "end": 26.26
+    },
+    {
+     "text": "its",
+     "start": 26.26,
+     "end": 26.42
+    },
+    {
+     "text": "north.",
+     "start": 26.42,
+     "end": 26.68
+    },
+    {
+     "text": "And",
+     "start": 27.18,
+     "end": 27.24
+    },
+    {
+     "text": "in",
+     "start": 27.24,
+     "end": 27.34
+    },
+    {
+     "text": "winter,",
+     "start": 27.34,
+     "end": 27.74
+    },
+    {
+     "text": "weak",
+     "start": 28.16,
+     "end": 28.26
+    },
+    {
+     "text": "winds",
+     "start": 28.26,
+     "end": 28.58
+    },
+    {
+     "text": "and",
+     "start": 28.58,
+     "end": 28.82
+    },
+    {
+     "text": "cold",
+     "start": 28.82,
+     "end": 29.1
+    },
+    {
+     "text": "air",
+     "start": 29.1,
+     "end": 29.36
+    },
+    {
+     "text": "trap",
+     "start": 29.36,
+     "end": 29.76
+    },
+    {
+     "text": "pollution",
+     "start": 29.76,
+     "end": 30.18
+    },
+    {
+     "text": "close",
+     "start": 30.18,
+     "end": 30.56
+    },
+    {
+     "text": "to",
+     "start": 30.56,
+     "end": 30.78
+    },
+    {
+     "text": "the",
+     "start": 30.78,
+     "end": 30.88
+    },
+    {
+     "text": "ground,",
+     "start": 30.88,
+     "end": 31.2
+    },
+    {
+     "text": "like",
+     "start": 31.48,
+     "end": 31.6
+    },
+    {
+     "text": "a",
+     "start": 31.6,
+     "end": 31.76
+    },
+    {
+     "text": "lid",
+     "start": 31.76,
+     "end": 31.98
+    },
+    {
+     "text": "over",
+     "start": 31.98,
+     "end": 32.24
+    },
+    {
+     "text": "the",
+     "start": 32.24,
+     "end": 32.42
+    },
+    {
+     "text": "city.",
+     "start": 32.42,
+     "end": 32.68
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 991,
+   "b": 1138,
+   "text": "Add everyday traffic, factories and dust, and the pollution keeps piling up.",
+   "words": [
+    {
+     "text": "Add",
+     "start": 33.12,
+     "end": 33.32
+    },
+    {
+     "text": "everyday",
+     "start": 33.32,
+     "end": 33.62
+    },
+    {
+     "text": "traffic,",
+     "start": 33.62,
+     "end": 34.24
+    },
+    {
+     "text": "factories",
+     "start": 34.58,
+     "end": 34.86
+    },
+    {
+     "text": "and",
+     "start": 34.86,
+     "end": 35.26
+    },
+    {
+     "text": "dust,",
+     "start": 35.26,
+     "end": 35.56
+    },
+    {
+     "text": "and",
+     "start": 35.94,
+     "end": 36.0
+    },
+    {
+     "text": "the",
+     "start": 36.0,
+     "end": 36.08
+    },
+    {
+     "text": "pollution",
+     "start": 36.08,
+     "end": 36.46
+    },
+    {
+     "text": "keeps",
+     "start": 36.46,
+     "end": 36.92
+    },
+    {
+     "text": "piling",
+     "start": 36.92,
+     "end": 37.26
+    },
+    {
+     "text": "up.",
+     "start": 37.26,
+     "end": 37.66
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 1138,
+   "b": 1432,
+   "text": "So no, Diwali isn't the reason Delhi can't breathe. We need to fix the air we breathe every single day, not blame one night of celebration.",
+   "words": [
+    {
+     "text": "So",
+     "start": 38.04,
+     "end": 38.2
+    },
+    {
+     "text": "no,",
+     "start": 38.2,
+     "end": 38.48
+    },
+    {
+     "text": "Diwali",
+     "start": 38.92,
+     "end": 39.3
+    },
+    {
+     "text": "isn't",
+     "start": 39.3,
+     "end": 39.74
+    },
+    {
+     "text": "the",
+     "start": 39.74,
+     "end": 39.86
+    },
+    {
+     "text": "reason",
+     "start": 39.86,
+     "end": 40.12
+    },
+    {
+     "text": "Delhi",
+     "start": 40.12,
+     "end": 40.38
+    },
+    {
+     "text": "can't",
+     "start": 40.38,
+     "end": 40.88
+    },
+    {
+     "text": "breathe.",
+     "start": 40.88,
+     "end": 41.04
+    },
+    {
+     "text": "We",
+     "start": 41.5,
+     "end": 41.7
+    },
+    {
+     "text": "need",
+     "start": 41.7,
+     "end": 41.82
+    },
+    {
+     "text": "to",
+     "start": 41.82,
+     "end": 41.98
+    },
+    {
+     "text": "fix",
+     "start": 41.98,
+     "end": 42.16
+    },
+    {
+     "text": "the",
+     "start": 42.16,
+     "end": 42.36
+    },
+    {
+     "text": "air",
+     "start": 42.36,
+     "end": 42.56
+    },
+    {
+     "text": "we",
+     "start": 42.56,
+     "end": 42.72
+    },
+    {
+     "text": "breathe",
+     "start": 42.72,
+     "end": 42.96
+    },
+    {
+     "text": "every",
+     "start": 42.96,
+     "end": 43.42
+    },
+    {
+     "text": "single",
+     "start": 43.42,
+     "end": 43.78
+    },
+    {
+     "text": "day,",
+     "start": 43.78,
+     "end": 44.2
+    },
+    {
+     "text": "not",
+     "start": 44.48,
+     "end": 44.72
+    },
+    {
+     "text": "blame",
+     "start": 44.72,
+     "end": 45.0
+    },
+    {
+     "text": "one",
+     "start": 45.0,
+     "end": 45.3
+    },
+    {
+     "text": "night",
+     "start": 45.3,
+     "end": 45.52
+    },
+    {
+     "text": "of",
+     "start": 45.52,
+     "end": 45.66
+    },
+    {
+     "text": "celebration.",
+     "start": 45.66,
+     "end": 46.1
+    }
+   ]
+  }
+ ]
+}

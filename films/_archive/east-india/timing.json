@@ -1,0 +1,650 @@
+{
+ "fps": 30,
+ "totalFrames": 895,
+ "duration": 29.833333333333332,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 109,
+   "text": "A spice company once conquered India, and its army was bigger than Britain’s.",
+   "words": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.2,
+     "probability": 0.7976
+    },
+    {
+     "text": "spice",
+     "start": 0.2,
+     "end": 0.4167,
+     "probability": 0.7704
+    },
+    {
+     "text": "company",
+     "start": 0.4167,
+     "end": 0.75,
+     "probability": 0.9944
+    },
+    {
+     "text": "once",
+     "start": 0.75,
+     "end": 1.0,
+     "probability": 0.9973
+    },
+    {
+     "text": "conquered",
+     "start": 1.0,
+     "end": 1.3333,
+     "probability": 0.9994
+    },
+    {
+     "text": "India,",
+     "start": 1.3333,
+     "end": 1.7,
+     "probability": 0.9916
+    },
+    {
+     "text": "and",
+     "start": 1.8833,
+     "end": 2.0333,
+     "probability": 0.996
+    },
+    {
+     "text": "its",
+     "start": 2.0333,
+     "end": 2.15,
+     "probability": 0.9596
+    },
+    {
+     "text": "army",
+     "start": 2.15,
+     "end": 2.4167,
+     "probability": 0.9922
+    },
+    {
+     "text": "was",
+     "start": 2.4167,
+     "end": 2.6167,
+     "probability": 0.9981
+    },
+    {
+     "text": "bigger",
+     "start": 2.6167,
+     "end": 2.8333,
+     "probability": 0.9972
+    },
+    {
+     "text": "than",
+     "start": 2.8333,
+     "end": 3.0667,
+     "probability": 0.998
+    },
+    {
+     "text": "Britain's.",
+     "start": 3.0667,
+     "end": 3.5167,
+     "probability": 0.9863
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 109,
+   "b": 242,
+   "text": "In 1600, a group of London merchants got permission from Queen Elizabeth to trade spices.",
+   "words": [
+    {
+     "text": "In",
+     "start": 3.6389,
+     "end": 3.9889,
+     "probability": 0.8228
+    },
+    {
+     "text": "1600,",
+     "start": 3.9889,
+     "end": 4.3889,
+     "probability": 0.9852
+    },
+    {
+     "text": "a",
+     "start": 4.8223,
+     "end": 4.8556,
+     "probability": 0.996
+    },
+    {
+     "text": "group",
+     "start": 4.8556,
+     "end": 4.9723,
+     "probability": 0.9974
+    },
+    {
+     "text": "of",
+     "start": 4.9723,
+     "end": 5.1389,
+     "probability": 0.9975
+    },
+    {
+     "text": "London",
+     "start": 5.1389,
+     "end": 5.4056,
+     "probability": 0.9947
+    },
+    {
+     "text": "merchants",
+     "start": 5.4056,
+     "end": 5.7389,
+     "probability": 0.978
+    },
+    {
+     "text": "got",
+     "start": 5.7389,
+     "end": 6.0223,
+     "probability": 0.996
+    },
+    {
+     "text": "permission",
+     "start": 6.0223,
+     "end": 6.3056,
+     "probability": 0.9989
+    },
+    {
+     "text": "from",
+     "start": 6.3056,
+     "end": 6.5556,
+     "probability": 0.9961
+    },
+    {
+     "text": "Queen",
+     "start": 6.5556,
+     "end": 6.7056,
+     "probability": 0.9958
+    },
+    {
+     "text": "Elizabeth",
+     "start": 6.7056,
+     "end": 7.0389,
+     "probability": 0.9952
+    },
+    {
+     "text": "to",
+     "start": 7.0389,
+     "end": 7.2889,
+     "probability": 0.9965
+    },
+    {
+     "text": "trade",
+     "start": 7.2889,
+     "end": 7.5056,
+     "probability": 0.9993
+    },
+    {
+     "text": "spices.",
+     "start": 7.5056,
+     "end": 7.8556,
+     "probability": 0.9922
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 242,
+   "b": 266,
+   "text": "Just a business.",
+   "words": [
+    {
+     "text": "Just",
+     "start": 8.0556,
+     "end": 8.3223,
+     "probability": 0.5278
+    },
+    {
+     "text": "a",
+     "start": 8.3223,
+     "end": 8.4556,
+     "probability": 0.9566
+    },
+    {
+     "text": "business.",
+     "start": 8.4556,
+     "end": 8.6389,
+     "probability": 0.8895
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 266,
+   "b": 318,
+   "text": "But spices were never the endgame.",
+   "words": [
+    {
+     "text": "But",
+     "start": 8.8611,
+     "end": 9.0444,
+     "probability": 0.5277
+    },
+    {
+     "text": "spices",
+     "start": 9.0444,
+     "end": 9.4111,
+     "probability": 0.704
+    },
+    {
+     "text": "were",
+     "start": 9.4111,
+     "end": 9.6944,
+     "probability": 0.9926
+    },
+    {
+     "text": "never",
+     "start": 9.6944,
+     "end": 9.9611,
+     "probability": 0.989
+    },
+    {
+     "text": "the",
+     "start": 9.9611,
+     "end": 10.1444,
+     "probability": 0.9954
+    },
+    {
+     "text": "endgame.",
+     "start": 10.1444,
+     "end": 10.4444,
+     "probability": 0.8876
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 318,
+   "b": 428,
+   "text": "They hired guards. The guards became soldiers. The soldiers became an army.",
+   "words": [
+    {
+     "text": "They",
+     "start": 10.6111,
+     "end": 10.9778,
+     "probability": 0.6812
+    },
+    {
+     "text": "hired",
+     "start": 10.9778,
+     "end": 11.2111,
+     "probability": 0.9946
+    },
+    {
+     "text": "guards.",
+     "start": 11.2111,
+     "end": 11.5611,
+     "probability": 0.8897
+    },
+    {
+     "text": "The",
+     "start": 11.7444,
+     "end": 11.8111,
+     "probability": 0.9795
+    },
+    {
+     "text": "guards",
+     "start": 11.8111,
+     "end": 12.0777,
+     "probability": 0.9858
+    },
+    {
+     "text": "became",
+     "start": 12.0777,
+     "end": 12.3778,
+     "probability": 0.9908
+    },
+    {
+     "text": "soldiers.",
+     "start": 12.3778,
+     "end": 12.7111,
+     "probability": 0.9834
+    },
+    {
+     "text": "The",
+     "start": 13.0111,
+     "end": 13.0111,
+     "probability": 0.9907
+    },
+    {
+     "text": "soldiers",
+     "start": 13.0111,
+     "end": 13.1444,
+     "probability": 0.9949
+    },
+    {
+     "text": "became",
+     "start": 13.1444,
+     "end": 13.5611,
+     "probability": 0.9946
+    },
+    {
+     "text": "an",
+     "start": 13.5611,
+     "end": 13.7778,
+     "probability": 0.9936
+    },
+    {
+     "text": "army.",
+     "start": 13.7778,
+     "end": 14.0611,
+     "probability": 0.9366
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 428,
+   "b": 606,
+   "text": "By 1803, they’d seized Delhi and commanded around 260,000 men, more than the British Army itself.",
+   "words": [
+    {
+     "text": "By",
+     "start": 14.2777,
+     "end": 14.5111,
+     "probability": 0.931
+    },
+    {
+     "text": "1803,",
+     "start": 14.5111,
+     "end": 15.1611,
+     "probability": 0.9964
+    },
+    {
+     "text": "they'd",
+     "start": 15.3277,
+     "end": 15.4944,
+     "probability": 0.9583
+    },
+    {
+     "text": "seized",
+     "start": 15.4944,
+     "end": 15.7111,
+     "probability": 0.9322
+    },
+    {
+     "text": "Delhi",
+     "start": 15.7111,
+     "end": 16.0444,
+     "probability": 0.9785
+    },
+    {
+     "text": "and",
+     "start": 16.0444,
+     "end": 16.3444,
+     "probability": 0.9452
+    },
+    {
+     "text": "commanded",
+     "start": 16.3444,
+     "end": 16.6944,
+     "probability": 0.9956
+    },
+    {
+     "text": "around",
+     "start": 16.6944,
+     "end": 16.9944,
+     "probability": 0.9925
+    },
+    {
+     "text": "260",
+     "start": 16.9944,
+     "end": 17.7778,
+     "probability": 0.9775
+    },
+    {
+     "text": ",000",
+     "start": 17.7778,
+     "end": 18.3278,
+     "probability": 0.9662
+    },
+    {
+     "text": "men,",
+     "start": 18.3278,
+     "end": 18.5444,
+     "probability": 0.9958
+    },
+    {
+     "text": "more",
+     "start": 18.7278,
+     "end": 18.9277,
+     "probability": 0.9978
+    },
+    {
+     "text": "than",
+     "start": 18.9277,
+     "end": 19.0778,
+     "probability": 0.9979
+    },
+    {
+     "text": "the",
+     "start": 19.0778,
+     "end": 19.1944,
+     "probability": 0.9986
+    },
+    {
+     "text": "British",
+     "start": 19.1944,
+     "end": 19.3777,
+     "probability": 0.9979
+    },
+    {
+     "text": "army",
+     "start": 19.3777,
+     "end": 19.6777,
+     "probability": 0.5324
+    },
+    {
+     "text": "itself.",
+     "start": 19.6777,
+     "end": 19.9778,
+     "probability": 0.9976
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 606,
+   "b": 688,
+   "text": "They collected taxes from millions. They fought wars. They ruled.",
+   "words": [
+    {
+     "text": "They",
+     "start": 20.1944,
+     "end": 20.4778,
+     "probability": 0.7913
+    },
+    {
+     "text": "collected",
+     "start": 20.4778,
+     "end": 20.7111,
+     "probability": 0.9855
+    },
+    {
+     "text": "taxes",
+     "start": 20.7111,
+     "end": 21.0611,
+     "probability": 0.9866
+    },
+    {
+     "text": "from",
+     "start": 21.0611,
+     "end": 21.2778,
+     "probability": 0.6136
+    },
+    {
+     "text": "millions.",
+     "start": 21.2778,
+     "end": 21.5778,
+     "probability": 0.9871
+    },
+    {
+     "text": "They",
+     "start": 21.7944,
+     "end": 21.8278,
+     "probability": 0.9887
+    },
+    {
+     "text": "fought",
+     "start": 21.8278,
+     "end": 22.0111,
+     "probability": 0.9994
+    },
+    {
+     "text": "wars.",
+     "start": 22.0111,
+     "end": 22.2944,
+     "probability": 0.9944
+    },
+    {
+     "text": "They",
+     "start": 22.4611,
+     "end": 22.4778,
+     "probability": 0.9888
+    },
+    {
+     "text": "ruled.",
+     "start": 22.4778,
+     "end": 22.6944,
+     "probability": 0.9882
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 688,
+   "b": 767,
+   "text": "And the people in charge? Not kings. Not generals.",
+   "words": [
+    {
+     "text": "And",
+     "start": 22.9167,
+     "end": 23.1333,
+     "probability": 0.4285
+    },
+    {
+     "text": "the",
+     "start": 23.1333,
+     "end": 23.2167,
+     "probability": 0.984
+    },
+    {
+     "text": "people",
+     "start": 23.2167,
+     "end": 23.4,
+     "probability": 0.9926
+    },
+    {
+     "text": "in",
+     "start": 23.4,
+     "end": 23.5333,
+     "probability": 0.9937
+    },
+    {
+     "text": "charge,",
+     "start": 23.5333,
+     "end": 23.8667,
+     "probability": 0.9959
+    },
+    {
+     "text": "not",
+     "start": 24.05,
+     "end": 24.15,
+     "probability": 0.9893
+    },
+    {
+     "text": "kings,",
+     "start": 24.15,
+     "end": 24.4333,
+     "probability": 0.8722
+    },
+    {
+     "text": "not",
+     "start": 24.6667,
+     "end": 24.7333,
+     "probability": 0.9959
+    },
+    {
+     "text": "generals.",
+     "start": 24.7333,
+     "end": 25.0333,
+     "probability": 0.996
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 767,
+   "b": 797,
+   "text": "Shareholders.",
+   "words": [
+    {
+     "text": "Shareholders.",
+     "start": 25.5667,
+     "end": 26.15,
+     "probability": 0.7537
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 797,
+   "b": 895,
+   "text": "One company. One country. Conquered for profit.",
+   "words": [
+    {
+     "text": "One",
+     "start": 26.5722,
+     "end": 26.9223,
+     "probability": 0.5113
+    },
+    {
+     "text": "company,",
+     "start": 26.9223,
+     "end": 27.2889,
+     "probability": 0.9877
+    },
+    {
+     "text": "one",
+     "start": 27.4722,
+     "end": 27.5723,
+     "probability": 0.9877
+    },
+    {
+     "text": "country,",
+     "start": 27.5723,
+     "end": 27.9889,
+     "probability": 0.9952
+    },
+    {
+     "text": "conquered",
+     "start": 28.2722,
+     "end": 28.4723,
+     "probability": 0.9796
+    },
+    {
+     "text": "for",
+     "start": 28.4723,
+     "end": 28.7556,
+     "probability": 0.9953
+    },
+    {
+     "text": "profit.",
+     "start": 28.7556,
+     "end": 29.0722,
+     "probability": 0.9943
+    }
+   ]
+  }
+ ],
+ "speed": 1.2,
+ "pauses": "12f before 9, 6f before 10 inserted (silence only)"
+}

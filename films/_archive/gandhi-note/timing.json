@@ -1,0 +1,145 @@
+{
+ "fps": 30,
+ "totalFrames": 346,
+ "duration": 11.533333333333333,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take)",
+ "shots": [
+  {
+   "id": 1,
+   "a": 2,
+   "b": 161,
+   "text": "Have you ever wondered why Mahatma Gandhi is smiling on every Indian note?",
+   "words": [
+    {
+     "text": "Have",
+     "start": 0.12,
+     "end": 0.3
+    },
+    {
+     "text": "you",
+     "start": 0.3,
+     "end": 0.44
+    },
+    {
+     "text": "ever",
+     "start": 0.44,
+     "end": 0.62
+    },
+    {
+     "text": "wondered",
+     "start": 0.62,
+     "end": 1.02
+    },
+    {
+     "text": "why",
+     "start": 1.02,
+     "end": 1.32
+    },
+    {
+     "text": "Mahatma",
+     "start": 1.32,
+     "end": 1.86
+    },
+    {
+     "text": "Gandhi",
+     "start": 1.86,
+     "end": 2.2
+    },
+    {
+     "text": "is",
+     "start": 2.2,
+     "end": 2.42
+    },
+    {
+     "text": "smiling",
+     "start": 2.42,
+     "end": 2.82
+    },
+    {
+     "text": "on",
+     "start": 2.82,
+     "end": 3.18
+    },
+    {
+     "text": "every",
+     "start": 3.18,
+     "end": 3.66
+    },
+    {
+     "text": "Indian",
+     "start": 3.66,
+     "end": 4.04
+    },
+    {
+     "text": "note?",
+     "start": 4.04,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 161,
+   "b": 346,
+   "text": "It’s simple... because if he cried, the note would get wet!",
+   "words": [
+    {
+     "text": "It's",
+     "start": 5.42,
+     "end": 5.67
+    },
+    {
+     "text": "simple.",
+     "start": 5.69,
+     "end": 6.13
+    },
+    {
+     "text": "Because",
+     "start": 6.71,
+     "end": 6.95
+    },
+    {
+     "text": "if",
+     "start": 6.95,
+     "end": 7.09
+    },
+    {
+     "text": "he",
+     "start": 7.09,
+     "end": 7.21
+    },
+    {
+     "text": "cried,",
+     "start": 7.21,
+     "end": 7.57
+    },
+    {
+     "text": "the",
+     "start": 7.95,
+     "end": 8.11
+    },
+    {
+     "text": "note",
+     "start": 8.11,
+     "end": 8.33
+    },
+    {
+     "text": "would",
+     "start": 8.33,
+     "end": 8.51
+    },
+    {
+     "text": "get",
+     "start": 8.51,
+     "end": 8.65
+    },
+    {
+     "text": "wet.",
+     "start": 8.65,
+     "end": 8.95
+    }
+   ]
+  }
+ ]
+}

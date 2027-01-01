@@ -1,0 +1,724 @@
+{
+ "fps": 30,
+ "totalFrames": 1333,
+ "duration": 44.43333333333333,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 152,
+   "text": "Trapped by warships, some submarines escaped by firing their garbage.",
+   "words": [
+    {
+     "text": "Trapped",
+     "start": 0.0,
+     "end": 0.5
+    },
+    {
+     "text": "by",
+     "start": 0.5,
+     "end": 0.72
+    },
+    {
+     "text": "warships,",
+     "start": 0.72,
+     "end": 1.16
+    },
+    {
+     "text": "some",
+     "start": 1.78,
+     "end": 1.92
+    },
+    {
+     "text": "submarines",
+     "start": 1.92,
+     "end": 2.36
+    },
+    {
+     "text": "escaped",
+     "start": 2.36,
+     "end": 2.88
+    },
+    {
+     "text": "by",
+     "start": 2.88,
+     "end": 3.18
+    },
+    {
+     "text": "firing",
+     "start": 3.18,
+     "end": 3.62
+    },
+    {
+     "text": "their",
+     "start": 3.62,
+     "end": 3.88
+    },
+    {
+     "text": "garbage.",
+     "start": 3.88,
+     "end": 4.36
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 152,
+   "b": 275,
+   "text": "In World War Two, a hunted submarine had nowhere to hide.",
+   "words": [
+    {
+     "text": "In",
+     "start": 5.18,
+     "end": 5.3
+    },
+    {
+     "text": "World",
+     "start": 5.3,
+     "end": 5.52
+    },
+    {
+     "text": "War",
+     "start": 5.52,
+     "end": 5.72
+    },
+    {
+     "text": "Two,",
+     "start": 5.72,
+     "end": 6.12
+    },
+    {
+     "text": "a",
+     "start": 6.37,
+     "end": 6.47
+    },
+    {
+     "text": "hunted",
+     "start": 6.47,
+     "end": 6.77
+    },
+    {
+     "text": "submarine",
+     "start": 6.77,
+     "end": 7.31
+    },
+    {
+     "text": "had",
+     "start": 7.31,
+     "end": 7.57
+    },
+    {
+     "text": "nowhere",
+     "start": 7.57,
+     "end": 7.91
+    },
+    {
+     "text": "to",
+     "start": 7.91,
+     "end": 8.25
+    },
+    {
+     "text": "hide.",
+     "start": 8.25,
+     "end": 8.55
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 275,
+   "b": 378,
+   "text": "Depth charges exploded all around it, again and again.",
+   "words": [
+    {
+     "text": "Depth",
+     "start": 9.27,
+     "end": 9.32
+    },
+    {
+     "text": "charges",
+     "start": 9.29,
+     "end": 9.69
+    },
+    {
+     "text": "exploded",
+     "start": 9.69,
+     "end": 10.19
+    },
+    {
+     "text": "all",
+     "start": 10.19,
+     "end": 10.61
+    },
+    {
+     "text": "around",
+     "start": 10.61,
+     "end": 10.93
+    },
+    {
+     "text": "it,",
+     "start": 10.93,
+     "end": 11.25
+    },
+    {
+     "text": "again",
+     "start": 11.37,
+     "end": 11.75
+    },
+    {
+     "text": "and",
+     "start": 11.75,
+     "end": 12.07
+    },
+    {
+     "text": "again.",
+     "start": 12.07,
+     "end": 12.45
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 378,
+   "b": 496,
+   "text": "Every blast shook the hull. Pipes leaked. The air got worse.",
+   "words": [
+    {
+     "text": "Every",
+     "start": 12.7,
+     "end": 13.0
+    },
+    {
+     "text": "blast",
+     "start": 13.0,
+     "end": 13.46
+    },
+    {
+     "text": "shook",
+     "start": 13.46,
+     "end": 13.78
+    },
+    {
+     "text": "the",
+     "start": 13.78,
+     "end": 14.0
+    },
+    {
+     "text": "hull.",
+     "start": 14.0,
+     "end": 14.2
+    },
+    {
+     "text": "Pipes",
+     "start": 14.45,
+     "end": 14.63
+    },
+    {
+     "text": "leaked.",
+     "start": 14.63,
+     "end": 14.87
+    },
+    {
+     "text": "The",
+     "start": 15.12,
+     "end": 15.22
+    },
+    {
+     "text": "air",
+     "start": 15.22,
+     "end": 15.44
+    },
+    {
+     "text": "got",
+     "start": 15.44,
+     "end": 15.7
+    },
+    {
+     "text": "worse.",
+     "start": 15.7,
+     "end": 16.06
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 496,
+   "b": 584,
+   "text": "It couldn't fight back, and surfacing meant surrender.",
+   "words": [
+    {
+     "text": "It",
+     "start": 16.62,
+     "end": 16.74
+    },
+    {
+     "text": "couldn't",
+     "start": 16.74,
+     "end": 17.06
+    },
+    {
+     "text": "fight",
+     "start": 17.06,
+     "end": 17.2
+    },
+    {
+     "text": "back,",
+     "start": 17.2,
+     "end": 17.56
+    },
+    {
+     "text": "and",
+     "start": 17.81,
+     "end": 17.95
+    },
+    {
+     "text": "surfacing",
+     "start": 17.95,
+     "end": 18.51
+    },
+    {
+     "text": "meant",
+     "start": 18.51,
+     "end": 18.83
+    },
+    {
+     "text": "surrender.",
+     "start": 18.83,
+     "end": 19.31
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 584,
+   "b": 697,
+   "text": "So some captains tried something crazy. Load the trash.",
+   "words": [
+    {
+     "text": "So",
+     "start": 19.56,
+     "end": 19.76
+    },
+    {
+     "text": "some",
+     "start": 19.76,
+     "end": 20.06
+    },
+    {
+     "text": "captains",
+     "start": 20.06,
+     "end": 20.42
+    },
+    {
+     "text": "tried",
+     "start": 20.42,
+     "end": 20.78
+    },
+    {
+     "text": "something",
+     "start": 20.78,
+     "end": 21.18
+    },
+    {
+     "text": "crazy.",
+     "start": 21.18,
+     "end": 21.7
+    },
+    {
+     "text": "Load",
+     "start": 21.95,
+     "end": 22.07
+    },
+    {
+     "text": "the",
+     "start": 22.07,
+     "end": 22.29
+    },
+    {
+     "text": "trash.",
+     "start": 22.29,
+     "end": 22.71
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 697,
+   "b": 802,
+   "text": "They stuffed a torpedo tube with oil, old clothes and junk.",
+   "words": [
+    {
+     "text": "They",
+     "start": 23.35,
+     "end": 23.49
+    },
+    {
+     "text": "stuffed",
+     "start": 23.49,
+     "end": 23.77
+    },
+    {
+     "text": "a",
+     "start": 23.77,
+     "end": 23.93
+    },
+    {
+     "text": "torpedo",
+     "start": 23.93,
+     "end": 24.31
+    },
+    {
+     "text": "tube",
+     "start": 24.31,
+     "end": 24.65
+    },
+    {
+     "text": "with",
+     "start": 24.65,
+     "end": 24.85
+    },
+    {
+     "text": "oil,",
+     "start": 24.85,
+     "end": 25.19
+    },
+    {
+     "text": "old",
+     "start": 25.44,
+     "end": 25.62
+    },
+    {
+     "text": "clothes",
+     "start": 25.62,
+     "end": 26.02
+    },
+    {
+     "text": "and",
+     "start": 26.26,
+     "end": 26.31
+    },
+    {
+     "text": "junk.",
+     "start": 26.28,
+     "end": 26.58
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 802,
+   "b": 857,
+   "text": "Then they fired it to the surface.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 26.83,
+     "end": 27.03
+    },
+    {
+     "text": "they",
+     "start": 27.19,
+     "end": 27.31
+    },
+    {
+     "text": "fired",
+     "start": 27.31,
+     "end": 27.67
+    },
+    {
+     "text": "it",
+     "start": 27.67,
+     "end": 27.85
+    },
+    {
+     "text": "to",
+     "start": 27.85,
+     "end": 27.95
+    },
+    {
+     "text": "the",
+     "start": 27.95,
+     "end": 28.09
+    },
+    {
+     "text": "surface.",
+     "start": 28.09,
+     "end": 28.43
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 857,
+   "b": 960,
+   "text": "Up top, the warships spotted an oil slick and floating wreckage.",
+   "words": [
+    {
+     "text": "Up",
+     "start": 28.68,
+     "end": 28.82
+    },
+    {
+     "text": "top,",
+     "start": 28.82,
+     "end": 29.12
+    },
+    {
+     "text": "the",
+     "start": 29.37,
+     "end": 29.45
+    },
+    {
+     "text": "warships",
+     "start": 29.45,
+     "end": 29.73
+    },
+    {
+     "text": "spotted",
+     "start": 29.73,
+     "end": 30.15
+    },
+    {
+     "text": "an",
+     "start": 30.15,
+     "end": 30.39
+    },
+    {
+     "text": "oil",
+     "start": 30.39,
+     "end": 30.65
+    },
+    {
+     "text": "slick",
+     "start": 30.65,
+     "end": 30.97
+    },
+    {
+     "text": "and",
+     "start": 30.97,
+     "end": 31.17
+    },
+    {
+     "text": "floating",
+     "start": 31.17,
+     "end": 31.47
+    },
+    {
+     "text": "wreckage.",
+     "start": 31.47,
+     "end": 31.85
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 960,
+   "b": 1049,
+   "text": "It looked exactly like a submarine that had broken apart.",
+   "words": [
+    {
+     "text": "It",
+     "start": 32.1,
+     "end": 32.2
+    },
+    {
+     "text": "looked",
+     "start": 32.2,
+     "end": 32.38
+    },
+    {
+     "text": "exactly",
+     "start": 32.38,
+     "end": 32.92
+    },
+    {
+     "text": "like",
+     "start": 32.92,
+     "end": 33.3
+    },
+    {
+     "text": "a",
+     "start": 33.3,
+     "end": 33.42
+    },
+    {
+     "text": "submarine",
+     "start": 33.42,
+     "end": 33.86
+    },
+    {
+     "text": "that",
+     "start": 33.86,
+     "end": 34.06
+    },
+    {
+     "text": "had",
+     "start": 34.06,
+     "end": 34.16
+    },
+    {
+     "text": "broken",
+     "start": 34.16,
+     "end": 34.42
+    },
+    {
+     "text": "apart.",
+     "start": 34.42,
+     "end": 34.82
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 1049,
+   "b": 1094,
+   "text": "And sometimes, it worked.",
+   "words": [
+    {
+     "text": "And",
+     "start": 35.07,
+     "end": 35.23
+    },
+    {
+     "text": "sometimes,",
+     "start": 35.23,
+     "end": 35.67
+    },
+    {
+     "text": "it",
+     "start": 35.97,
+     "end": 36.07
+    },
+    {
+     "text": "worked.",
+     "start": 36.07,
+     "end": 36.33
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 1094,
+   "b": 1184,
+   "text": "The warships decided the sub was dead, and sailed away.",
+   "words": [
+    {
+     "text": "The",
+     "start": 36.58,
+     "end": 36.68
+    },
+    {
+     "text": "warships",
+     "start": 36.68,
+     "end": 37.0
+    },
+    {
+     "text": "decided",
+     "start": 37.0,
+     "end": 37.5
+    },
+    {
+     "text": "the",
+     "start": 37.5,
+     "end": 37.72
+    },
+    {
+     "text": "sub",
+     "start": 37.72,
+     "end": 37.9
+    },
+    {
+     "text": "was",
+     "start": 37.9,
+     "end": 38.06
+    },
+    {
+     "text": "dead,",
+     "start": 38.06,
+     "end": 38.38
+    },
+    {
+     "text": "and",
+     "start": 38.38,
+     "end": 38.74
+    },
+    {
+     "text": "sailed",
+     "start": 38.74,
+     "end": 38.98
+    },
+    {
+     "text": "away.",
+     "start": 38.98,
+     "end": 39.32
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 1184,
+   "b": 1333,
+   "text": "And right beneath them, the crew slipped off in total silence.",
+   "words": [
+    {
+     "text": "And",
+     "start": 39.57,
+     "end": 39.75
+    },
+    {
+     "text": "right",
+     "start": 39.75,
+     "end": 39.97
+    },
+    {
+     "text": "beneath",
+     "start": 39.97,
+     "end": 40.27
+    },
+    {
+     "text": "them,",
+     "start": 40.27,
+     "end": 40.55
+    },
+    {
+     "text": "the",
+     "start": 40.77,
+     "end": 40.87
+    },
+    {
+     "text": "crew",
+     "start": 40.87,
+     "end": 41.09
+    },
+    {
+     "text": "slipped",
+     "start": 41.09,
+     "end": 41.45
+    },
+    {
+     "text": "off",
+     "start": 41.45,
+     "end": 41.77
+    },
+    {
+     "text": "in",
+     "start": 41.77,
+     "end": 42.03
+    },
+    {
+     "text": "total",
+     "start": 42.03,
+     "end": 42.37
+    },
+    {
+     "text": "silence.",
+     "start": 42.37,
+     "end": 42.83
+    }
+   ]
+  }
+ ]
+}

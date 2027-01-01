@@ -1,0 +1,618 @@
+{
+ "fps": 30,
+ "totalFrames": 1002,
+ "duration": 33.4,
+ "speed": 1.14,
+ "voice": "owner's cloned voice (my_voice_vee reference, Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX), takes 1f,2g,3d,4f,5c,6c,7a,8c,9g,10a,11g",
+ "timingSource": "faster-whisper small.en per take, fuzzy-aligned to the caption tokens, remapped through trims and 1.14x",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 114,
+   "text": "Presidents and Prime Ministers receive expensive gifts from other countries.",
+   "words": [
+    {
+     "text": "Presidents",
+     "start": 0.0,
+     "end": 0.5439
+    },
+    {
+     "text": "and",
+     "start": 0.5439,
+     "end": 0.8421
+    },
+    {
+     "text": "Prime",
+     "start": 0.8421,
+     "end": 1.0702
+    },
+    {
+     "text": "Ministers",
+     "start": 1.0702,
+     "end": 1.4211
+    },
+    {
+     "text": "receive",
+     "start": 1.4211,
+     "end": 1.9123
+    },
+    {
+     "text": "expensive",
+     "start": 1.9123,
+     "end": 2.3684
+    },
+    {
+     "text": "gifts",
+     "start": 2.3684,
+     "end": 2.7018
+    },
+    {
+     "text": "from",
+     "start": 2.7018,
+     "end": 2.9298
+    },
+    {
+     "text": "other",
+     "start": 2.9298,
+     "end": 3.1579
+    },
+    {
+     "text": "countries.",
+     "start": 3.1579,
+     "end": 3.4737
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 114,
+   "b": 187,
+   "text": "But there's a catch: they usually can't keep them.",
+   "words": [
+    {
+     "text": "But",
+     "start": 3.9158,
+     "end": 4.1439
+    },
+    {
+     "text": "there's",
+     "start": 4.1439,
+     "end": 4.3018
+    },
+    {
+     "text": "a",
+     "start": 4.3018,
+     "end": 4.3895
+    },
+    {
+     "text": "catch:",
+     "start": 4.3895,
+     "end": 4.6702
+    },
+    {
+     "text": "they",
+     "start": 4.9772,
+     "end": 5.0825
+    },
+    {
+     "text": "usually",
+     "start": 5.0825,
+     "end": 5.2579
+    },
+    {
+     "text": "can't",
+     "start": 5.2579,
+     "end": 5.7316
+    },
+    {
+     "text": "keep",
+     "start": 5.7316,
+     "end": 5.8369
+    },
+    {
+     "text": "them.",
+     "start": 5.8369,
+     "end": 6.0299
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 187,
+   "b": 273,
+   "text": "Because the gift belongs to the country, not the person.",
+   "words": [
+    {
+     "text": "Because",
+     "start": 6.3385,
+     "end": 6.5842
+    },
+    {
+     "text": "the",
+     "start": 6.5842,
+     "end": 6.7596
+    },
+    {
+     "text": "gift",
+     "start": 6.7596,
+     "end": 6.9877
+    },
+    {
+     "text": "belongs",
+     "start": 6.9877,
+     "end": 7.321
+    },
+    {
+     "text": "to",
+     "start": 7.321,
+     "end": 7.5315
+    },
+    {
+     "text": "the",
+     "start": 7.5315,
+     "end": 7.6543
+    },
+    {
+     "text": "country,",
+     "start": 7.6543,
+     "end": 7.9701
+    },
+    {
+     "text": "not",
+     "start": 8.1631,
+     "end": 8.2684
+    },
+    {
+     "text": "the",
+     "start": 8.2684,
+     "end": 8.4263
+    },
+    {
+     "text": "person.",
+     "start": 8.4263,
+     "end": 8.6543
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 273,
+   "b": 414,
+   "text": "In America, presidential gifts go to the National Archives and become part of museum collections.",
+   "words": [
+    {
+     "text": "In",
+     "start": 9.1905,
+     "end": 9.3835
+    },
+    {
+     "text": "America,",
+     "start": 9.3835,
+     "end": 9.7694
+    },
+    {
+     "text": "presidential",
+     "start": 10.0765,
+     "end": 10.2694
+    },
+    {
+     "text": "gifts",
+     "start": 10.2694,
+     "end": 10.708
+    },
+    {
+     "text": "go",
+     "start": 10.708,
+     "end": 10.9186
+    },
+    {
+     "text": "to",
+     "start": 10.9186,
+     "end": 11.0414
+    },
+    {
+     "text": "the",
+     "start": 11.0414,
+     "end": 11.1291
+    },
+    {
+     "text": "National",
+     "start": 11.1291,
+     "end": 11.4624
+    },
+    {
+     "text": "Archives",
+     "start": 11.4624,
+     "end": 11.8133
+    },
+    {
+     "text": "and",
+     "start": 11.8133,
+     "end": 12.0414
+    },
+    {
+     "text": "become",
+     "start": 12.0414,
+     "end": 12.287
+    },
+    {
+     "text": "part",
+     "start": 12.287,
+     "end": 12.5151
+    },
+    {
+     "text": "of",
+     "start": 12.5151,
+     "end": 12.6554
+    },
+    {
+     "text": "museum",
+     "start": 12.6554,
+     "end": 12.9712
+    },
+    {
+     "text": "collections.",
+     "start": 12.9712,
+     "end": 13.4273
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 414,
+   "b": 505,
+   "text": "If a president wants to keep one, they have to buy it.",
+   "words": [
+    {
+     "text": "If",
+     "start": 13.8923,
+     "end": 14.1204
+    },
+    {
+     "text": "a",
+     "start": 14.1204,
+     "end": 14.2257
+    },
+    {
+     "text": "president",
+     "start": 14.2257,
+     "end": 14.4888
+    },
+    {
+     "text": "wants",
+     "start": 14.4888,
+     "end": 14.7695
+    },
+    {
+     "text": "to",
+     "start": 14.7695,
+     "end": 14.945
+    },
+    {
+     "text": "keep",
+     "start": 14.945,
+     "end": 15.0853
+    },
+    {
+     "text": "one,",
+     "start": 15.0853,
+     "end": 15.366
+    },
+    {
+     "text": "they",
+     "start": 15.6467,
+     "end": 15.752
+    },
+    {
+     "text": "have",
+     "start": 15.752,
+     "end": 15.9801
+    },
+    {
+     "text": "to",
+     "start": 15.9801,
+     "end": 16.138
+    },
+    {
+     "text": "buy",
+     "start": 16.138,
+     "end": 16.3309
+    },
+    {
+     "text": "it.",
+     "start": 16.3309,
+     "end": 16.4713
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 505,
+   "b": 560,
+   "text": "But India does something different.",
+   "words": [
+    {
+     "text": "But",
+     "start": 16.9274,
+     "end": 17.138
+    },
+    {
+     "text": "India",
+     "start": 17.138,
+     "end": 17.4537
+    },
+    {
+     "text": "does",
+     "start": 17.4537,
+     "end": 17.8046
+    },
+    {
+     "text": "something",
+     "start": 17.8046,
+     "end": 18.0853
+    },
+    {
+     "text": "different.",
+     "start": 18.0853,
+     "end": 18.4187
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 560,
+   "b": 670,
+   "text": "Gifts received by PM Narendra Modi are put up for public auction.",
+   "words": [
+    {
+     "text": "Gifts",
+     "start": 18.7747,
+     "end": 19.1607
+    },
+    {
+     "text": "received",
+     "start": 19.1607,
+     "end": 19.5817
+    },
+    {
+     "text": "by",
+     "start": 19.5817,
+     "end": 19.8098
+    },
+    {
+     "text": "PM",
+     "start": 19.8098,
+     "end": 20.0554
+    },
+    {
+     "text": "Narendra",
+     "start": 20.0554,
+     "end": 20.3185
+    },
+    {
+     "text": "Modi",
+     "start": 20.3185,
+     "end": 20.6519
+    },
+    {
+     "text": "are",
+     "start": 20.6519,
+     "end": 20.88
+    },
+    {
+     "text": "put",
+     "start": 20.88,
+     "end": 21.0378
+    },
+    {
+     "text": "up",
+     "start": 21.0378,
+     "end": 21.1957
+    },
+    {
+     "text": "for",
+     "start": 21.1957,
+     "end": 21.3887
+    },
+    {
+     "text": "public",
+     "start": 21.3887,
+     "end": 21.7396
+    },
+    {
+     "text": "auction.",
+     "start": 21.7396,
+     "end": 22.0905
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 670,
+   "b": 710,
+   "text": "Anyone can bid.",
+   "words": [
+    {
+     "text": "Anyone",
+     "start": 22.4255,
+     "end": 22.7939
+    },
+    {
+     "text": "can",
+     "start": 22.7939,
+     "end": 23.0044
+    },
+    {
+     "text": "bid.",
+     "start": 23.0044,
+     "end": 23.2676
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 710,
+   "b": 839,
+   "text": "And the money raised? Over ₹50 crore has gone towards cleaning the River Ganga.",
+   "words": [
+    {
+     "text": "And",
+     "start": 23.7687,
+     "end": 23.9792
+    },
+    {
+     "text": "the",
+     "start": 23.9792,
+     "end": 24.0844
+    },
+    {
+     "text": "money",
+     "start": 24.0844,
+     "end": 24.2423
+    },
+    {
+     "text": "raised?",
+     "start": 24.2423,
+     "end": 24.6283
+    },
+    {
+     "text": "Over",
+     "start": 24.9353,
+     "end": 25.0581
+    },
+    {
+     "text": "₹50",
+     "start": 25.0581,
+     "end": 25.3915
+    },
+    {
+     "text": "crore",
+     "start": 25.3915,
+     "end": 26.0055
+    },
+    {
+     "text": "has",
+     "start": 26.0055,
+     "end": 26.1459
+    },
+    {
+     "text": "gone",
+     "start": 26.1459,
+     "end": 26.3564
+    },
+    {
+     "text": "towards",
+     "start": 26.3564,
+     "end": 26.602
+    },
+    {
+     "text": "cleaning",
+     "start": 26.602,
+     "end": 26.9002
+    },
+    {
+     "text": "the",
+     "start": 26.9002,
+     "end": 27.0932
+    },
+    {
+     "text": "River",
+     "start": 27.0932,
+     "end": 27.2511
+    },
+    {
+     "text": "Ganga.",
+     "start": 27.2511,
+     "end": 27.5494
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 839,
+   "b": 908,
+   "text": "So in America, a gift becomes history.",
+   "words": [
+    {
+     "text": "So",
+     "start": 28.058,
+     "end": 28.3563
+    },
+    {
+     "text": "in",
+     "start": 28.3563,
+     "end": 28.444
+    },
+    {
+     "text": "America,",
+     "start": 28.444,
+     "end": 28.7422
+    },
+    {
+     "text": "a",
+     "start": 29.058,
+     "end": 29.1107
+    },
+    {
+     "text": "gift",
+     "start": 29.1107,
+     "end": 29.3036
+    },
+    {
+     "text": "becomes",
+     "start": 29.3036,
+     "end": 29.6194
+    },
+    {
+     "text": "history.",
+     "start": 29.6194,
+     "end": 30.0054
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 908,
+   "b": 1002,
+   "text": "In India, it helps clean a river.",
+   "words": [
+    {
+     "text": "In",
+     "start": 30.3563,
+     "end": 30.6896
+    },
+    {
+     "text": "India,",
+     "start": 30.6896,
+     "end": 31.0054
+    },
+    {
+     "text": "it",
+     "start": 31.1984,
+     "end": 31.2159
+    },
+    {
+     "text": "helps",
+     "start": 31.2159,
+     "end": 31.3914
+    },
+    {
+     "text": "clean",
+     "start": 31.3914,
+     "end": 31.6545
+    },
+    {
+     "text": "a",
+     "start": 31.6545,
+     "end": 31.7773
+    },
+    {
+     "text": "river.",
+     "start": 31.7773,
+     "end": 31.9528
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,595 @@
+{
+ "fps": 30,
+ "totalFrames": 1235,
+ "duration": 41.166666666666664,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-11)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 206,
+   "text": "If you grew up watching these cartoons, you had a childhood today's kids will never understand.",
+   "words": [
+    {
+     "text": "If",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "text": "you",
+     "start": 0.26,
+     "end": 0.42
+    },
+    {
+     "text": "grew",
+     "start": 0.42,
+     "end": 0.6
+    },
+    {
+     "text": "up",
+     "start": 0.6,
+     "end": 0.78
+    },
+    {
+     "text": "watching",
+     "start": 0.78,
+     "end": 1.06
+    },
+    {
+     "text": "these",
+     "start": 1.06,
+     "end": 1.32
+    },
+    {
+     "text": "cartoons,",
+     "start": 1.32,
+     "end": 1.8
+    },
+    {
+     "text": "you",
+     "start": 2.44,
+     "end": 2.52
+    },
+    {
+     "text": "had",
+     "start": 2.52,
+     "end": 2.68
+    },
+    {
+     "text": "a",
+     "start": 2.68,
+     "end": 2.82
+    },
+    {
+     "text": "childhood",
+     "start": 2.82,
+     "end": 3.26
+    },
+    {
+     "text": "today's",
+     "start": 3.26,
+     "end": 3.8
+    },
+    {
+     "text": "kids",
+     "start": 3.8,
+     "end": 4.04
+    },
+    {
+     "text": "will",
+     "start": 4.04,
+     "end": 4.28
+    },
+    {
+     "text": "never",
+     "start": 4.28,
+     "end": 4.68
+    },
+    {
+     "text": "understand.",
+     "start": 4.68,
+     "end": 5.28
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 206,
+   "b": 321,
+   "text": "While kids today are busy watching Cocomelon and YouTube vlogs,",
+   "words": [
+    {
+     "text": "While",
+     "start": 6.98,
+     "end": 7.2
+    },
+    {
+     "text": "kids",
+     "start": 7.2,
+     "end": 7.44
+    },
+    {
+     "text": "today",
+     "start": 7.44,
+     "end": 7.78
+    },
+    {
+     "text": "are",
+     "start": 7.78,
+     "end": 7.98
+    },
+    {
+     "text": "busy",
+     "start": 7.98,
+     "end": 8.24
+    },
+    {
+     "text": "watching",
+     "start": 8.24,
+     "end": 8.66
+    },
+    {
+     "text": "Cocomelon",
+     "start": 8.66,
+     "end": 9.44
+    },
+    {
+     "text": "and",
+     "start": 9.44,
+     "end": 9.58
+    },
+    {
+     "text": "YouTube",
+     "start": 9.58,
+     "end": 9.98
+    },
+    {
+     "text": "vlogs,",
+     "start": 9.98,
+     "end": 10.68
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 321,
+   "b": 447,
+   "text": "we grew up watching some of the most iconic cartoons ever created.",
+   "words": [
+    {
+     "text": "we",
+     "start": 10.8,
+     "end": 10.96
+    },
+    {
+     "text": "grew",
+     "start": 10.96,
+     "end": 11.12
+    },
+    {
+     "text": "up",
+     "start": 11.12,
+     "end": 11.34
+    },
+    {
+     "text": "watching",
+     "start": 11.34,
+     "end": 11.66
+    },
+    {
+     "text": "some",
+     "start": 11.66,
+     "end": 11.9
+    },
+    {
+     "text": "of",
+     "start": 11.9,
+     "end": 12.1
+    },
+    {
+     "text": "the",
+     "start": 12.1,
+     "end": 12.15
+    },
+    {
+     "text": "most",
+     "start": 12.12,
+     "end": 12.32
+    },
+    {
+     "text": "iconic",
+     "start": 12.32,
+     "end": 12.9
+    },
+    {
+     "text": "cartoons",
+     "start": 12.9,
+     "end": 13.5
+    },
+    {
+     "text": "ever",
+     "start": 13.5,
+     "end": 13.92
+    },
+    {
+     "text": "created.",
+     "start": 13.92,
+     "end": 14.5
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 447,
+   "b": 534,
+   "text": "Naruto, Pokémon and One Piece from Japan.",
+   "words": [
+    {
+     "text": "Naruto,",
+     "start": 15.0,
+     "end": 15.26
+    },
+    {
+     "text": "Pokémon",
+     "start": 15.66,
+     "end": 15.92
+    },
+    {
+     "text": "and",
+     "start": 16.26,
+     "end": 16.32
+    },
+    {
+     "text": "One",
+     "start": 16.32,
+     "end": 16.58
+    },
+    {
+     "text": "Piece",
+     "start": 16.58,
+     "end": 16.8
+    },
+    {
+     "text": "from",
+     "start": 16.8,
+     "end": 17.0
+    },
+    {
+     "text": "Japan.",
+     "start": 17.0,
+     "end": 17.4
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 534,
+   "b": 622,
+   "text": "SpongeBob and Tom and Jerry from America.",
+   "words": [
+    {
+     "text": "SpongeBob",
+     "start": 17.9,
+     "end": 18.32
+    },
+    {
+     "text": "and",
+     "start": 18.32,
+     "end": 18.58
+    },
+    {
+     "text": "Tom",
+     "start": 18.58,
+     "end": 18.78
+    },
+    {
+     "text": "and",
+     "start": 18.78,
+     "end": 18.94
+    },
+    {
+     "text": "Jerry",
+     "start": 18.94,
+     "end": 19.14
+    },
+    {
+     "text": "from",
+     "start": 19.14,
+     "end": 19.44
+    },
+    {
+     "text": "America.",
+     "start": 19.44,
+     "end": 19.94
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 622,
+   "b": 683,
+   "text": "Oggy and the Cockroaches from France.",
+   "words": [
+    {
+     "text": "Oggy",
+     "start": 20.82,
+     "end": 21.0
+    },
+    {
+     "text": "and",
+     "start": 21.0,
+     "end": 21.14
+    },
+    {
+     "text": "the",
+     "start": 21.14,
+     "end": 21.34
+    },
+    {
+     "text": "Cockroaches",
+     "start": 21.34,
+     "end": 21.78
+    },
+    {
+     "text": "from",
+     "start": 21.78,
+     "end": 22.06
+    },
+    {
+     "text": "France.",
+     "start": 22.06,
+     "end": 22.46
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 683,
+   "b": 755,
+   "text": "And Mr. Bean and Shaun the Sheep from the UK.",
+   "words": [
+    {
+     "text": "And",
+     "start": 22.86,
+     "end": 23.1
+    },
+    {
+     "text": "Mr.",
+     "start": 23.1,
+     "end": 23.44
+    },
+    {
+     "text": "Bean",
+     "start": 23.64,
+     "end": 23.69
+    },
+    {
+     "text": "and",
+     "start": 23.68,
+     "end": 24.0
+    },
+    {
+     "text": "Shaun",
+     "start": 24.0,
+     "end": 24.22
+    },
+    {
+     "text": "the",
+     "start": 24.22,
+     "end": 24.4
+    },
+    {
+     "text": "Sheep",
+     "start": 24.4,
+     "end": 24.58
+    },
+    {
+     "text": "from",
+     "start": 24.58,
+     "end": 24.8
+    },
+    {
+     "text": "the",
+     "start": 24.8,
+     "end": 24.92
+    },
+    {
+     "text": "UK.",
+     "start": 24.92,
+     "end": 25.28
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 755,
+   "b": 805,
+   "text": "But India?",
+   "words": [
+    {
+     "text": "But",
+     "start": 25.28,
+     "end": 25.98
+    },
+    {
+     "text": "India?",
+     "start": 25.98,
+     "end": 26.44
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 805,
+   "b": 1133,
+   "text": "We had Chhota Bheem, Motu Patlu, Roll No. 21, Little Krishna, The Legend of Hanuman, Pakdam Pakdai, Bandbudh Aur Budbak, Gattu Battu and Mighty Raju.",
+   "words": [
+    {
+     "text": "We",
+     "start": 26.94,
+     "end": 27.1
+    },
+    {
+     "text": "had",
+     "start": 27.1,
+     "end": 27.34
+    },
+    {
+     "text": "Chhota",
+     "start": 27.34,
+     "end": 27.7
+    },
+    {
+     "text": "Bheem,",
+     "start": 27.7,
+     "end": 28.14
+    },
+    {
+     "text": "Motu",
+     "start": 28.52,
+     "end": 28.7
+    },
+    {
+     "text": "Patlu,",
+     "start": 28.7,
+     "end": 29.1
+    },
+    {
+     "text": "Roll",
+     "start": 29.34,
+     "end": 29.56
+    },
+    {
+     "text": "No.",
+     "start": 29.56,
+     "end": 29.76
+    },
+    {
+     "text": "21,",
+     "start": 29.76,
+     "end": 30.22
+    },
+    {
+     "text": "Little",
+     "start": 30.74,
+     "end": 30.92
+    },
+    {
+     "text": "Krishna,",
+     "start": 30.92,
+     "end": 31.28
+    },
+    {
+     "text": "The",
+     "start": 31.74,
+     "end": 31.8
+    },
+    {
+     "text": "Legend",
+     "start": 31.8,
+     "end": 31.98
+    },
+    {
+     "text": "of",
+     "start": 31.98,
+     "end": 32.24
+    },
+    {
+     "text": "Hanuman,",
+     "start": 32.24,
+     "end": 32.56
+    },
+    {
+     "text": "Pakdam",
+     "start": 33.06,
+     "end": 33.34
+    },
+    {
+     "text": "Pakdai,",
+     "start": 33.34,
+     "end": 33.84
+    },
+    {
+     "text": "Bandbudh",
+     "start": 34.24,
+     "end": 34.54
+    },
+    {
+     "text": "Aur",
+     "start": 34.54,
+     "end": 34.78
+    },
+    {
+     "text": "Budbak,",
+     "start": 34.78,
+     "end": 35.24
+    },
+    {
+     "text": "Gattu",
+     "start": 35.6,
+     "end": 35.88
+    },
+    {
+     "text": "Battu",
+     "start": 35.88,
+     "end": 36.28
+    },
+    {
+     "text": "and",
+     "start": 36.28,
+     "end": 36.6
+    },
+    {
+     "text": "Mighty",
+     "start": 36.6,
+     "end": 37.0
+    },
+    {
+     "text": "Raju.",
+     "start": 37.0,
+     "end": 37.46
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 1133,
+   "b": 1235,
+   "text": "Now that's a childhood worth remembering!",
+   "words": [
+    {
+     "text": "Now",
+     "start": 37.86,
+     "end": 37.94
+    },
+    {
+     "text": "that's",
+     "start": 37.94,
+     "end": 38.44
+    },
+    {
+     "text": "a",
+     "start": 38.44,
+     "end": 38.54
+    },
+    {
+     "text": "childhood",
+     "start": 38.54,
+     "end": 38.82
+    },
+    {
+     "text": "worth",
+     "start": 38.82,
+     "end": 39.16
+    },
+    {
+     "text": "remembering!",
+     "start": 39.16,
+     "end": 39.56
+    }
+   ]
+  }
+ ]
+}

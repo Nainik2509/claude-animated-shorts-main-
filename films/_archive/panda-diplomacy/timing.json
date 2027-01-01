@@ -1,0 +1,470 @@
+{
+ "fps": 30,
+ "totalFrames": 1042,
+ "duration": 34.733333333333334,
+ "speed": 1.14,
+ "voice": "owner's cloned voice (my_voice_vee reference, Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX), takes 1d,2b,3c,4d,5c,6a,7a,8d,9c,10a",
+ "timingSource": "faster-whisper small.en per take, fuzzy-aligned to the caption tokens, remapped through trims and 1.14x",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 121,
+   "text": "China has a VERY cute way of making friends with other countries...",
+   "words": [
+    {
+     "text": "China",
+     "start": 0.0,
+     "end": 0.4912
+    },
+    {
+     "text": "has",
+     "start": 0.4912,
+     "end": 0.807
+    },
+    {
+     "text": "a",
+     "start": 0.807,
+     "end": 0.9649
+    },
+    {
+     "text": "VERY",
+     "start": 0.9649,
+     "end": 1.2982
+    },
+    {
+     "text": "cute",
+     "start": 1.2982,
+     "end": 1.614
+    },
+    {
+     "text": "way",
+     "start": 1.614,
+     "end": 1.9298
+    },
+    {
+     "text": "of",
+     "start": 1.9298,
+     "end": 2.1404
+    },
+    {
+     "text": "making",
+     "start": 2.1404,
+     "end": 2.3684
+    },
+    {
+     "text": "friends",
+     "start": 2.3684,
+     "end": 2.7719
+    },
+    {
+     "text": "with",
+     "start": 2.7719,
+     "end": 3.0175
+    },
+    {
+     "text": "other",
+     "start": 3.0175,
+     "end": 3.2632
+    },
+    {
+     "text": "countries...",
+     "start": 3.2632,
+     "end": 3.7018
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 121,
+   "b": 177,
+   "text": "It sends them pandas!",
+   "words": [
+    {
+     "text": "It",
+     "start": 4.1425,
+     "end": 4.4583
+    },
+    {
+     "text": "sends",
+     "start": 4.4583,
+     "end": 4.7215
+    },
+    {
+     "text": "them",
+     "start": 4.7215,
+     "end": 4.9496
+    },
+    {
+     "text": "pandas!",
+     "start": 4.9496,
+     "end": 5.4232
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 177,
+   "b": 362,
+   "text": "Back in 1972, China gifted two pandas to America after Nixon's historic visit.",
+   "words": [
+    {
+     "text": "Back",
+     "start": 5.9907,
+     "end": 6.3591
+    },
+    {
+     "text": "in",
+     "start": 6.3591,
+     "end": 6.5346
+    },
+    {
+     "text": "1972,",
+     "start": 6.5346,
+     "end": 7.4819
+    },
+    {
+     "text": "China",
+     "start": 7.789,
+     "end": 7.9469
+    },
+    {
+     "text": "gifted",
+     "start": 7.9469,
+     "end": 8.403
+    },
+    {
+     "text": "two",
+     "start": 8.403,
+     "end": 8.7363
+    },
+    {
+     "text": "pandas",
+     "start": 8.7363,
+     "end": 9.1749
+    },
+    {
+     "text": "to",
+     "start": 9.1749,
+     "end": 9.3679
+    },
+    {
+     "text": "America",
+     "start": 9.3679,
+     "end": 9.7714
+    },
+    {
+     "text": "after",
+     "start": 9.7714,
+     "end": 10.3855
+    },
+    {
+     "text": "Nixon's",
+     "start": 10.3855,
+     "end": 10.9469
+    },
+    {
+     "text": "historic",
+     "start": 10.9469,
+     "end": 11.3153
+    },
+    {
+     "text": "visit.",
+     "start": 11.3153,
+     "end": 11.7012
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 362,
+   "b": 422,
+   "text": "But here's the catch...",
+   "words": [
+    {
+     "text": "But",
+     "start": 12.1581,
+     "end": 12.4564
+    },
+    {
+     "text": "here's",
+     "start": 12.4564,
+     "end": 13.0002
+    },
+    {
+     "text": "the",
+     "start": 13.0002,
+     "end": 13.1581
+    },
+    {
+     "text": "catch...",
+     "start": 13.1581,
+     "end": 13.4915
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 422,
+   "b": 515,
+   "text": "China eventually stopped giving pandas away.",
+   "words": [
+    {
+     "text": "China",
+     "start": 14.1589,
+     "end": 14.6853
+    },
+    {
+     "text": "eventually",
+     "start": 14.6853,
+     "end": 15.2291
+    },
+    {
+     "text": "stopped",
+     "start": 15.2291,
+     "end": 15.6853
+    },
+    {
+     "text": "giving",
+     "start": 15.6853,
+     "end": 16.0537
+    },
+    {
+     "text": "pandas",
+     "start": 16.0537,
+     "end": 16.5098
+    },
+    {
+     "text": "away.",
+     "start": 16.5098,
+     "end": 16.8081
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 515,
+   "b": 623,
+   "text": "Now, countries BORROW them, pay millions in fees,",
+   "words": [
+    {
+     "text": "Now,",
+     "start": 17.2507,
+     "end": 17.7595
+    },
+    {
+     "text": "countries",
+     "start": 18.0577,
+     "end": 18.2682
+    },
+    {
+     "text": "BORROW",
+     "start": 18.2682,
+     "end": 18.6191
+    },
+    {
+     "text": "them,",
+     "start": 18.6191,
+     "end": 19.0402
+    },
+    {
+     "text": "pay",
+     "start": 19.3033,
+     "end": 19.5139
+    },
+    {
+     "text": "millions",
+     "start": 19.5139,
+     "end": 19.8998
+    },
+    {
+     "text": "in",
+     "start": 19.8998,
+     "end": 20.2156
+    },
+    {
+     "text": "fees,",
+     "start": 20.2156,
+     "end": 20.4963
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 623,
+   "b": 727,
+   "text": "and even their baby pandas usually have to return to China!",
+   "words": [
+    {
+     "text": "and",
+     "start": 20.8583,
+     "end": 21.1917
+    },
+    {
+     "text": "even",
+     "start": 21.1917,
+     "end": 21.3671
+    },
+    {
+     "text": "their",
+     "start": 21.3671,
+     "end": 21.525
+    },
+    {
+     "text": "baby",
+     "start": 21.525,
+     "end": 21.7882
+    },
+    {
+     "text": "pandas",
+     "start": 21.7882,
+     "end": 22.2794
+    },
+    {
+     "text": "usually",
+     "start": 22.2794,
+     "end": 22.5776
+    },
+    {
+     "text": "have",
+     "start": 22.5776,
+     "end": 22.9461
+    },
+    {
+     "text": "to",
+     "start": 22.9461,
+     "end": 23.1215
+    },
+    {
+     "text": "return",
+     "start": 23.1215,
+     "end": 23.3671
+    },
+    {
+     "text": "to",
+     "start": 23.3671,
+     "end": 23.5601
+    },
+    {
+     "text": "China!",
+     "start": 23.5601,
+     "end": 23.8057
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 727,
+   "b": 871,
+   "text": "So basically, China turned its cutest animal into a diplomatic business.",
+   "words": [
+    {
+     "text": "So",
+     "start": 24.3246,
+     "end": 24.7106
+    },
+    {
+     "text": "basically,",
+     "start": 24.7106,
+     "end": 25.2193
+    },
+    {
+     "text": "China",
+     "start": 25.5264,
+     "end": 25.6667
+    },
+    {
+     "text": "turned",
+     "start": 25.6667,
+     "end": 26.0878
+    },
+    {
+     "text": "its",
+     "start": 26.0878,
+     "end": 26.3685
+    },
+    {
+     "text": "cutest",
+     "start": 26.3685,
+     "end": 26.8772
+    },
+    {
+     "text": "animal",
+     "start": 26.8772,
+     "end": 27.1755
+    },
+    {
+     "text": "into",
+     "start": 27.1755,
+     "end": 27.5439
+    },
+    {
+     "text": "a",
+     "start": 27.5439,
+     "end": 27.7369
+    },
+    {
+     "text": "diplomatic",
+     "start": 27.7369,
+     "end": 28.1053
+    },
+    {
+     "text": "business.",
+     "start": 28.1053,
+     "end": 28.5264
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 871,
+   "b": 950,
+   "text": "Other countries send diplomats.",
+   "words": [
+    {
+     "text": "Other",
+     "start": 29.1352,
+     "end": 29.5738
+    },
+    {
+     "text": "countries",
+     "start": 29.5738,
+     "end": 30.0299
+    },
+    {
+     "text": "send",
+     "start": 30.0299,
+     "end": 30.4685
+    },
+    {
+     "text": "diplomats.",
+     "start": 30.4685,
+     "end": 30.9948
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 950,
+   "b": 1042,
+   "text": "China sends pandas!",
+   "words": [
+    {
+     "text": "China",
+     "start": 31.7653,
+     "end": 32.274
+    },
+    {
+     "text": "sends",
+     "start": 32.274,
+     "end": 32.6249
+    },
+    {
+     "text": "pandas!",
+     "start": 32.6249,
+     "end": 33.3968
+    }
+   ]
+  }
+ ]
+}

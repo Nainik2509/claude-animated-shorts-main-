@@ -1,0 +1,823 @@
+{
+ "fps": 30,
+ "totalFrames": 1195,
+ "duration": 39.833333333333336,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 111,
+   "text": "Three things that are normal in India but almost impossible in America.",
+   "words": [
+    {
+     "text": "Three",
+     "start": 0.0,
+     "end": 0.386,
+     "probability": 0.4727
+    },
+    {
+     "text": "things",
+     "start": 0.386,
+     "end": 0.6316,
+     "probability": 0.9905
+    },
+    {
+     "text": "that",
+     "start": 0.6316,
+     "end": 0.7719,
+     "probability": 0.9863
+    },
+    {
+     "text": "are",
+     "start": 0.7719,
+     "end": 0.8772,
+     "probability": 0.9963
+    },
+    {
+     "text": "normal",
+     "start": 0.8772,
+     "end": 1.1228,
+     "probability": 0.9944
+    },
+    {
+     "text": "in",
+     "start": 1.1228,
+     "end": 1.3509,
+     "probability": 0.996
+    },
+    {
+     "text": "India,",
+     "start": 1.3509,
+     "end": 1.6316,
+     "probability": 0.9855
+    },
+    {
+     "text": "but",
+     "start": 1.8246,
+     "end": 1.9298,
+     "probability": 0.9937
+    },
+    {
+     "text": "almost",
+     "start": 1.9298,
+     "end": 2.2456,
+     "probability": 0.967
+    },
+    {
+     "text": "impossible",
+     "start": 2.2456,
+     "end": 2.7368,
+     "probability": 0.9993
+    },
+    {
+     "text": "in",
+     "start": 2.7368,
+     "end": 3.0877,
+     "probability": 0.9979
+    },
+    {
+     "text": "America.",
+     "start": 3.0877,
+     "end": 3.3509,
+     "probability": 0.9966
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 111,
+   "b": 153,
+   "text": "Number one: UPI.",
+   "words": [
+    {
+     "text": "Number",
+     "start": 3.6842,
+     "end": 3.9298,
+     "probability": 0.5034
+    },
+    {
+     "text": "1.",
+     "start": 3.9298,
+     "end": 4.2632,
+     "probability": 0.3774
+    },
+    {
+     "text": "UPI.",
+     "start": 4.4561,
+     "end": 4.8246,
+     "probability": 0.9676
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 153,
+   "b": 321,
+   "text": "In India, everyone from luxury stores to roadside chaiwalas accepts instant payments. Just scan and pay.",
+   "words": [
+    {
+     "text": "In",
+     "start": 5.0877,
+     "end": 5.3158,
+     "probability": 0.6708
+    },
+    {
+     "text": "India,",
+     "start": 5.3158,
+     "end": 5.6491,
+     "probability": 0.9903
+    },
+    {
+     "text": "everyone",
+     "start": 5.8421,
+     "end": 5.9649,
+     "probability": 0.9696
+    },
+    {
+     "text": "from",
+     "start": 5.9649,
+     "end": 6.2281,
+     "probability": 0.9973
+    },
+    {
+     "text": "luxury",
+     "start": 6.2281,
+     "end": 6.4912,
+     "probability": 0.9742
+    },
+    {
+     "text": "stores",
+     "start": 6.4912,
+     "end": 6.8947,
+     "probability": 0.9903
+    },
+    {
+     "text": "to",
+     "start": 6.8947,
+     "end": 7.1228,
+     "probability": 0.989
+    },
+    {
+     "text": "roadside",
+     "start": 7.1228,
+     "end": 7.5088,
+     "probability": 0.9278
+    },
+    {
+     "text": "chaiwalas",
+     "start": 7.5088,
+     "end": 8.386,
+     "probability": 0.6856
+    },
+    {
+     "text": "accepts",
+     "start": 8.386,
+     "end": 8.7368,
+     "probability": 0.967
+    },
+    {
+     "text": "instant",
+     "start": 8.7368,
+     "end": 9.1053,
+     "probability": 0.9952
+    },
+    {
+     "text": "payments.",
+     "start": 9.1053,
+     "end": 9.5263,
+     "probability": 0.9921
+    },
+    {
+     "text": "Just",
+     "start": 9.9298,
+     "end": 10.0351,
+     "probability": 0.9917
+    },
+    {
+     "text": "scan",
+     "start": 10.0351,
+     "end": 10.1228,
+     "probability": 0.9928
+    },
+    {
+     "text": "and",
+     "start": 10.1228,
+     "end": 10.2807,
+     "probability": 0.9831
+    },
+    {
+     "text": "pay.",
+     "start": 10.2807,
+     "end": 10.4737,
+     "probability": 0.9987
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 321,
+   "b": 490,
+   "text": "Meanwhile, America still heavily relies on credit cards, with companies making billions from transaction fees.",
+   "words": [
+    {
+     "text": "Meanwhile,",
+     "start": 10.7018,
+     "end": 11.2456,
+     "probability": 0.9795
+    },
+    {
+     "text": "America",
+     "start": 11.5439,
+     "end": 11.807,
+     "probability": 0.9928
+    },
+    {
+     "text": "still",
+     "start": 11.807,
+     "end": 12.1404,
+     "probability": 0.9959
+    },
+    {
+     "text": "heavily",
+     "start": 12.1404,
+     "end": 12.4737,
+     "probability": 0.998
+    },
+    {
+     "text": "relies",
+     "start": 12.4737,
+     "end": 12.7895,
+     "probability": 0.9994
+    },
+    {
+     "text": "on",
+     "start": 12.7895,
+     "end": 13.0175,
+     "probability": 0.9993
+    },
+    {
+     "text": "credit",
+     "start": 13.0175,
+     "end": 13.2105,
+     "probability": 0.9992
+    },
+    {
+     "text": "cards,",
+     "start": 13.2105,
+     "end": 13.5614,
+     "probability": 0.9979
+    },
+    {
+     "text": "with",
+     "start": 13.7544,
+     "end": 13.9123,
+     "probability": 0.9972
+    },
+    {
+     "text": "companies",
+     "start": 13.9123,
+     "end": 14.2281,
+     "probability": 0.9981
+    },
+    {
+     "text": "making",
+     "start": 14.2281,
+     "end": 14.5614,
+     "probability": 0.9981
+    },
+    {
+     "text": "billions",
+     "start": 14.5614,
+     "end": 15.0,
+     "probability": 0.9932
+    },
+    {
+     "text": "from",
+     "start": 15.0,
+     "end": 15.2807,
+     "probability": 0.9945
+    },
+    {
+     "text": "transaction",
+     "start": 15.2807,
+     "end": 15.6842,
+     "probability": 0.9914
+    },
+    {
+     "text": "fees.",
+     "start": 15.6842,
+     "end": 16.0175,
+     "probability": 0.9995
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 490,
+   "b": 545,
+   "text": "Number two: Mobile data.",
+   "words": [
+    {
+     "text": "Number",
+     "start": 16.345,
+     "end": 16.6432,
+     "probability": 0.2852
+    },
+    {
+     "text": "two.",
+     "start": 16.6432,
+     "end": 16.9239,
+     "probability": 0.473
+    },
+    {
+     "text": "Mobile",
+     "start": 17.5906,
+     "end": 17.5906,
+     "probability": 0.9513
+    },
+    {
+     "text": "data.",
+     "start": 17.5906,
+     "end": 17.9064,
+     "probability": 0.8464
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 545,
+   "b": 682,
+   "text": "In India, you get fast, sometimes unlimited 5G for less than the price of a coffee.",
+   "words": [
+    {
+     "text": "In",
+     "start": 18.1579,
+     "end": 18.4035,
+     "probability": 0.9292
+    },
+    {
+     "text": "India,",
+     "start": 18.4035,
+     "end": 18.6667,
+     "probability": 0.9923
+    },
+    {
+     "text": "you",
+     "start": 18.9649,
+     "end": 18.9825,
+     "probability": 0.9946
+    },
+    {
+     "text": "get",
+     "start": 18.9825,
+     "end": 19.1579,
+     "probability": 0.9882
+    },
+    {
+     "text": "fast,",
+     "start": 19.1579,
+     "end": 19.4912,
+     "probability": 0.9808
+    },
+    {
+     "text": "sometimes",
+     "start": 19.614,
+     "end": 19.9123,
+     "probability": 0.9956
+    },
+    {
+     "text": "unlimited",
+     "start": 19.9123,
+     "end": 20.4912,
+     "probability": 0.9615
+    },
+    {
+     "text": "5G",
+     "start": 20.4912,
+     "end": 21.1053,
+     "probability": 0.9234
+    },
+    {
+     "text": "for",
+     "start": 21.1053,
+     "end": 21.3509,
+     "probability": 0.8125
+    },
+    {
+     "text": "less",
+     "start": 21.3509,
+     "end": 21.5263,
+     "probability": 0.9976
+    },
+    {
+     "text": "than",
+     "start": 21.5263,
+     "end": 21.7368,
+     "probability": 0.981
+    },
+    {
+     "text": "the",
+     "start": 21.7368,
+     "end": 21.807,
+     "probability": 0.9961
+    },
+    {
+     "text": "price",
+     "start": 21.807,
+     "end": 21.9649,
+     "probability": 0.9949
+    },
+    {
+     "text": "of",
+     "start": 21.9649,
+     "end": 22.1228,
+     "probability": 0.997
+    },
+    {
+     "text": "a",
+     "start": 22.1228,
+     "end": 22.2105,
+     "probability": 0.9846
+    },
+    {
+     "text": "coffee.",
+     "start": 22.2105,
+     "end": 22.4561,
+     "probability": 0.997
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 682,
+   "b": 825,
+   "text": "In America, people pay over $100 a month and still struggle to get a single bar of signal.",
+   "words": [
+    {
+     "text": "In",
+     "start": 22.7193,
+     "end": 23.0,
+     "probability": 0.609
+    },
+    {
+     "text": "America,",
+     "start": 23.0,
+     "end": 23.3158,
+     "probability": 0.9969
+    },
+    {
+     "text": "people",
+     "start": 23.5088,
+     "end": 23.6316,
+     "probability": 0.9951
+    },
+    {
+     "text": "pay",
+     "start": 23.6316,
+     "end": 23.8596,
+     "probability": 0.9962
+    },
+    {
+     "text": "over",
+     "start": 23.8596,
+     "end": 24.1228,
+     "probability": 0.9937
+    },
+    {
+     "text": "$100",
+     "start": 24.1228,
+     "end": 24.4912,
+     "probability": 0.8784
+    },
+    {
+     "text": "a",
+     "start": 24.4912,
+     "end": 24.8421,
+     "probability": 0.9433
+    },
+    {
+     "text": "month",
+     "start": 24.8421,
+     "end": 25.0,
+     "probability": 0.9997
+    },
+    {
+     "text": "and",
+     "start": 25.0,
+     "end": 25.4386,
+     "probability": 0.7629
+    },
+    {
+     "text": "still",
+     "start": 25.4386,
+     "end": 25.6491,
+     "probability": 0.9975
+    },
+    {
+     "text": "struggle",
+     "start": 25.6491,
+     "end": 25.8947,
+     "probability": 0.9923
+    },
+    {
+     "text": "to",
+     "start": 25.8947,
+     "end": 26.0877,
+     "probability": 0.9987
+    },
+    {
+     "text": "get",
+     "start": 26.0877,
+     "end": 26.1754,
+     "probability": 0.9992
+    },
+    {
+     "text": "a",
+     "start": 26.1754,
+     "end": 26.3333,
+     "probability": 0.9979
+    },
+    {
+     "text": "single",
+     "start": 26.3333,
+     "end": 26.5614,
+     "probability": 0.9964
+    },
+    {
+     "text": "bar",
+     "start": 26.5614,
+     "end": 26.807,
+     "probability": 0.9941
+    },
+    {
+     "text": "of",
+     "start": 26.807,
+     "end": 26.9649,
+     "probability": 0.9977
+    },
+    {
+     "text": "signal.",
+     "start": 26.9649,
+     "end": 27.1754,
+     "probability": 0.7999
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 825,
+   "b": 866,
+   "text": "Number three: Medicine.",
+   "words": [
+    {
+     "text": "Number",
+     "start": 27.4854,
+     "end": 27.7661,
+     "probability": 0.4833
+    },
+    {
+     "text": "3.",
+     "start": 27.7661,
+     "end": 28.1345,
+     "probability": 0.486
+    },
+    {
+     "text": "Medicine.",
+     "start": 28.3275,
+     "end": 28.4678,
+     "probability": 0.9603
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 866,
+   "b": 991,
+   "text": "In India, you can walk into a pharmacy and buy many common medicines without a doctor's appointment.",
+   "words": [
+    {
+     "text": "In",
+     "start": 28.8596,
+     "end": 29.1053,
+     "probability": 0.924
+    },
+    {
+     "text": "India,",
+     "start": 29.1053,
+     "end": 29.386,
+     "probability": 0.9944
+    },
+    {
+     "text": "you",
+     "start": 29.5789,
+     "end": 29.5965,
+     "probability": 0.9931
+    },
+    {
+     "text": "can",
+     "start": 29.5965,
+     "end": 29.7018,
+     "probability": 0.9976
+    },
+    {
+     "text": "walk",
+     "start": 29.7018,
+     "end": 29.9123,
+     "probability": 0.998
+    },
+    {
+     "text": "into",
+     "start": 29.9123,
+     "end": 30.1053,
+     "probability": 0.991
+    },
+    {
+     "text": "a",
+     "start": 30.1053,
+     "end": 30.2281,
+     "probability": 0.994
+    },
+    {
+     "text": "pharmacy",
+     "start": 30.2281,
+     "end": 30.4737,
+     "probability": 0.9947
+    },
+    {
+     "text": "and",
+     "start": 30.4737,
+     "end": 30.7544,
+     "probability": 0.9833
+    },
+    {
+     "text": "buy",
+     "start": 30.7544,
+     "end": 30.9123,
+     "probability": 0.9951
+    },
+    {
+     "text": "many",
+     "start": 30.9123,
+     "end": 31.1754,
+     "probability": 0.9937
+    },
+    {
+     "text": "common",
+     "start": 31.1754,
+     "end": 31.4561,
+     "probability": 0.9944
+    },
+    {
+     "text": "medicines",
+     "start": 31.4561,
+     "end": 31.7895,
+     "probability": 0.9942
+    },
+    {
+     "text": "without",
+     "start": 31.7895,
+     "end": 32.0877,
+     "probability": 0.9866
+    },
+    {
+     "text": "a",
+     "start": 32.0877,
+     "end": 32.2632,
+     "probability": 0.9953
+    },
+    {
+     "text": "doctor's",
+     "start": 32.2632,
+     "end": 32.614,
+     "probability": 0.9754
+    },
+    {
+     "text": "appointment.",
+     "start": 32.614,
+     "end": 32.807,
+     "probability": 0.992
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 991,
+   "b": 1195,
+   "text": "In America, some medicines require a prescription, meaning you could spend hundreds just to see a doctor first.",
+   "words": [
+    {
+     "text": "In",
+     "start": 33.041,
+     "end": 33.2164,
+     "probability": 0.89
+    },
+    {
+     "text": "America,",
+     "start": 33.2164,
+     "end": 33.5322,
+     "probability": 0.9944
+    },
+    {
+     "text": "some",
+     "start": 33.7778,
+     "end": 33.9357,
+     "probability": 0.9965
+    },
+    {
+     "text": "medicines",
+     "start": 33.9357,
+     "end": 34.3217,
+     "probability": 0.9927
+    },
+    {
+     "text": "require",
+     "start": 34.3217,
+     "end": 34.7603,
+     "probability": 0.996
+    },
+    {
+     "text": "a",
+     "start": 34.7603,
+     "end": 34.9532,
+     "probability": 0.9951
+    },
+    {
+     "text": "prescription,",
+     "start": 34.9532,
+     "end": 35.3568,
+     "probability": 0.9966
+    },
+    {
+     "text": "meaning",
+     "start": 35.5497,
+     "end": 35.7603,
+     "probability": 0.992
+    },
+    {
+     "text": "you",
+     "start": 35.7603,
+     "end": 35.9883,
+     "probability": 0.9754
+    },
+    {
+     "text": "could",
+     "start": 35.9883,
+     "end": 36.1111,
+     "probability": 0.9481
+    },
+    {
+     "text": "spend",
+     "start": 36.1111,
+     "end": 36.3041,
+     "probability": 0.9959
+    },
+    {
+     "text": "hundreds",
+     "start": 36.3041,
+     "end": 36.7427,
+     "probability": 0.9825
+    },
+    {
+     "text": "just",
+     "start": 36.7427,
+     "end": 37.1111,
+     "probability": 0.9812
+    },
+    {
+     "text": "to",
+     "start": 37.1111,
+     "end": 37.269,
+     "probability": 0.9985
+    },
+    {
+     "text": "see",
+     "start": 37.269,
+     "end": 37.4445,
+     "probability": 0.9981
+    },
+    {
+     "text": "a",
+     "start": 37.4445,
+     "end": 37.5673,
+     "probability": 0.9973
+    },
+    {
+     "text": "doctor",
+     "start": 37.5673,
+     "end": 37.7954,
+     "probability": 0.9982
+    },
+    {
+     "text": "first.",
+     "start": 37.7954,
+     "end": 38.1287,
+     "probability": 0.9974
+    }
+   ]
+  }
+ ],
+ "speed": 1.14
+}

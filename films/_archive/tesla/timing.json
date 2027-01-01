@@ -1,0 +1,527 @@
+{
+ "fps": 30,
+ "totalFrames": 659,
+ "duration": 21.966666666666665,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 80,
+   "text": "A hundred years ago, a man described the phone in your hand.",
+   "words": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.2281,
+     "probability": 0.567
+    },
+    {
+     "text": "hundred",
+     "start": 0.2281,
+     "end": 0.4211,
+     "probability": 0.9725
+    },
+    {
+     "text": "years",
+     "start": 0.4211,
+     "end": 0.6316,
+     "probability": 0.9938
+    },
+    {
+     "text": "ago,",
+     "start": 0.6316,
+     "end": 0.8421,
+     "probability": 0.9991
+    },
+    {
+     "text": "a",
+     "start": 0.9298,
+     "end": 1.0175,
+     "probability": 0.9826
+    },
+    {
+     "text": "man",
+     "start": 1.0175,
+     "end": 1.1754,
+     "probability": 0.9986
+    },
+    {
+     "text": "described",
+     "start": 1.1754,
+     "end": 1.5088,
+     "probability": 0.9964
+    },
+    {
+     "text": "the",
+     "start": 1.5088,
+     "end": 1.7193,
+     "probability": 0.9872
+    },
+    {
+     "text": "phone",
+     "start": 1.7193,
+     "end": 1.9298,
+     "probability": 0.9947
+    },
+    {
+     "text": "in",
+     "start": 1.9298,
+     "end": 2.0702,
+     "probability": 0.9977
+    },
+    {
+     "text": "your",
+     "start": 2.0702,
+     "end": 2.193,
+     "probability": 0.9991
+    },
+    {
+     "text": "hand.",
+     "start": 2.193,
+     "end": 2.4386,
+     "probability": 0.9984
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 80,
+   "b": 206,
+   "text": "In 1926, phones were bolted to walls, and every call went through an operator.",
+   "words": [
+    {
+     "text": "In",
+     "start": 2.6608,
+     "end": 3.0292,
+     "probability": 0.9244
+    },
+    {
+     "text": "1926,",
+     "start": 3.0292,
+     "end": 3.7485,
+     "probability": 0.9978
+    },
+    {
+     "text": "phones",
+     "start": 3.9415,
+     "end": 4.0292,
+     "probability": 0.9929
+    },
+    {
+     "text": "were",
+     "start": 4.0292,
+     "end": 4.2397,
+     "probability": 0.9988
+    },
+    {
+     "text": "bolted",
+     "start": 4.2397,
+     "end": 4.5029,
+     "probability": 0.9995
+    },
+    {
+     "text": "to",
+     "start": 4.5029,
+     "end": 4.6959,
+     "probability": 0.997
+    },
+    {
+     "text": "walls,",
+     "start": 4.6959,
+     "end": 4.9415,
+     "probability": 0.986
+    },
+    {
+     "text": "and",
+     "start": 5.2748,
+     "end": 5.2924,
+     "probability": 0.9974
+    },
+    {
+     "text": "every",
+     "start": 5.2924,
+     "end": 5.538,
+     "probability": 0.998
+    },
+    {
+     "text": "call",
+     "start": 5.538,
+     "end": 5.7836,
+     "probability": 0.9982
+    },
+    {
+     "text": "went",
+     "start": 5.7836,
+     "end": 5.9766,
+     "probability": 0.9964
+    },
+    {
+     "text": "through",
+     "start": 5.9766,
+     "end": 6.1345,
+     "probability": 0.9964
+    },
+    {
+     "text": "an",
+     "start": 6.1345,
+     "end": 6.2573,
+     "probability": 0.9947
+    },
+    {
+     "text": "operator.",
+     "start": 6.2573,
+     "end": 6.5731,
+     "probability": 0.9974
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 206,
+   "b": 363,
+   "text": "Then Nikola Tesla told a reporter the wires would vanish, and Earth would become one giant brain.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 6.8713,
+     "end": 7.1871,
+     "probability": 0.9072
+    },
+    {
+     "text": "Nikola",
+     "start": 7.1871,
+     "end": 7.538,
+     "probability": 0.7923
+    },
+    {
+     "text": "Tesla",
+     "start": 7.538,
+     "end": 7.9239,
+     "probability": 0.9934
+    },
+    {
+     "text": "told",
+     "start": 7.9239,
+     "end": 8.3099,
+     "probability": 0.98
+    },
+    {
+     "text": "a",
+     "start": 8.3099,
+     "end": 8.4678,
+     "probability": 0.8935
+    },
+    {
+     "text": "reporter",
+     "start": 8.4678,
+     "end": 8.7661,
+     "probability": 0.9882
+    },
+    {
+     "text": "the",
+     "start": 8.7661,
+     "end": 8.9766,
+     "probability": 0.9655
+    },
+    {
+     "text": "wires",
+     "start": 8.9766,
+     "end": 9.2573,
+     "probability": 0.9969
+    },
+    {
+     "text": "would",
+     "start": 9.2573,
+     "end": 9.5029,
+     "probability": 0.9968
+    },
+    {
+     "text": "vanish,",
+     "start": 9.5029,
+     "end": 9.8713,
+     "probability": 0.9971
+    },
+    {
+     "text": "and",
+     "start": 9.9064,
+     "end": 10.3275,
+     "probability": 0.9181
+    },
+    {
+     "text": "Earth",
+     "start": 10.3275,
+     "end": 10.5204,
+     "probability": 0.8071
+    },
+    {
+     "text": "would",
+     "start": 10.5204,
+     "end": 10.731,
+     "probability": 0.9976
+    },
+    {
+     "text": "become",
+     "start": 10.731,
+     "end": 10.9766,
+     "probability": 0.9932
+    },
+    {
+     "text": "one",
+     "start": 10.9766,
+     "end": 11.2397,
+     "probability": 0.9852
+    },
+    {
+     "text": "giant",
+     "start": 11.2397,
+     "end": 11.538,
+     "probability": 0.9961
+    },
+    {
+     "text": "brain.",
+     "start": 11.538,
+     "end": 11.8538,
+     "probability": 0.985
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 363,
+   "b": 444,
+   "text": "We’d see each other face to face, across oceans.",
+   "words": [
+    {
+     "text": "We'd",
+     "start": 12.1053,
+     "end": 12.4035,
+     "probability": 0.6631
+    },
+    {
+     "text": "see",
+     "start": 12.4035,
+     "end": 12.5088,
+     "probability": 0.9976
+    },
+    {
+     "text": "each",
+     "start": 12.5088,
+     "end": 12.6667,
+     "probability": 0.9987
+    },
+    {
+     "text": "other",
+     "start": 12.6667,
+     "end": 12.8246,
+     "probability": 0.9957
+    },
+    {
+     "text": "face",
+     "start": 12.8246,
+     "end": 13.0526,
+     "probability": 0.996
+    },
+    {
+     "text": "-to",
+     "start": 13.0526,
+     "end": 13.2105,
+     "probability": 0.729
+    },
+    {
+     "text": "-face",
+     "start": 13.2105,
+     "end": 13.4912,
+     "probability": 0.9988
+    },
+    {
+     "text": "across",
+     "start": 13.4912,
+     "end": 14.0526,
+     "probability": 0.6662
+    },
+    {
+     "text": "oceans.",
+     "start": 14.0526,
+     "end": 14.4737,
+     "probability": 0.9956
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 444,
+   "b": 553,
+   "text": "And the device? His words: “A man will be able to carry one in his vest pocket.”",
+   "words": [
+    {
+     "text": "And",
+     "start": 14.7954,
+     "end": 15.0234,
+     "probability": 0.2892
+    },
+    {
+     "text": "the",
+     "start": 15.0234,
+     "end": 15.1111,
+     "probability": 0.9659
+    },
+    {
+     "text": "device?",
+     "start": 15.1111,
+     "end": 15.4094,
+     "probability": 0.967
+    },
+    {
+     "text": "His",
+     "start": 15.6024,
+     "end": 15.7603,
+     "probability": 0.9715
+    },
+    {
+     "text": "words,",
+     "start": 15.7603,
+     "end": 16.0761,
+     "probability": 0.9974
+    },
+    {
+     "text": "a",
+     "start": 16.3743,
+     "end": 16.5146,
+     "probability": 0.2896
+    },
+    {
+     "text": "man",
+     "start": 16.5146,
+     "end": 16.5848,
+     "probability": 0.9942
+    },
+    {
+     "text": "will",
+     "start": 16.5848,
+     "end": 16.7076,
+     "probability": 0.9935
+    },
+    {
+     "text": "be",
+     "start": 16.7076,
+     "end": 16.8129,
+     "probability": 0.9892
+    },
+    {
+     "text": "able",
+     "start": 16.8129,
+     "end": 16.9182,
+     "probability": 0.9993
+    },
+    {
+     "text": "to",
+     "start": 16.9182,
+     "end": 17.0585,
+     "probability": 0.9961
+    },
+    {
+     "text": "carry",
+     "start": 17.0585,
+     "end": 17.2339,
+     "probability": 0.9978
+    },
+    {
+     "text": "one",
+     "start": 17.2339,
+     "end": 17.4796,
+     "probability": 0.9933
+    },
+    {
+     "text": "in",
+     "start": 17.4796,
+     "end": 17.6199,
+     "probability": 0.9968
+    },
+    {
+     "text": "his",
+     "start": 17.6199,
+     "end": 17.7252,
+     "probability": 0.9979
+    },
+    {
+     "text": "vest",
+     "start": 17.7252,
+     "end": 17.8831,
+     "probability": 0.8596
+    },
+    {
+     "text": "pocket.",
+     "start": 17.8831,
+     "end": 18.1638,
+     "probability": 0.994
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 553,
+   "b": 659,
+   "text": "He was describing the screen you’re holding right now.",
+   "words": [
+    {
+     "text": "He",
+     "start": 18.4211,
+     "end": 18.5965,
+     "probability": 0.7287
+    },
+    {
+     "text": "was",
+     "start": 18.5965,
+     "end": 18.7193,
+     "probability": 0.9935
+    },
+    {
+     "text": "describing",
+     "start": 18.7193,
+     "end": 19.0877,
+     "probability": 0.9955
+    },
+    {
+     "text": "the",
+     "start": 19.0877,
+     "end": 19.2982,
+     "probability": 0.9957
+    },
+    {
+     "text": "screen",
+     "start": 19.2982,
+     "end": 19.5789,
+     "probability": 0.9959
+    },
+    {
+     "text": "you're",
+     "start": 19.5789,
+     "end": 19.7719,
+     "probability": 0.9581
+    },
+    {
+     "text": "holding",
+     "start": 19.7719,
+     "end": 19.9474,
+     "probability": 0.9977
+    },
+    {
+     "text": "right",
+     "start": 19.9474,
+     "end": 20.1579,
+     "probability": 0.9905
+    },
+    {
+     "text": "now.",
+     "start": 20.1579,
+     "end": 20.386,
+     "probability": 0.9988
+    }
+   ]
+  }
+ ],
+ "speed": 1.14
+}

@@ -1,0 +1,745 @@
+{
+ "fps": 30,
+ "totalFrames": 886,
+ "duration": 29.533333333333335,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 49,
+   "text": "Facebook had billions of users.",
+   "words": [
+    {
+     "text": "Facebook",
+     "start": 0.0,
+     "end": 0.4062,
+     "probability": 0.9587
+    },
+    {
+     "text": "had",
+     "start": 0.4062,
+     "end": 0.6406,
+     "probability": 0.9769
+    },
+    {
+     "text": "billions",
+     "start": 0.6406,
+     "end": 1.0,
+     "probability": 0.9851
+    },
+    {
+     "text": "of",
+     "start": 1.0,
+     "end": 1.2344,
+     "probability": 0.9988
+    },
+    {
+     "text": "users.",
+     "start": 1.2344,
+     "end": 1.4844,
+     "probability": 0.9981
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 49,
+   "b": 102,
+   "text": "Instagram had just 13 employees.",
+   "words": [
+    {
+     "text": "Instagram",
+     "start": 1.6406,
+     "end": 2.1719,
+     "probability": 0.8933
+    },
+    {
+     "text": "had",
+     "start": 2.1719,
+     "end": 2.3438,
+     "probability": 0.9597
+    },
+    {
+     "text": "just",
+     "start": 2.3438,
+     "end": 2.5,
+     "probability": 0.9893
+    },
+    {
+     "text": "13",
+     "start": 2.5,
+     "end": 2.9062,
+     "probability": 0.8822
+    },
+    {
+     "text": "employees.",
+     "start": 2.9062,
+     "end": 3.2344,
+     "probability": 0.9917
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 102,
+   "b": 173,
+   "text": "Yet somehow, Instagram was becoming a threat to Facebook.",
+   "words": [
+    {
+     "text": "Yet",
+     "start": 3.4115,
+     "end": 3.6302,
+     "probability": 0.7755
+    },
+    {
+     "text": "somehow",
+     "start": 3.6302,
+     "end": 4.0052,
+     "probability": 0.7325
+    },
+    {
+     "text": "Instagram",
+     "start": 4.0052,
+     "end": 4.3021,
+     "probability": 0.8305
+    },
+    {
+     "text": "was",
+     "start": 4.3021,
+     "end": 4.5834,
+     "probability": 0.9898
+    },
+    {
+     "text": "becoming",
+     "start": 4.5834,
+     "end": 4.7865,
+     "probability": 0.9953
+    },
+    {
+     "text": "a",
+     "start": 4.7865,
+     "end": 4.9427,
+     "probability": 0.9974
+    },
+    {
+     "text": "threat",
+     "start": 4.9427,
+     "end": 5.1771,
+     "probability": 0.9985
+    },
+    {
+     "text": "to",
+     "start": 5.1771,
+     "end": 5.3646,
+     "probability": 0.9963
+    },
+    {
+     "text": "Facebook.",
+     "start": 5.3646,
+     "end": 5.5834,
+     "probability": 0.9858
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 173,
+   "b": 189,
+   "text": "Here's why.",
+   "words": [
+    {
+     "text": "Here's",
+     "start": 5.7552,
+     "end": 6.0209,
+     "probability": 0.9548
+    },
+    {
+     "text": "why.",
+     "start": 6.0209,
+     "end": 6.1927,
+     "probability": 0.9756
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 189,
+   "b": 295,
+   "text": "Facebook was packed with profiles, posts, messages and endless features.",
+   "words": [
+    {
+     "text": "Facebook",
+     "start": 6.3021,
+     "end": 6.8177,
+     "probability": 0.964
+    },
+    {
+     "text": "was",
+     "start": 6.8177,
+     "end": 7.0209,
+     "probability": 0.993
+    },
+    {
+     "text": "packed",
+     "start": 7.0209,
+     "end": 7.2396,
+     "probability": 0.98
+    },
+    {
+     "text": "with",
+     "start": 7.2396,
+     "end": 7.4271,
+     "probability": 0.9965
+    },
+    {
+     "text": "profiles,",
+     "start": 7.4271,
+     "end": 7.8334,
+     "probability": 0.9732
+    },
+    {
+     "text": "posts,",
+     "start": 8.1771,
+     "end": 8.3959,
+     "probability": 0.9906
+    },
+    {
+     "text": "messages,",
+     "start": 8.5209,
+     "end": 8.7396,
+     "probability": 0.9895
+    },
+    {
+     "text": "and",
+     "start": 9.0052,
+     "end": 9.0521,
+     "probability": 0.9983
+    },
+    {
+     "text": "endless",
+     "start": 9.0521,
+     "end": 9.3334,
+     "probability": 0.9972
+    },
+    {
+     "text": "features.",
+     "start": 9.3334,
+     "end": 9.6459,
+     "probability": 0.9986
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 295,
+   "b": 365,
+   "text": "But Instagram kept things ridiculously simple.",
+   "words": [
+    {
+     "text": "But",
+     "start": 9.8177,
+     "end": 10.0209,
+     "probability": 0.6668
+    },
+    {
+     "text": "Instagram",
+     "start": 10.0209,
+     "end": 10.4427,
+     "probability": 0.9681
+    },
+    {
+     "text": "kept",
+     "start": 10.4427,
+     "end": 10.724,
+     "probability": 0.9964
+    },
+    {
+     "text": "things",
+     "start": 10.724,
+     "end": 11.0365,
+     "probability": 0.9969
+    },
+    {
+     "text": "ridiculously",
+     "start": 11.0365,
+     "end": 11.474,
+     "probability": 0.9941
+    },
+    {
+     "text": "simple.",
+     "start": 11.474,
+     "end": 11.9896,
+     "probability": 0.9974
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 365,
+   "b": 453,
+   "text": "Open the app. See beautiful photos. Share your own. That's it.",
+   "words": [
+    {
+     "text": "Open",
+     "start": 12.1615,
+     "end": 12.4896,
+     "probability": 0.9453
+    },
+    {
+     "text": "the",
+     "start": 12.4896,
+     "end": 12.6302,
+     "probability": 0.9969
+    },
+    {
+     "text": "app.",
+     "start": 12.6302,
+     "end": 12.8334,
+     "probability": 0.9875
+    },
+    {
+     "text": "See",
+     "start": 12.9584,
+     "end": 13.0521,
+     "probability": 0.9952
+    },
+    {
+     "text": "beautiful",
+     "start": 13.0521,
+     "end": 13.3334,
+     "probability": 0.9923
+    },
+    {
+     "text": "photos.",
+     "start": 13.3334,
+     "end": 13.7552,
+     "probability": 0.9983
+    },
+    {
+     "text": "Share",
+     "start": 14.1615,
+     "end": 14.1927,
+     "probability": 0.9769
+    },
+    {
+     "text": "your",
+     "start": 14.1927,
+     "end": 14.349,
+     "probability": 0.9974
+    },
+    {
+     "text": "own.",
+     "start": 14.349,
+     "end": 14.5677,
+     "probability": 0.9994
+    },
+    {
+     "text": "That's",
+     "start": 14.9584,
+     "end": 14.9115,
+     "probability": 0.9966
+    },
+    {
+     "text": "it.",
+     "start": 14.9115,
+     "end": 15.0052,
+     "probability": 0.9989
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 453,
+   "b": 481,
+   "text": "And people loved it.",
+   "words": [
+    {
+     "text": "And",
+     "start": 15.1041,
+     "end": 15.3229,
+     "probability": 0.407
+    },
+    {
+     "text": "people",
+     "start": 15.3229,
+     "end": 15.5104,
+     "probability": 0.9885
+    },
+    {
+     "text": "loved",
+     "start": 15.5104,
+     "end": 15.7448,
+     "probability": 0.9819
+    },
+    {
+     "text": "it.",
+     "start": 15.7448,
+     "end": 15.9166,
+     "probability": 0.9988
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 481,
+   "b": 573,
+   "text": "Zuckerberg realized that Instagram wasn't just another photo app.",
+   "words": [
+    {
+     "text": "Zuckerberg",
+     "start": 16.0416,
+     "end": 16.5729,
+     "probability": 0.9815
+    },
+    {
+     "text": "realized",
+     "start": 16.5729,
+     "end": 17.026,
+     "probability": 0.8884
+    },
+    {
+     "text": "that",
+     "start": 17.026,
+     "end": 17.2448,
+     "probability": 0.9687
+    },
+    {
+     "text": "Instagram",
+     "start": 17.2448,
+     "end": 17.651,
+     "probability": 0.9633
+    },
+    {
+     "text": "wasn't",
+     "start": 17.651,
+     "end": 18.026,
+     "probability": 0.9959
+    },
+    {
+     "text": "just",
+     "start": 18.026,
+     "end": 18.151,
+     "probability": 0.997
+    },
+    {
+     "text": "another",
+     "start": 18.151,
+     "end": 18.4479,
+     "probability": 0.9945
+    },
+    {
+     "text": "photo",
+     "start": 18.4479,
+     "end": 18.7604,
+     "probability": 0.9912
+    },
+    {
+     "text": "app.",
+     "start": 18.7604,
+     "end": 18.9635,
+     "probability": 0.9892
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 573,
+   "b": 641,
+   "text": "It was offering a better way to experience social media.",
+   "words": [
+    {
+     "text": "It",
+     "start": 19.0885,
+     "end": 19.3073,
+     "probability": 0.6086
+    },
+    {
+     "text": "was",
+     "start": 19.3073,
+     "end": 19.3854,
+     "probability": 0.9976
+    },
+    {
+     "text": "offering",
+     "start": 19.3854,
+     "end": 19.6979,
+     "probability": 0.9957
+    },
+    {
+     "text": "a",
+     "start": 19.6979,
+     "end": 19.8229,
+     "probability": 0.9972
+    },
+    {
+     "text": "better",
+     "start": 19.8229,
+     "end": 19.9635,
+     "probability": 0.9993
+    },
+    {
+     "text": "way",
+     "start": 19.9635,
+     "end": 20.151,
+     "probability": 0.999
+    },
+    {
+     "text": "to",
+     "start": 20.151,
+     "end": 20.3073,
+     "probability": 0.9969
+    },
+    {
+     "text": "experience",
+     "start": 20.3073,
+     "end": 20.6666,
+     "probability": 0.9917
+    },
+    {
+     "text": "social",
+     "start": 20.6666,
+     "end": 20.9166,
+     "probability": 0.9942
+    },
+    {
+     "text": "media.",
+     "start": 20.9166,
+     "end": 21.1979,
+     "probability": 0.9991
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 641,
+   "b": 676,
+   "text": "So he made a bold move.",
+   "words": [
+    {
+     "text": "So",
+     "start": 21.3541,
+     "end": 21.6041,
+     "probability": 0.6758
+    },
+    {
+     "text": "he",
+     "start": 21.6041,
+     "end": 21.7135,
+     "probability": 0.9284
+    },
+    {
+     "text": "made",
+     "start": 21.7135,
+     "end": 21.8541,
+     "probability": 0.9986
+    },
+    {
+     "text": "a",
+     "start": 21.8541,
+     "end": 21.9635,
+     "probability": 0.997
+    },
+    {
+     "text": "bold",
+     "start": 21.9635,
+     "end": 22.151,
+     "probability": 0.9837
+    },
+    {
+     "text": "move.",
+     "start": 22.151,
+     "end": 22.3698,
+     "probability": 0.9993
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 676,
+   "b": 743,
+   "text": "He bought Instagram for $1 BILLION.",
+   "words": [
+    {
+     "text": "He",
+     "start": 22.526,
+     "end": 22.776,
+     "probability": 0.8471
+    },
+    {
+     "text": "bought",
+     "start": 22.776,
+     "end": 22.9479,
+     "probability": 0.9949
+    },
+    {
+     "text": "Instagram",
+     "start": 22.9479,
+     "end": 23.3698,
+     "probability": 0.9274
+    },
+    {
+     "text": "for",
+     "start": 23.3698,
+     "end": 23.6666,
+     "probability": 0.9966
+    },
+    {
+     "text": "one",
+     "start": 23.6666,
+     "end": 23.9323,
+     "probability": 0.3935
+    },
+    {
+     "text": "billion",
+     "start": 23.9323,
+     "end": 24.2916,
+     "probability": 0.9854
+    },
+    {
+     "text": "dollars.",
+     "start": 24.2916,
+     "end": 24.6041,
+     "probability": 0.9939
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 743,
+   "b": 886,
+   "text": "A tiny team of 13 people had just sold their app to one of the biggest tech companies in the world.",
+   "words": [
+    {
+     "text": "A",
+     "start": 24.7656,
+     "end": 24.9688,
+     "probability": 0.8412
+    },
+    {
+     "text": "tiny",
+     "start": 24.9688,
+     "end": 25.2188,
+     "probability": 0.992
+    },
+    {
+     "text": "team",
+     "start": 25.2188,
+     "end": 25.4844,
+     "probability": 0.9961
+    },
+    {
+     "text": "of",
+     "start": 25.4844,
+     "end": 25.625,
+     "probability": 0.9971
+    },
+    {
+     "text": "13",
+     "start": 25.625,
+     "end": 25.8906,
+     "probability": 0.8932
+    },
+    {
+     "text": "people",
+     "start": 25.8906,
+     "end": 26.2188,
+     "probability": 0.9931
+    },
+    {
+     "text": "had",
+     "start": 26.2188,
+     "end": 26.3906,
+     "probability": 0.9834
+    },
+    {
+     "text": "just",
+     "start": 26.3906,
+     "end": 26.5781,
+     "probability": 0.9896
+    },
+    {
+     "text": "sold",
+     "start": 26.5781,
+     "end": 26.7969,
+     "probability": 0.9994
+    },
+    {
+     "text": "their",
+     "start": 26.7969,
+     "end": 26.9531,
+     "probability": 0.995
+    },
+    {
+     "text": "app",
+     "start": 26.9531,
+     "end": 27.1562,
+     "probability": 0.9835
+    },
+    {
+     "text": "to",
+     "start": 27.1562,
+     "end": 27.3125,
+     "probability": 0.9954
+    },
+    {
+     "text": "one",
+     "start": 27.3125,
+     "end": 27.4219,
+     "probability": 0.9943
+    },
+    {
+     "text": "of",
+     "start": 27.4219,
+     "end": 27.4844,
+     "probability": 0.9932
+    },
+    {
+     "text": "the",
+     "start": 27.4844,
+     "end": 27.5938,
+     "probability": 0.9966
+    },
+    {
+     "text": "biggest",
+     "start": 27.5938,
+     "end": 27.7969,
+     "probability": 0.997
+    },
+    {
+     "text": "tech",
+     "start": 27.7969,
+     "end": 28.0312,
+     "probability": 0.9978
+    },
+    {
+     "text": "companies",
+     "start": 28.0312,
+     "end": 28.3125,
+     "probability": 0.9983
+    },
+    {
+     "text": "in",
+     "start": 28.3125,
+     "end": 28.4844,
+     "probability": 0.9983
+    },
+    {
+     "text": "the",
+     "start": 28.4844,
+     "end": 28.5625,
+     "probability": 0.9993
+    },
+    {
+     "text": "world.",
+     "start": 28.5625,
+     "end": 28.7031,
+     "probability": 0.9984
+    }
+   ]
+  }
+ ],
+ "speed": 1.28
+}

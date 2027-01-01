@@ -1,0 +1,850 @@
+{
+ "fps": 30,
+ "totalFrames": 1574,
+ "duration": 52.46666666666667,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 116,
+   "text": "IShowSpeed just won Streamer of the Year for the THIRD time...",
+   "words": [
+    {
+     "text": "IShowSpeed",
+     "start": 0.0,
+     "end": 0.68
+    },
+    {
+     "text": "just",
+     "start": 0.68,
+     "end": 0.92
+    },
+    {
+     "text": "won",
+     "start": 0.92,
+     "end": 1.22
+    },
+    {
+     "text": "Streamer",
+     "start": 1.22,
+     "end": 1.72
+    },
+    {
+     "text": "of",
+     "start": 1.72,
+     "end": 1.82
+    },
+    {
+     "text": "the",
+     "start": 1.82,
+     "end": 1.96
+    },
+    {
+     "text": "Year",
+     "start": 1.96,
+     "end": 2.14
+    },
+    {
+     "text": "for",
+     "start": 2.14,
+     "end": 2.36
+    },
+    {
+     "text": "the",
+     "start": 2.36,
+     "end": 2.52
+    },
+    {
+     "text": "THIRD",
+     "start": 2.52,
+     "end": 2.94
+    },
+    {
+     "text": "time...",
+     "start": 2.94,
+     "end": 3.54
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 116,
+   "b": 223,
+   "text": "But what he said while accepting it surprised everyone!",
+   "words": [
+    {
+     "text": "But",
+     "start": 3.98,
+     "end": 4.34
+    },
+    {
+     "text": "what",
+     "start": 4.34,
+     "end": 4.46
+    },
+    {
+     "text": "he",
+     "start": 4.46,
+     "end": 4.58
+    },
+    {
+     "text": "said",
+     "start": 4.58,
+     "end": 4.84
+    },
+    {
+     "text": "while",
+     "start": 4.84,
+     "end": 5.02
+    },
+    {
+     "text": "accepting",
+     "start": 5.02,
+     "end": 5.5
+    },
+    {
+     "text": "it",
+     "start": 5.5,
+     "end": 5.78
+    },
+    {
+     "text": "surprised",
+     "start": 5.78,
+     "end": 6.2
+    },
+    {
+     "text": "everyone!",
+     "start": 6.2,
+     "end": 6.94
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 223,
+   "b": 286,
+   "text": "He started speaking Indonesian.",
+   "words": [
+    {
+     "text": "He",
+     "start": 7.52,
+     "end": 7.64
+    },
+    {
+     "text": "started",
+     "start": 7.64,
+     "end": 7.94
+    },
+    {
+     "text": "speaking",
+     "start": 7.94,
+     "end": 8.4
+    },
+    {
+     "text": "Indonesian.",
+     "start": 8.4,
+     "end": 8.92
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 286,
+   "b": 330,
+   "text": "And there's a reason.",
+   "words": [
+    {
+     "text": "And",
+     "start": 9.62,
+     "end": 9.76
+    },
+    {
+     "text": "there's",
+     "start": 9.76,
+     "end": 10.0
+    },
+    {
+     "text": "a",
+     "start": 10.0,
+     "end": 10.12
+    },
+    {
+     "text": "reason.",
+     "start": 10.12,
+     "end": 10.44
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 330,
+   "b": 398,
+   "text": "Rewind to September 2024.",
+   "words": [
+    {
+     "text": "Rewind",
+     "start": 11.1,
+     "end": 11.38
+    },
+    {
+     "text": "to",
+     "start": 11.38,
+     "end": 11.54
+    },
+    {
+     "text": "September",
+     "start": 11.54,
+     "end": 11.94
+    },
+    {
+     "text": "2024.",
+     "start": 11.94,
+     "end": 12.66
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 398,
+   "b": 505,
+   "text": "When Speed visited Indonesia, the crowds were INSANE!",
+   "words": [
+    {
+     "text": "When",
+     "start": 13.36,
+     "end": 13.5
+    },
+    {
+     "text": "Speed",
+     "start": 13.5,
+     "end": 13.76
+    },
+    {
+     "text": "visited",
+     "start": 13.76,
+     "end": 14.14
+    },
+    {
+     "text": "Indonesia,",
+     "start": 14.14,
+     "end": 14.68
+    },
+    {
+     "text": "the",
+     "start": 15.02,
+     "end": 15.08
+    },
+    {
+     "text": "crowds",
+     "start": 15.08,
+     "end": 15.4
+    },
+    {
+     "text": "were",
+     "start": 15.4,
+     "end": 15.72
+    },
+    {
+     "text": "INSANE!",
+     "start": 15.72,
+     "end": 16.36
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 505,
+   "b": 588,
+   "text": "His livestream hit over ONE MILLION viewers,",
+   "words": [
+    {
+     "text": "His",
+     "start": 16.92,
+     "end": 17.06
+    },
+    {
+     "text": "livestream",
+     "start": 17.06,
+     "end": 17.54
+    },
+    {
+     "text": "hit",
+     "start": 17.54,
+     "end": 17.78
+    },
+    {
+     "text": "over",
+     "start": 17.78,
+     "end": 18.06
+    },
+    {
+     "text": "ONE",
+     "start": 18.06,
+     "end": 18.44
+    },
+    {
+     "text": "MILLION",
+     "start": 18.44,
+     "end": 18.9
+    },
+    {
+     "text": "viewers,",
+     "start": 18.9,
+     "end": 19.42
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 588,
+   "b": 721,
+   "text": "and for once, the guy who screams at everything couldn't hold back his tears.",
+   "words": [
+    {
+     "text": "and",
+     "start": 19.7,
+     "end": 19.82
+    },
+    {
+     "text": "for",
+     "start": 19.82,
+     "end": 19.96
+    },
+    {
+     "text": "once,",
+     "start": 19.96,
+     "end": 20.3
+    },
+    {
+     "text": "the",
+     "start": 20.58,
+     "end": 20.63
+    },
+    {
+     "text": "guy",
+     "start": 20.62,
+     "end": 20.8
+    },
+    {
+     "text": "who",
+     "start": 20.8,
+     "end": 20.98
+    },
+    {
+     "text": "screams",
+     "start": 20.98,
+     "end": 21.28
+    },
+    {
+     "text": "at",
+     "start": 21.28,
+     "end": 21.46
+    },
+    {
+     "text": "everything",
+     "start": 21.46,
+     "end": 22.06
+    },
+    {
+     "text": "couldn't",
+     "start": 22.06,
+     "end": 22.52
+    },
+    {
+     "text": "hold",
+     "start": 22.52,
+     "end": 22.72
+    },
+    {
+     "text": "back",
+     "start": 22.72,
+     "end": 22.94
+    },
+    {
+     "text": "his",
+     "start": 22.94,
+     "end": 23.14
+    },
+    {
+     "text": "tears.",
+     "start": 23.14,
+     "end": 23.42
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 721,
+   "b": 769,
+   "text": "He actually started crying.",
+   "words": [
+    {
+     "text": "He",
+     "start": 24.12,
+     "end": 24.43
+    },
+    {
+     "text": "actually",
+     "start": 24.43,
+     "end": 24.87
+    },
+    {
+     "text": "started",
+     "start": 24.87,
+     "end": 25.29
+    },
+    {
+     "text": "crying.",
+     "start": 25.29,
+     "end": 25.75
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 769,
+   "b": 939,
+   "text": "So after winning the biggest streaming award again, he didn't just say thank you in English.",
+   "words": [
+    {
+     "text": "So",
+     "start": 25.75,
+     "end": 26.63
+    },
+    {
+     "text": "after",
+     "start": 26.77,
+     "end": 27.01
+    },
+    {
+     "text": "winning",
+     "start": 27.01,
+     "end": 27.21
+    },
+    {
+     "text": "the",
+     "start": 27.21,
+     "end": 27.43
+    },
+    {
+     "text": "biggest",
+     "start": 27.43,
+     "end": 27.81
+    },
+    {
+     "text": "streaming",
+     "start": 27.81,
+     "end": 28.13
+    },
+    {
+     "text": "award",
+     "start": 28.13,
+     "end": 28.51
+    },
+    {
+     "text": "again,",
+     "start": 28.51,
+     "end": 28.91
+    },
+    {
+     "text": "he",
+     "start": 29.33,
+     "end": 29.41
+    },
+    {
+     "text": "didn't",
+     "start": 29.41,
+     "end": 29.59
+    },
+    {
+     "text": "just",
+     "start": 29.59,
+     "end": 29.77
+    },
+    {
+     "text": "say",
+     "start": 29.77,
+     "end": 29.95
+    },
+    {
+     "text": "thank",
+     "start": 29.95,
+     "end": 30.21
+    },
+    {
+     "text": "you",
+     "start": 30.21,
+     "end": 30.39
+    },
+    {
+     "text": "in",
+     "start": 30.39,
+     "end": 30.51
+    },
+    {
+     "text": "English.",
+     "start": 30.51,
+     "end": 30.79
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 939,
+   "b": 987,
+   "text": "He said in Indonesian:",
+   "words": [
+    {
+     "text": "He",
+     "start": 31.39,
+     "end": 31.51
+    },
+    {
+     "text": "said",
+     "start": 31.51,
+     "end": 31.73
+    },
+    {
+     "text": "in",
+     "start": 31.73,
+     "end": 31.87
+    },
+    {
+     "text": "Indonesian:",
+     "start": 31.87,
+     "end": 32.33
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 987,
+   "b": 1155,
+   "text": "\"You've been with me from the beginning. You're not just fans. You're my family. I love you all.\"",
+   "words": [
+    {
+     "text": "\"You've",
+     "start": 33.01,
+     "end": 33.25
+    },
+    {
+     "text": "been",
+     "start": 33.25,
+     "end": 33.37
+    },
+    {
+     "text": "with",
+     "start": 33.37,
+     "end": 33.55
+    },
+    {
+     "text": "me",
+     "start": 33.55,
+     "end": 33.73
+    },
+    {
+     "text": "from",
+     "start": 33.73,
+     "end": 33.89
+    },
+    {
+     "text": "the",
+     "start": 33.89,
+     "end": 34.05
+    },
+    {
+     "text": "beginning.",
+     "start": 34.05,
+     "end": 34.35
+    },
+    {
+     "text": "You're",
+     "start": 34.85,
+     "end": 35.01
+    },
+    {
+     "text": "not",
+     "start": 35.01,
+     "end": 35.15
+    },
+    {
+     "text": "just",
+     "start": 35.15,
+     "end": 35.35
+    },
+    {
+     "text": "fans.",
+     "start": 35.35,
+     "end": 35.69
+    },
+    {
+     "text": "You're",
+     "start": 36.21,
+     "end": 36.31
+    },
+    {
+     "text": "my",
+     "start": 36.31,
+     "end": 36.43
+    },
+    {
+     "text": "family.",
+     "start": 36.43,
+     "end": 36.77
+    },
+    {
+     "text": "I",
+     "start": 37.33,
+     "end": 37.47
+    },
+    {
+     "text": "love",
+     "start": 37.47,
+     "end": 37.65
+    },
+    {
+     "text": "you",
+     "start": 37.65,
+     "end": 37.85
+    },
+    {
+     "text": "all.\"",
+     "start": 37.85,
+     "end": 38.13
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 1155,
+   "b": 1302,
+   "text": "And just like that, two years later, he remembered the country that made him feel so loved.",
+   "words": [
+    {
+     "text": "And",
+     "start": 38.61,
+     "end": 38.73
+    },
+    {
+     "text": "just",
+     "start": 38.73,
+     "end": 38.91
+    },
+    {
+     "text": "like",
+     "start": 38.91,
+     "end": 39.11
+    },
+    {
+     "text": "that,",
+     "start": 39.11,
+     "end": 39.39
+    },
+    {
+     "text": "two",
+     "start": 39.67,
+     "end": 39.83
+    },
+    {
+     "text": "years",
+     "start": 39.83,
+     "end": 40.05
+    },
+    {
+     "text": "later,",
+     "start": 40.05,
+     "end": 40.41
+    },
+    {
+     "text": "he",
+     "start": 40.65,
+     "end": 40.73
+    },
+    {
+     "text": "remembered",
+     "start": 40.73,
+     "end": 41.09
+    },
+    {
+     "text": "the",
+     "start": 41.09,
+     "end": 41.31
+    },
+    {
+     "text": "country",
+     "start": 41.31,
+     "end": 41.57
+    },
+    {
+     "text": "that",
+     "start": 41.57,
+     "end": 41.77
+    },
+    {
+     "text": "made",
+     "start": 41.77,
+     "end": 41.93
+    },
+    {
+     "text": "him",
+     "start": 41.93,
+     "end": 42.09
+    },
+    {
+     "text": "feel",
+     "start": 42.09,
+     "end": 42.27
+    },
+    {
+     "text": "so",
+     "start": 42.27,
+     "end": 42.59
+    },
+    {
+     "text": "loved.",
+     "start": 42.59,
+     "end": 42.97
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "a": 1302,
+   "b": 1398,
+   "text": "Three consecutive wins! Millions of fans!",
+   "words": [
+    {
+     "text": "Three",
+     "start": 43.49,
+     "end": 43.73
+    },
+    {
+     "text": "consecutive",
+     "start": 43.73,
+     "end": 44.27
+    },
+    {
+     "text": "wins!",
+     "start": 44.27,
+     "end": 44.75
+    },
+    {
+     "text": "Millions",
+     "start": 45.23,
+     "end": 45.39
+    },
+    {
+     "text": "of",
+     "start": 45.39,
+     "end": 45.77
+    },
+    {
+     "text": "fans!",
+     "start": 45.77,
+     "end": 46.13
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "a": 1398,
+   "b": 1574,
+   "text": "But sometimes, the most powerful thing you can do is remember the people who were there for you.",
+   "words": [
+    {
+     "text": "But",
+     "start": 46.71,
+     "end": 46.83
+    },
+    {
+     "text": "sometimes,",
+     "start": 46.83,
+     "end": 47.25
+    },
+    {
+     "text": "the",
+     "start": 47.61,
+     "end": 47.71
+    },
+    {
+     "text": "most",
+     "start": 47.71,
+     "end": 47.89
+    },
+    {
+     "text": "powerful",
+     "start": 47.89,
+     "end": 48.27
+    },
+    {
+     "text": "thing",
+     "start": 48.27,
+     "end": 48.55
+    },
+    {
+     "text": "you",
+     "start": 48.55,
+     "end": 48.71
+    },
+    {
+     "text": "can",
+     "start": 48.71,
+     "end": 48.87
+    },
+    {
+     "text": "do",
+     "start": 48.87,
+     "end": 49.09
+    },
+    {
+     "text": "is",
+     "start": 49.09,
+     "end": 49.39
+    },
+    {
+     "text": "remember",
+     "start": 49.39,
+     "end": 49.71
+    },
+    {
+     "text": "the",
+     "start": 49.71,
+     "end": 49.93
+    },
+    {
+     "text": "people",
+     "start": 49.93,
+     "end": 50.17
+    },
+    {
+     "text": "who",
+     "start": 50.17,
+     "end": 50.41
+    },
+    {
+     "text": "were",
+     "start": 50.41,
+     "end": 50.53
+    },
+    {
+     "text": "there",
+     "start": 50.53,
+     "end": 50.71
+    },
+    {
+     "text": "for",
+     "start": 50.71,
+     "end": 50.85
+    },
+    {
+     "text": "you.",
+     "start": 50.85,
+     "end": 51.07
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,731 @@
+{
+ "fps": 30,
+ "totalFrames": 1299,
+ "duration": 43.3,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 100,
+   "text": "Why are almost all school buses bright yellow?",
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "are",
+     "start": 0.36,
+     "end": 0.54
+    },
+    {
+     "text": "almost",
+     "start": 0.54,
+     "end": 0.84
+    },
+    {
+     "text": "all",
+     "start": 0.84,
+     "end": 1.3
+    },
+    {
+     "text": "school",
+     "start": 1.3,
+     "end": 1.64
+    },
+    {
+     "text": "buses",
+     "start": 1.64,
+     "end": 1.94
+    },
+    {
+     "text": "bright",
+     "start": 1.94,
+     "end": 2.38
+    },
+    {
+     "text": "yellow?",
+     "start": 2.38,
+     "end": 2.72
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 100,
+   "b": 204,
+   "text": "This color exists because of a nightmare every parent has:",
+   "words": [
+    {
+     "text": "This",
+     "start": 3.42,
+     "end": 3.64
+    },
+    {
+     "text": "color",
+     "start": 3.64,
+     "end": 3.88
+    },
+    {
+     "text": "exists",
+     "start": 3.88,
+     "end": 4.32
+    },
+    {
+     "text": "because",
+     "start": 4.32,
+     "end": 4.72
+    },
+    {
+     "text": "of",
+     "start": 4.72,
+     "end": 4.86
+    },
+    {
+     "text": "a",
+     "start": 4.86,
+     "end": 5.02
+    },
+    {
+     "text": "nightmare",
+     "start": 5.02,
+     "end": 5.38
+    },
+    {
+     "text": "every",
+     "start": 5.38,
+     "end": 5.9
+    },
+    {
+     "text": "parent",
+     "start": 5.9,
+     "end": 6.22
+    },
+    {
+     "text": "has:",
+     "start": 6.22,
+     "end": 6.7
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 204,
+   "b": 328,
+   "text": "their child stepping off a bus, and a driver not seeing them in time.",
+   "words": [
+    {
+     "text": "their",
+     "start": 6.9,
+     "end": 7.26
+    },
+    {
+     "text": "child",
+     "start": 7.26,
+     "end": 7.58
+    },
+    {
+     "text": "stepping",
+     "start": 7.58,
+     "end": 7.98
+    },
+    {
+     "text": "off",
+     "start": 7.98,
+     "end": 8.24
+    },
+    {
+     "text": "a",
+     "start": 8.24,
+     "end": 8.4
+    },
+    {
+     "text": "bus,",
+     "start": 8.4,
+     "end": 8.6
+    },
+    {
+     "text": "and",
+     "start": 8.6,
+     "end": 8.98
+    },
+    {
+     "text": "a",
+     "start": 8.98,
+     "end": 9.16
+    },
+    {
+     "text": "driver",
+     "start": 9.16,
+     "end": 9.42
+    },
+    {
+     "text": "not",
+     "start": 9.42,
+     "end": 9.68
+    },
+    {
+     "text": "seeing",
+     "start": 9.68,
+     "end": 9.98
+    },
+    {
+     "text": "them",
+     "start": 9.98,
+     "end": 10.18
+    },
+    {
+     "text": "in",
+     "start": 10.18,
+     "end": 10.34
+    },
+    {
+     "text": "time.",
+     "start": 10.34,
+     "end": 10.6
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 328,
+   "b": 455,
+   "text": "So in 1939, one professor gathered experts to fix it.",
+   "words": [
+    {
+     "text": "So",
+     "start": 11.02,
+     "end": 11.26
+    },
+    {
+     "text": "in",
+     "start": 11.26,
+     "end": 11.46
+    },
+    {
+     "text": "1939,",
+     "start": 11.46,
+     "end": 12.2
+    },
+    {
+     "text": "one",
+     "start": 12.62,
+     "end": 12.88
+    },
+    {
+     "text": "professor",
+     "start": 12.88,
+     "end": 13.22
+    },
+    {
+     "text": "gathered",
+     "start": 13.22,
+     "end": 13.62
+    },
+    {
+     "text": "experts",
+     "start": 13.62,
+     "end": 14.16
+    },
+    {
+     "text": "to",
+     "start": 14.16,
+     "end": 14.44
+    },
+    {
+     "text": "fix",
+     "start": 14.44,
+     "end": 14.68
+    },
+    {
+     "text": "it.",
+     "start": 14.68,
+     "end": 14.96
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 455,
+   "b": 515,
+   "text": "They compared around 50 shades.",
+   "words": [
+    {
+     "text": "They",
+     "start": 15.26,
+     "end": 15.36
+    },
+    {
+     "text": "compared",
+     "start": 15.36,
+     "end": 15.68
+    },
+    {
+     "text": "around",
+     "start": 15.68,
+     "end": 16.0
+    },
+    {
+     "text": "50",
+     "start": 16.0,
+     "end": 16.46
+    },
+    {
+     "text": "shades.",
+     "start": 16.46,
+     "end": 16.88
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 515,
+   "b": 622,
+   "text": "Not for beauty. To find the one color you notice first.",
+   "words": [
+    {
+     "text": "Not",
+     "start": 17.28,
+     "end": 17.48
+    },
+    {
+     "text": "for",
+     "start": 17.48,
+     "end": 17.64
+    },
+    {
+     "text": "beauty.",
+     "start": 17.64,
+     "end": 17.94
+    },
+    {
+     "text": "To",
+     "start": 18.2,
+     "end": 18.42
+    },
+    {
+     "text": "find",
+     "start": 18.42,
+     "end": 18.64
+    },
+    {
+     "text": "the",
+     "start": 18.64,
+     "end": 18.8
+    },
+    {
+     "text": "one",
+     "start": 18.8,
+     "end": 19.16
+    },
+    {
+     "text": "color",
+     "start": 19.16,
+     "end": 19.44
+    },
+    {
+     "text": "you",
+     "start": 19.44,
+     "end": 19.68
+    },
+    {
+     "text": "notice",
+     "start": 19.68,
+     "end": 19.92
+    },
+    {
+     "text": "first.",
+     "start": 19.92,
+     "end": 20.38
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 622,
+   "b": 666,
+   "text": "The winner: yellow.",
+   "words": [
+    {
+     "text": "The",
+     "start": 20.84,
+     "end": 20.96
+    },
+    {
+     "text": "winner:",
+     "start": 20.96,
+     "end": 21.2
+    },
+    {
+     "text": "yellow.",
+     "start": 21.5,
+     "end": 21.86
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 666,
+   "b": 802,
+   "text": "Your eye catches it even at the edge of your vision, exactly where a driver isn't looking.",
+   "words": [
+    {
+     "text": "Your",
+     "start": 22.3,
+     "end": 22.48
+    },
+    {
+     "text": "eye",
+     "start": 22.48,
+     "end": 22.72
+    },
+    {
+     "text": "catches",
+     "start": 22.72,
+     "end": 23.06
+    },
+    {
+     "text": "it",
+     "start": 23.06,
+     "end": 23.3
+    },
+    {
+     "text": "even",
+     "start": 23.3,
+     "end": 23.54
+    },
+    {
+     "text": "at",
+     "start": 23.54,
+     "end": 23.7
+    },
+    {
+     "text": "the",
+     "start": 23.7,
+     "end": 23.84
+    },
+    {
+     "text": "edge",
+     "start": 23.84,
+     "end": 24.06
+    },
+    {
+     "text": "of",
+     "start": 24.06,
+     "end": 24.18
+    },
+    {
+     "text": "your",
+     "start": 24.18,
+     "end": 24.34
+    },
+    {
+     "text": "vision,",
+     "start": 24.34,
+     "end": 24.64
+    },
+    {
+     "text": "exactly",
+     "start": 24.88,
+     "end": 25.34
+    },
+    {
+     "text": "where",
+     "start": 25.34,
+     "end": 25.64
+    },
+    {
+     "text": "a",
+     "start": 25.64,
+     "end": 25.78
+    },
+    {
+     "text": "driver",
+     "start": 25.78,
+     "end": 26.08
+    },
+    {
+     "text": "isn't",
+     "start": 26.08,
+     "end": 26.5
+    },
+    {
+     "text": "looking.",
+     "start": 26.5,
+     "end": 26.84
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 802,
+   "b": 946,
+   "text": "Even the black letters were chosen for one reason: they stand out best against yellow.",
+   "words": [
+    {
+     "text": "Even",
+     "start": 26.84,
+     "end": 27.42
+    },
+    {
+     "text": "the",
+     "start": 27.42,
+     "end": 27.6
+    },
+    {
+     "text": "black",
+     "start": 27.6,
+     "end": 27.88
+    },
+    {
+     "text": "letters",
+     "start": 27.88,
+     "end": 28.2
+    },
+    {
+     "text": "were",
+     "start": 28.2,
+     "end": 28.46
+    },
+    {
+     "text": "chosen",
+     "start": 28.46,
+     "end": 28.68
+    },
+    {
+     "text": "for",
+     "start": 28.68,
+     "end": 28.98
+    },
+    {
+     "text": "one",
+     "start": 28.98,
+     "end": 29.24
+    },
+    {
+     "text": "reason:",
+     "start": 29.24,
+     "end": 29.62
+    },
+    {
+     "text": "they",
+     "start": 29.62,
+     "end": 30.08
+    },
+    {
+     "text": "stand",
+     "start": 30.08,
+     "end": 30.38
+    },
+    {
+     "text": "out",
+     "start": 30.38,
+     "end": 30.58
+    },
+    {
+     "text": "best",
+     "start": 30.58,
+     "end": 30.88
+    },
+    {
+     "text": "against",
+     "start": 30.88,
+     "end": 31.22
+    },
+    {
+     "text": "yellow.",
+     "start": 31.22,
+     "end": 31.62
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 946,
+   "b": 1029,
+   "text": "That color buys a driver one extra second.",
+   "words": [
+    {
+     "text": "That",
+     "start": 31.62,
+     "end": 32.18
+    },
+    {
+     "text": "color",
+     "start": 32.18,
+     "end": 32.46
+    },
+    {
+     "text": "buys",
+     "start": 32.46,
+     "end": 32.74
+    },
+    {
+     "text": "a",
+     "start": 32.74,
+     "end": 32.88
+    },
+    {
+     "text": "driver",
+     "start": 32.88,
+     "end": 33.16
+    },
+    {
+     "text": "one",
+     "start": 33.16,
+     "end": 33.62
+    },
+    {
+     "text": "extra",
+     "start": 33.62,
+     "end": 34.0
+    },
+    {
+     "text": "second.",
+     "start": 34.0,
+     "end": 34.4
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 1029,
+   "b": 1178,
+   "text": "And one second is the difference between a child waving goodbye... and not coming home.",
+   "words": [
+    {
+     "text": "And",
+     "start": 34.4,
+     "end": 34.9
+    },
+    {
+     "text": "one",
+     "start": 34.9,
+     "end": 35.16
+    },
+    {
+     "text": "second",
+     "start": 35.16,
+     "end": 35.52
+    },
+    {
+     "text": "is",
+     "start": 35.52,
+     "end": 35.88
+    },
+    {
+     "text": "the",
+     "start": 35.88,
+     "end": 36.04
+    },
+    {
+     "text": "difference",
+     "start": 36.04,
+     "end": 36.28
+    },
+    {
+     "text": "between",
+     "start": 36.28,
+     "end": 36.64
+    },
+    {
+     "text": "a",
+     "start": 36.64,
+     "end": 36.78
+    },
+    {
+     "text": "child",
+     "start": 36.78,
+     "end": 37.08
+    },
+    {
+     "text": "waving",
+     "start": 37.08,
+     "end": 37.42
+    },
+    {
+     "text": "goodbye...",
+     "start": 37.42,
+     "end": 37.84
+    },
+    {
+     "text": "and",
+     "start": 37.84,
+     "end": 38.5
+    },
+    {
+     "text": "not",
+     "start": 38.5,
+     "end": 38.68
+    },
+    {
+     "text": "coming",
+     "start": 38.68,
+     "end": 38.94
+    },
+    {
+     "text": "home.",
+     "start": 38.94,
+     "end": 39.38
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 1178,
+   "b": 1299,
+   "text": "Now tell me: what color was your school bus?",
+   "words": [
+    {
+     "text": "Now",
+     "start": 39.38,
+     "end": 39.84
+    },
+    {
+     "text": "tell",
+     "start": 39.84,
+     "end": 40.02
+    },
+    {
+     "text": "me:",
+     "start": 40.02,
+     "end": 40.24
+    },
+    {
+     "text": "what",
+     "start": 40.24,
+     "end": 40.66
+    },
+    {
+     "text": "color",
+     "start": 40.66,
+     "end": 40.88
+    },
+    {
+     "text": "was",
+     "start": 40.88,
+     "end": 41.06
+    },
+    {
+     "text": "your",
+     "start": 41.06,
+     "end": 41.22
+    },
+    {
+     "text": "school",
+     "start": 41.22,
+     "end": 41.5
+    },
+    {
+     "text": "bus?",
+     "start": 41.5,
+     "end": 41.76
+    }
+   ]
+  }
+ ]
+}

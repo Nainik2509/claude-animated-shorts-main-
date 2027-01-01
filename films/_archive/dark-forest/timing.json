@@ -1,0 +1,729 @@
+{
+ "fps": 30,
+ "totalFrames": 850,
+ "duration": 28.333333333333332,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 55,
+   "text": "You’re lost in a forest at night.",
+   "words": [
+    {
+     "text": "You're",
+     "start": 0.0,
+     "end": 0.3163,
+     "probability": 0.8583
+    },
+    {
+     "text": "lost",
+     "start": 0.3163,
+     "end": 0.5395,
+     "probability": 0.9599
+    },
+    {
+     "text": "in",
+     "start": 0.5395,
+     "end": 0.7256,
+     "probability": 0.9974
+    },
+    {
+     "text": "a",
+     "start": 0.7256,
+     "end": 0.8372,
+     "probability": 0.9859
+    },
+    {
+     "text": "forest",
+     "start": 0.8372,
+     "end": 1.1535,
+     "probability": 0.998
+    },
+    {
+     "text": "at",
+     "start": 1.1535,
+     "end": 1.3581,
+     "probability": 0.8484
+    },
+    {
+     "text": "night.",
+     "start": 1.3581,
+     "end": 1.5814,
+     "probability": 0.9979
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 55,
+   "b": 197,
+   "text": "You can’t see anyone, but you know others are out there, and they want to survive just like you.",
+   "words": [
+    {
+     "text": "You",
+     "start": 1.8295,
+     "end": 2.2202,
+     "probability": 0.8716
+    },
+    {
+     "text": "can't",
+     "start": 2.2202,
+     "end": 2.4807,
+     "probability": 0.9883
+    },
+    {
+     "text": "see",
+     "start": 2.4807,
+     "end": 2.5923,
+     "probability": 0.9974
+    },
+    {
+     "text": "anyone,",
+     "start": 2.5923,
+     "end": 2.9458,
+     "probability": 0.9896
+    },
+    {
+     "text": "but",
+     "start": 3.1132,
+     "end": 3.2248,
+     "probability": 0.9939
+    },
+    {
+     "text": "you",
+     "start": 3.2248,
+     "end": 3.3737,
+     "probability": 0.9439
+    },
+    {
+     "text": "know",
+     "start": 3.3737,
+     "end": 3.4853,
+     "probability": 0.9996
+    },
+    {
+     "text": "others",
+     "start": 3.8202,
+     "end": 3.8202,
+     "probability": 0.9915
+    },
+    {
+     "text": "are",
+     "start": 3.8202,
+     "end": 4.0062,
+     "probability": 0.9953
+    },
+    {
+     "text": "out",
+     "start": 4.0062,
+     "end": 4.1737,
+     "probability": 0.9976
+    },
+    {
+     "text": "there,",
+     "start": 4.1737,
+     "end": 4.4341,
+     "probability": 0.9988
+    },
+    {
+     "text": "and",
+     "start": 4.6388,
+     "end": 4.7504,
+     "probability": 0.9915
+    },
+    {
+     "text": "they",
+     "start": 4.7504,
+     "end": 4.8993,
+     "probability": 0.9982
+    },
+    {
+     "text": "want",
+     "start": 4.8993,
+     "end": 5.0667,
+     "probability": 0.9968
+    },
+    {
+     "text": "to",
+     "start": 5.0667,
+     "end": 5.2341,
+     "probability": 0.999
+    },
+    {
+     "text": "survive",
+     "start": 5.2341,
+     "end": 5.5504,
+     "probability": 0.9972
+    },
+    {
+     "text": "just",
+     "start": 5.5504,
+     "end": 5.8853,
+     "probability": 0.8228
+    },
+    {
+     "text": "like",
+     "start": 5.8853,
+     "end": 6.1458,
+     "probability": 0.9995
+    },
+    {
+     "text": "you.",
+     "start": 6.1458,
+     "end": 6.3504,
+     "probability": 0.9987
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 197,
+   "b": 244,
+   "text": "Now you hear footsteps.",
+   "words": [
+    {
+     "text": "Now",
+     "start": 6.5737,
+     "end": 7.1132,
+     "probability": 0.9468
+    },
+    {
+     "text": "you",
+     "start": 7.1132,
+     "end": 7.3923,
+     "probability": 0.6563
+    },
+    {
+     "text": "hear",
+     "start": 7.3923,
+     "end": 7.5783,
+     "probability": 0.9969
+    },
+    {
+     "text": "footsteps.",
+     "start": 7.5783,
+     "end": 7.8946,
+     "probability": 0.9661
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 244,
+   "b": 269,
+   "text": "Is it a friend?",
+   "words": [
+    {
+     "text": "Is",
+     "start": 8.124,
+     "end": 8.3659,
+     "probability": 0.659
+    },
+    {
+     "text": "it",
+     "start": 8.3659,
+     "end": 8.4589,
+     "probability": 0.9944
+    },
+    {
+     "text": "a",
+     "start": 8.4589,
+     "end": 8.5519,
+     "probability": 0.9978
+    },
+    {
+     "text": "friend?",
+     "start": 8.5519,
+     "end": 8.738,
+     "probability": 0.9794
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 269,
+   "b": 287,
+   "text": "A killer?",
+   "words": [
+    {
+     "text": "A",
+     "start": 8.9612,
+     "end": 9.1845,
+     "probability": 0.602
+    },
+    {
+     "text": "killer?",
+     "start": 9.1845,
+     "end": 9.3519,
+     "probability": 0.913
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 287,
+   "b": 318,
+   "text": "You can’t know.",
+   "words": [
+    {
+     "text": "You",
+     "start": 9.5814,
+     "end": 9.8605,
+     "probability": 0.6948
+    },
+    {
+     "text": "can't",
+     "start": 9.8605,
+     "end": 10.1581,
+     "probability": 0.9807
+    },
+    {
+     "text": "know.",
+     "start": 10.1581,
+     "end": 10.3814,
+     "probability": 0.9823
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 318,
+   "b": 390,
+   "text": "And waiting to find out could cost your life.",
+   "words": [
+    {
+     "text": "And",
+     "start": 10.6047,
+     "end": 10.8651,
+     "probability": 0.175
+    },
+    {
+     "text": "waiting",
+     "start": 10.8651,
+     "end": 11.1256,
+     "probability": 0.9749
+    },
+    {
+     "text": "to",
+     "start": 11.1256,
+     "end": 11.3116,
+     "probability": 0.9987
+    },
+    {
+     "text": "find",
+     "start": 11.3116,
+     "end": 11.4791,
+     "probability": 0.9982
+    },
+    {
+     "text": "out",
+     "start": 11.4791,
+     "end": 11.7209,
+     "probability": 0.9983
+    },
+    {
+     "text": "could",
+     "start": 11.7209,
+     "end": 11.9442,
+     "probability": 0.9661
+    },
+    {
+     "text": "cost",
+     "start": 11.9442,
+     "end": 12.3163,
+     "probability": 0.9986
+    },
+    {
+     "text": "your",
+     "start": 12.3163,
+     "end": 12.5023,
+     "probability": 0.9936
+    },
+    {
+     "text": "life.",
+     "start": 12.5023,
+     "end": 12.7628,
+     "probability": 0.999
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 390,
+   "b": 493,
+   "text": "So the safest choices are to attack first or hide completely.",
+   "words": [
+    {
+     "text": "So",
+     "start": 12.9923,
+     "end": 13.2341,
+     "probability": 0.7531
+    },
+    {
+     "text": "the",
+     "start": 13.2341,
+     "end": 13.4016,
+     "probability": 0.7819
+    },
+    {
+     "text": "safest",
+     "start": 13.4016,
+     "end": 13.6248,
+     "probability": 0.9975
+    },
+    {
+     "text": "choices",
+     "start": 13.6248,
+     "end": 13.9597,
+     "probability": 0.978
+    },
+    {
+     "text": "are",
+     "start": 13.9597,
+     "end": 14.3504,
+     "probability": 0.9958
+    },
+    {
+     "text": "to",
+     "start": 14.3504,
+     "end": 14.5365,
+     "probability": 0.9931
+    },
+    {
+     "text": "attack",
+     "start": 14.5365,
+     "end": 14.8527,
+     "probability": 0.9848
+    },
+    {
+     "text": "first",
+     "start": 14.8527,
+     "end": 15.1504,
+     "probability": 0.9911
+    },
+    {
+     "text": "or",
+     "start": 15.1504,
+     "end": 15.4667,
+     "probability": 0.8366
+    },
+    {
+     "text": "hide",
+     "start": 15.4667,
+     "end": 15.7272,
+     "probability": 0.9927
+    },
+    {
+     "text": "completely.",
+     "start": 15.7272,
+     "end": 16.2109,
+     "probability": 0.9974
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 493,
+   "b": 554,
+   "text": "You see, space could work the same way.",
+   "words": [
+    {
+     "text": "You",
+     "start": 16.4341,
+     "end": 16.676,
+     "probability": 0.9074
+    },
+    {
+     "text": "see,",
+     "start": 16.676,
+     "end": 16.862,
+     "probability": 0.9978
+    },
+    {
+     "text": "space",
+     "start": 17.2713,
+     "end": 17.3458,
+     "probability": 0.9915
+    },
+    {
+     "text": "could",
+     "start": 17.3458,
+     "end": 17.569,
+     "probability": 0.9755
+    },
+    {
+     "text": "work",
+     "start": 17.569,
+     "end": 17.7365,
+     "probability": 0.9982
+    },
+    {
+     "text": "the",
+     "start": 17.7365,
+     "end": 17.9039,
+     "probability": 0.9943
+    },
+    {
+     "text": "same",
+     "start": 17.9039,
+     "end": 18.09,
+     "probability": 0.9992
+    },
+    {
+     "text": "way.",
+     "start": 18.09,
+     "end": 18.3504,
+     "probability": 0.9973
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 554,
+   "b": 676,
+   "text": "Every civilization is a stranger in the dark, with no way to know another’s intentions.",
+   "words": [
+    {
+     "text": "Every",
+     "start": 18.4807,
+     "end": 18.8341,
+     "probability": 0.794
+    },
+    {
+     "text": "civilization",
+     "start": 18.8341,
+     "end": 19.2062,
+     "probability": 0.949
+    },
+    {
+     "text": "is",
+     "start": 19.2062,
+     "end": 19.5783,
+     "probability": 0.9972
+    },
+    {
+     "text": "a",
+     "start": 19.5783,
+     "end": 19.7272,
+     "probability": 0.996
+    },
+    {
+     "text": "stranger",
+     "start": 19.7272,
+     "end": 19.9504,
+     "probability": 0.9877
+    },
+    {
+     "text": "in",
+     "start": 19.9504,
+     "end": 20.1737,
+     "probability": 0.9944
+    },
+    {
+     "text": "the",
+     "start": 20.1737,
+     "end": 20.2853,
+     "probability": 0.9995
+    },
+    {
+     "text": "dark,",
+     "start": 20.2853,
+     "end": 20.5272,
+     "probability": 0.9968
+    },
+    {
+     "text": "with",
+     "start": 20.7318,
+     "end": 20.862,
+     "probability": 0.9956
+    },
+    {
+     "text": "no",
+     "start": 20.862,
+     "end": 21.1411,
+     "probability": 0.9982
+    },
+    {
+     "text": "way",
+     "start": 21.1411,
+     "end": 21.3086,
+     "probability": 0.9983
+    },
+    {
+     "text": "to",
+     "start": 21.3086,
+     "end": 21.4388,
+     "probability": 0.9977
+    },
+    {
+     "text": "know",
+     "start": 21.4388,
+     "end": 21.5876,
+     "probability": 0.9939
+    },
+    {
+     "text": "another's",
+     "start": 21.5876,
+     "end": 21.9969,
+     "probability": 0.9784
+    },
+    {
+     "text": "intentions.",
+     "start": 21.9969,
+     "end": 22.3132,
+     "probability": 0.9958
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 676,
+   "b": 713,
+   "text": "So they stay silent.",
+   "words": [
+    {
+     "text": "So",
+     "start": 22.5426,
+     "end": 22.8403,
+     "probability": 0.4243
+    },
+    {
+     "text": "they",
+     "start": 22.8403,
+     "end": 23.0263,
+     "probability": 0.7544
+    },
+    {
+     "text": "stay",
+     "start": 23.0263,
+     "end": 23.231,
+     "probability": 0.9879
+    },
+    {
+     "text": "silent.",
+     "start": 23.231,
+     "end": 23.5473,
+     "probability": 0.9989
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 713,
+   "b": 757,
+   "text": "Maybe that’s why we hear nothing.",
+   "words": [
+    {
+     "text": "Maybe",
+     "start": 23.783,
+     "end": 24.0807,
+     "probability": 0.8357
+    },
+    {
+     "text": "that's",
+     "start": 24.0807,
+     "end": 24.3783,
+     "probability": 0.9882
+    },
+    {
+     "text": "why",
+     "start": 24.3783,
+     "end": 24.49,
+     "probability": 0.9991
+    },
+    {
+     "text": "we",
+     "start": 24.49,
+     "end": 24.6202,
+     "probability": 0.998
+    },
+    {
+     "text": "hear",
+     "start": 24.6202,
+     "end": 24.7504,
+     "probability": 0.9936
+    },
+    {
+     "text": "nothing.",
+     "start": 24.7504,
+     "end": 24.9923,
+     "probability": 0.9761
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 757,
+   "b": 784,
+   "text": "We’re not alone.",
+   "words": [
+    {
+     "text": "We're",
+     "start": 25.2403,
+     "end": 25.5193,
+     "probability": 0.8797
+    },
+    {
+     "text": "not",
+     "start": 25.5193,
+     "end": 25.6496,
+     "probability": 0.9756
+    },
+    {
+     "text": "alone.",
+     "start": 25.6496,
+     "end": 25.8914,
+     "probability": 0.999
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "a": 784,
+   "b": 850,
+   "text": "We’re just the only ones shouting.",
+   "words": [
+    {
+     "text": "We're",
+     "start": 26.1395,
+     "end": 26.4372,
+     "probability": 0.8809
+    },
+    {
+     "text": "just",
+     "start": 26.4372,
+     "end": 26.5302,
+     "probability": 0.9892
+    },
+    {
+     "text": "the",
+     "start": 26.5302,
+     "end": 26.6977,
+     "probability": 0.9969
+    },
+    {
+     "text": "only",
+     "start": 26.6977,
+     "end": 26.9581,
+     "probability": 0.9918
+    },
+    {
+     "text": "ones",
+     "start": 26.9581,
+     "end": 27.2558,
+     "probability": 0.9786
+    },
+    {
+     "text": "shouting.",
+     "start": 27.2558,
+     "end": 27.5163,
+     "probability": 0.9889
+    }
+   ]
+  }
+ ],
+ "speed": 1.075
+}

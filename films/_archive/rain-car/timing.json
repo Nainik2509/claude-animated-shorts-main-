@@ -1,0 +1,958 @@
+{
+ "fps": 30,
+ "totalFrames": 1365,
+ "duration": 45.5,
+ "speed": 1.0,
+ "voice": "owner's ElevenLabs take (the_rain_car.mp3), gaps >.25 s trimmed, atempo 1.06; 0.42 s silence trimmed after line 1 (exhale kept)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 89,
+   "text": "I was stuck outside in a storm.",
+   "words": [
+    {
+     "text": "I",
+     "start": 0.0,
+     "end": 0.9434
+    },
+    {
+     "text": "was",
+     "start": 0.9434,
+     "end": 1.0377
+    },
+    {
+     "text": "stuck",
+     "start": 1.0377,
+     "end": 1.3019
+    },
+    {
+     "text": "outside",
+     "start": 1.3019,
+     "end": 1.717
+    },
+    {
+     "text": "in",
+     "start": 1.717,
+     "end": 1.8679
+    },
+    {
+     "text": "a",
+     "start": 1.8679,
+     "end": 2.0
+    },
+    {
+     "text": "storm.",
+     "start": 2.0,
+     "end": 2.3774
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 89,
+   "b": 164,
+   "text": "It was so dark I could barely see the road.",
+   "words": [
+    {
+     "text": "It",
+     "start": 3.0706,
+     "end": 3.1177
+    },
+    {
+     "text": "was",
+     "start": 3.0894,
+     "end": 3.5423
+    },
+    {
+     "text": "so",
+     "start": 3.5423,
+     "end": 3.8064
+    },
+    {
+     "text": "dark",
+     "start": 3.8064,
+     "end": 4.0517
+    },
+    {
+     "text": "I",
+     "start": 4.0517,
+     "end": 4.2026
+    },
+    {
+     "text": "could",
+     "start": 4.2026,
+     "end": 4.297
+    },
+    {
+     "text": "barely",
+     "start": 4.297,
+     "end": 4.6366
+    },
+    {
+     "text": "see",
+     "start": 4.6366,
+     "end": 4.9196
+    },
+    {
+     "text": "the",
+     "start": 4.9196,
+     "end": 5.0706
+    },
+    {
+     "text": "road.",
+     "start": 5.0706,
+     "end": 5.3158
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 164,
+   "b": 232,
+   "text": "Then this car slowly rolled up beside me.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 5.5517,
+     "end": 5.5989
+    },
+    {
+     "text": "this",
+     "start": 5.5894,
+     "end": 5.8158
+    },
+    {
+     "text": "car",
+     "start": 5.8158,
+     "end": 6.08
+    },
+    {
+     "text": "slowly",
+     "start": 6.08,
+     "end": 6.5517
+    },
+    {
+     "text": "rolled",
+     "start": 6.5517,
+     "end": 6.8913
+    },
+    {
+     "text": "up",
+     "start": 6.8913,
+     "end": 7.0611
+    },
+    {
+     "text": "beside",
+     "start": 7.0611,
+     "end": 7.3819
+    },
+    {
+     "text": "me.",
+     "start": 7.3819,
+     "end": 7.6083
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 232,
+   "b": 318,
+   "text": "I jumped into the back seat and slammed the door. Thanks, man.",
+   "words": [
+    {
+     "text": "I",
+     "start": 7.8442,
+     "end": 7.9196
+    },
+    {
+     "text": "jumped",
+     "start": 7.9196,
+     "end": 8.1083
+    },
+    {
+     "text": "into",
+     "start": 8.1083,
+     "end": 8.3158
+    },
+    {
+     "text": "the",
+     "start": 8.3158,
+     "end": 8.4479
+    },
+    {
+     "text": "back",
+     "start": 8.4479,
+     "end": 8.6366
+    },
+    {
+     "text": "seat",
+     "start": 8.6366,
+     "end": 8.8442
+    },
+    {
+     "text": "and",
+     "start": 8.8442,
+     "end": 9.0517
+    },
+    {
+     "text": "slammed",
+     "start": 9.0517,
+     "end": 9.3536
+    },
+    {
+     "text": "the",
+     "start": 9.3536,
+     "end": 9.5423
+    },
+    {
+     "text": "door.",
+     "start": 9.5423,
+     "end": 9.7309
+    },
+    {
+     "text": "Thanks,",
+     "start": 9.9668,
+     "end": 10.2309
+    },
+    {
+     "text": "man.",
+     "start": 10.2309,
+     "end": 10.4762
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 318,
+   "b": 449,
+   "text": "I'm completely soaked. Nobody answered. I leaned forward. The front seats were empty.",
+   "words": [
+    {
+     "text": "I'm",
+     "start": 10.7121,
+     "end": 10.8819
+    },
+    {
+     "text": "completely",
+     "start": 10.8819,
+     "end": 11.297
+    },
+    {
+     "text": "soaked.",
+     "start": 11.297,
+     "end": 11.7687
+    },
+    {
+     "text": "Nobody",
+     "start": 12.0045,
+     "end": 12.2687
+    },
+    {
+     "text": "answered.",
+     "start": 12.2687,
+     "end": 12.646
+    },
+    {
+     "text": "I",
+     "start": 12.8819,
+     "end": 12.9951
+    },
+    {
+     "text": "leaned",
+     "start": 12.9951,
+     "end": 13.146
+    },
+    {
+     "text": "forward.",
+     "start": 13.146,
+     "end": 13.5234
+    },
+    {
+     "text": "The",
+     "start": 13.7592,
+     "end": 13.8347
+    },
+    {
+     "text": "front",
+     "start": 13.8347,
+     "end": 14.0234
+    },
+    {
+     "text": "seats",
+     "start": 14.0234,
+     "end": 14.3064
+    },
+    {
+     "text": "were",
+     "start": 14.3064,
+     "end": 14.514
+    },
+    {
+     "text": "empty.",
+     "start": 14.514,
+     "end": 14.8158
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 449,
+   "b": 540,
+   "text": "I checked the dashboard. The engine was off, but we were still moving.",
+   "words": [
+    {
+     "text": "I",
+     "start": 15.0517,
+     "end": 15.1649
+    },
+    {
+     "text": "checked",
+     "start": 15.1649,
+     "end": 15.3347
+    },
+    {
+     "text": "the",
+     "start": 15.3347,
+     "end": 15.4857
+    },
+    {
+     "text": "dashboard.",
+     "start": 15.4857,
+     "end": 15.863
+    },
+    {
+     "text": "The",
+     "start": 16.0989,
+     "end": 16.146
+    },
+    {
+     "text": "engine",
+     "start": 16.1366,
+     "end": 16.3253
+    },
+    {
+     "text": "was",
+     "start": 16.3253,
+     "end": 16.5328
+    },
+    {
+     "text": "off,",
+     "start": 16.5328,
+     "end": 16.7781
+    },
+    {
+     "text": "but",
+     "start": 16.8913,
+     "end": 17.0045
+    },
+    {
+     "text": "we",
+     "start": 17.0045,
+     "end": 17.2121
+    },
+    {
+     "text": "were",
+     "start": 17.2121,
+     "end": 17.3064
+    },
+    {
+     "text": "still",
+     "start": 17.3064,
+     "end": 17.514
+    },
+    {
+     "text": "moving.",
+     "start": 17.514,
+     "end": 17.8536
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 540,
+   "b": 613,
+   "text": "Then I saw a sharp turn coming up. Hello?",
+   "words": [
+    {
+     "text": "Then",
+     "start": 18.0894,
+     "end": 18.2404
+    },
+    {
+     "text": "I",
+     "start": 18.2404,
+     "end": 18.3725
+    },
+    {
+     "text": "saw",
+     "start": 18.3725,
+     "end": 18.5234
+    },
+    {
+     "text": "a",
+     "start": 18.5234,
+     "end": 18.7309
+    },
+    {
+     "text": "sharp",
+     "start": 18.7309,
+     "end": 18.863
+    },
+    {
+     "text": "turn",
+     "start": 18.863,
+     "end": 19.1272
+    },
+    {
+     "text": "coming",
+     "start": 19.1272,
+     "end": 19.3913
+    },
+    {
+     "text": "up.",
+     "start": 19.3913,
+     "end": 19.6555
+    },
+    {
+     "text": "Hello?",
+     "start": 19.8913,
+     "end": 20.0989
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 613,
+   "b": 652,
+   "text": "Is somebody gonna steer this thing?",
+   "words": [
+    {
+     "text": "Is",
+     "start": 20.5328,
+     "end": 20.646
+    },
+    {
+     "text": "somebody",
+     "start": 20.646,
+     "end": 20.8536
+    },
+    {
+     "text": "gonna",
+     "start": 20.8536,
+     "end": 21.0989
+    },
+    {
+     "text": "steer",
+     "start": 21.0989,
+     "end": 21.3442
+    },
+    {
+     "text": "this",
+     "start": 21.3442,
+     "end": 21.5894
+    },
+    {
+     "text": "thing?",
+     "start": 21.5894,
+     "end": 21.8347
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 652,
+   "b": 778,
+   "text": "Right before we hit the curb, a hand reached through the open window and turned the wheel.",
+   "words": [
+    {
+     "text": "Right",
+     "start": 21.8347,
+     "end": 22.4762
+    },
+    {
+     "text": "before",
+     "start": 22.4762,
+     "end": 22.797
+    },
+    {
+     "text": "we",
+     "start": 22.797,
+     "end": 22.9291
+    },
+    {
+     "text": "hit",
+     "start": 22.9291,
+     "end": 23.0423
+    },
+    {
+     "text": "the",
+     "start": 23.0423,
+     "end": 23.1743
+    },
+    {
+     "text": "curb,",
+     "start": 23.1743,
+     "end": 23.4008
+    },
+    {
+     "text": "a",
+     "start": 23.6366,
+     "end": 23.6932
+    },
+    {
+     "text": "hand",
+     "start": 23.6932,
+     "end": 23.9574
+    },
+    {
+     "text": "reached",
+     "start": 23.9574,
+     "end": 24.2026
+    },
+    {
+     "text": "through",
+     "start": 24.2026,
+     "end": 24.4479
+    },
+    {
+     "text": "the",
+     "start": 24.4479,
+     "end": 24.5611
+    },
+    {
+     "text": "open",
+     "start": 24.5611,
+     "end": 24.7687
+    },
+    {
+     "text": "window",
+     "start": 24.7687,
+     "end": 25.0706
+    },
+    {
+     "text": "and",
+     "start": 25.0706,
+     "end": 25.2592
+    },
+    {
+     "text": "turned",
+     "start": 25.2592,
+     "end": 25.4857
+    },
+    {
+     "text": "the",
+     "start": 25.4857,
+     "end": 25.6555
+    },
+    {
+     "text": "wheel.",
+     "start": 25.6555,
+     "end": 25.8819
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 778,
+   "b": 853,
+   "text": "Then it disappeared. That was enough for me.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 26.0328,
+     "end": 26.5234
+    },
+    {
+     "text": "it",
+     "start": 26.5234,
+     "end": 26.8442
+    },
+    {
+     "text": "disappeared.",
+     "start": 26.8442,
+     "end": 27.2404
+    },
+    {
+     "text": "That",
+     "start": 27.4762,
+     "end": 27.6272
+    },
+    {
+     "text": "was",
+     "start": 27.6272,
+     "end": 27.7215
+    },
+    {
+     "text": "enough",
+     "start": 27.7215,
+     "end": 27.9479
+    },
+    {
+     "text": "for",
+     "start": 27.9479,
+     "end": 28.1177
+    },
+    {
+     "text": "me.",
+     "start": 28.1177,
+     "end": 28.2875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 853,
+   "b": 938,
+   "text": "I jumped out and ran into the nearest diner. Lock the door!",
+   "words": [
+    {
+     "text": "I",
+     "start": 28.5234,
+     "end": 28.6177
+    },
+    {
+     "text": "jumped",
+     "start": 28.6177,
+     "end": 28.863
+    },
+    {
+     "text": "out",
+     "start": 28.863,
+     "end": 29.1083
+    },
+    {
+     "text": "and",
+     "start": 29.1083,
+     "end": 29.297
+    },
+    {
+     "text": "ran",
+     "start": 29.297,
+     "end": 29.5234
+    },
+    {
+     "text": "into",
+     "start": 29.5234,
+     "end": 29.7309
+    },
+    {
+     "text": "the",
+     "start": 29.7309,
+     "end": 29.8442
+    },
+    {
+     "text": "nearest",
+     "start": 29.8442,
+     "end": 30.0894
+    },
+    {
+     "text": "diner.",
+     "start": 30.0894,
+     "end": 30.3913
+    },
+    {
+     "text": "Lock",
+     "start": 30.6272,
+     "end": 30.7404
+    },
+    {
+     "text": "the",
+     "start": 30.7404,
+     "end": 30.9102
+    },
+    {
+     "text": "door!",
+     "start": 30.9102,
+     "end": 31.1366
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 938,
+   "b": 981,
+   "text": "There's something wrong with that car!",
+   "words": [
+    {
+     "text": "There's",
+     "start": 31.3725,
+     "end": 31.5423
+    },
+    {
+     "text": "something",
+     "start": 31.5423,
+     "end": 31.7121
+    },
+    {
+     "text": "wrong",
+     "start": 31.7121,
+     "end": 31.9762
+    },
+    {
+     "text": "with",
+     "start": 31.9762,
+     "end": 32.1272
+    },
+    {
+     "text": "that",
+     "start": 32.1272,
+     "end": 32.297
+    },
+    {
+     "text": "car!",
+     "start": 32.297,
+     "end": 32.58
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 981,
+   "b": 1092,
+   "text": "Through the window, I saw two shadows coming toward the diner. The door opened.",
+   "words": [
+    {
+     "text": "Through",
+     "start": 32.8158,
+     "end": 32.9668
+    },
+    {
+     "text": "the",
+     "start": 32.9668,
+     "end": 33.1177
+    },
+    {
+     "text": "window,",
+     "start": 33.1177,
+     "end": 33.363
+    },
+    {
+     "text": "I",
+     "start": 33.5328,
+     "end": 33.6272
+    },
+    {
+     "text": "saw",
+     "start": 33.6272,
+     "end": 33.797
+    },
+    {
+     "text": "two",
+     "start": 33.797,
+     "end": 34.0989
+    },
+    {
+     "text": "shadows",
+     "start": 34.0989,
+     "end": 34.4951
+    },
+    {
+     "text": "coming",
+     "start": 34.4951,
+     "end": 34.7781
+    },
+    {
+     "text": "toward",
+     "start": 34.7781,
+     "end": 35.0234
+    },
+    {
+     "text": "the",
+     "start": 35.0234,
+     "end": 35.2121
+    },
+    {
+     "text": "diner.",
+     "start": 35.2121,
+     "end": 35.4385
+    },
+    {
+     "text": "The",
+     "start": 35.6743,
+     "end": 35.7687
+    },
+    {
+     "text": "door",
+     "start": 35.7687,
+     "end": 35.9574
+    },
+    {
+     "text": "opened.",
+     "start": 35.9574,
+     "end": 36.2781
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "a": 1092,
+   "b": 1228,
+   "text": "Two guys stepped inside, dripping wet and breathing hard. One looked straight at me.",
+   "words": [
+    {
+     "text": "Two",
+     "start": 36.514,
+     "end": 36.646
+    },
+    {
+     "text": "guys",
+     "start": 36.646,
+     "end": 36.9102
+    },
+    {
+     "text": "stepped",
+     "start": 36.9102,
+     "end": 37.1743
+    },
+    {
+     "text": "inside,",
+     "start": 37.1743,
+     "end": 37.6272
+    },
+    {
+     "text": "dripping",
+     "start": 37.8158,
+     "end": 38.0989
+    },
+    {
+     "text": "wet",
+     "start": 38.0989,
+     "end": 38.4008
+    },
+    {
+     "text": "and",
+     "start": 38.4008,
+     "end": 38.6272
+    },
+    {
+     "text": "breathing",
+     "start": 38.6272,
+     "end": 38.8913
+    },
+    {
+     "text": "hard.",
+     "start": 38.8913,
+     "end": 39.2687
+    },
+    {
+     "text": "One",
+     "start": 39.5045,
+     "end": 39.7309
+    },
+    {
+     "text": "looked",
+     "start": 39.7309,
+     "end": 39.9951
+    },
+    {
+     "text": "straight",
+     "start": 39.9951,
+     "end": 40.3725
+    },
+    {
+     "text": "at",
+     "start": 40.3725,
+     "end": 40.58
+    },
+    {
+     "text": "me.",
+     "start": 40.58,
+     "end": 40.7875
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "a": 1228,
+   "b": 1251,
+   "text": "There he is!",
+   "words": [
+    {
+     "text": "There",
+     "start": 41.0234,
+     "end": 41.1932
+    },
+    {
+     "text": "he",
+     "start": 41.1932,
+     "end": 41.3253
+    },
+    {
+     "text": "is!",
+     "start": 41.3253,
+     "end": 41.5706
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "a": 1251,
+   "b": 1365,
+   "text": "The idiot who climbed into our car while we were pushing it!",
+   "words": [
+    {
+     "text": "The",
+     "start": 41.8064,
+     "end": 41.9385
+    },
+    {
+     "text": "idiot",
+     "start": 41.9385,
+     "end": 42.146
+    },
+    {
+     "text": "who",
+     "start": 42.146,
+     "end": 42.3913
+    },
+    {
+     "text": "climbed",
+     "start": 42.3913,
+     "end": 42.6366
+    },
+    {
+     "text": "into",
+     "start": 42.6366,
+     "end": 42.8064
+    },
+    {
+     "text": "our",
+     "start": 42.8064,
+     "end": 42.9951
+    },
+    {
+     "text": "car",
+     "start": 42.9951,
+     "end": 43.2404
+    },
+    {
+     "text": "while",
+     "start": 43.2404,
+     "end": 43.3913
+    },
+    {
+     "text": "we",
+     "start": 43.3913,
+     "end": 43.5234
+    },
+    {
+     "text": "were",
+     "start": 43.5234,
+     "end": 43.6366
+    },
+    {
+     "text": "pushing",
+     "start": 43.6366,
+     "end": 43.8819
+    },
+    {
+     "text": "it!",
+     "start": 43.8819,
+     "end": 44.1838
+    }
+   ]
+  }
+ ]
+}

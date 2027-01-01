@@ -1,0 +1,942 @@
+{
+ "fps": 30,
+ "totalFrames": 1438,
+ "duration": 47.93333333333333,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 68,
+   "text": "Have You Ever Used Viagra? Be Honest.",
+   "words": [
+    {
+     "text": "Have",
+     "start": 0.0,
+     "end": 0.3,
+     "probability": 0.9444
+    },
+    {
+     "text": "you",
+     "start": 0.3,
+     "end": 0.42,
+     "probability": 0.9986
+    },
+    {
+     "text": "ever",
+     "start": 0.42,
+     "end": 0.58,
+     "probability": 0.9917
+    },
+    {
+     "text": "used",
+     "start": 0.58,
+     "end": 0.86,
+     "probability": 0.9961
+    },
+    {
+     "text": "Viagra?",
+     "start": 0.86,
+     "end": 1.4,
+     "probability": 0.9752
+    },
+    {
+     "text": "Be",
+     "start": 1.62,
+     "end": 1.72,
+     "probability": 0.9635
+    },
+    {
+     "text": "honest.",
+     "start": 1.72,
+     "end": 2.02,
+     "probability": 0.9732
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 68,
+   "b": 181,
+   "text": "Well, here's something interesting. Viagra was never supposed to exist.",
+   "words": [
+    {
+     "text": "Well,",
+     "start": 2.2667,
+     "end": 2.7267,
+     "probability": 0.9508
+    },
+    {
+     "text": "here's",
+     "start": 2.9467,
+     "end": 3.1667,
+     "probability": 0.9808
+    },
+    {
+     "text": "something",
+     "start": 3.1667,
+     "end": 3.3267,
+     "probability": 0.9976
+    },
+    {
+     "text": "interesting.",
+     "start": 3.3267,
+     "end": 3.7667,
+     "probability": 0.9981
+    },
+    {
+     "text": "Viagra",
+     "start": 3.9867,
+     "end": 4.3867,
+     "probability": 0.9843
+    },
+    {
+     "text": "was",
+     "start": 4.3867,
+     "end": 4.6267,
+     "probability": 0.9853
+    },
+    {
+     "text": "never",
+     "start": 4.6267,
+     "end": 4.9067,
+     "probability": 0.9898
+    },
+    {
+     "text": "supposed",
+     "start": 4.9067,
+     "end": 5.2467,
+     "probability": 0.9911
+    },
+    {
+     "text": "to",
+     "start": 5.2467,
+     "end": 5.4467,
+     "probability": 0.9995
+    },
+    {
+     "text": "exist.",
+     "start": 5.4467,
+     "end": 5.7667,
+     "probability": 0.9986
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 181,
+   "b": 333,
+   "text": "Back in the 1990s, Pfizer was testing a heart medication on a group of men in Wales.",
+   "words": [
+    {
+     "text": "Back",
+     "start": 6.0333,
+     "end": 6.5133,
+     "probability": 0.9807
+    },
+    {
+     "text": "in",
+     "start": 6.5133,
+     "end": 6.6333,
+     "probability": 0.9985
+    },
+    {
+     "text": "the",
+     "start": 6.6333,
+     "end": 6.7333,
+     "probability": 0.9984
+    },
+    {
+     "text": "1990s,",
+     "start": 6.7333,
+     "end": 7.7133,
+     "probability": 0.9366
+    },
+    {
+     "text": "Pfizer",
+     "start": 7.9333,
+     "end": 8.1533,
+     "probability": 0.9867
+    },
+    {
+     "text": "was",
+     "start": 8.1533,
+     "end": 8.3733,
+     "probability": 0.9983
+    },
+    {
+     "text": "testing",
+     "start": 8.3733,
+     "end": 8.7333,
+     "probability": 0.999
+    },
+    {
+     "text": "a",
+     "start": 8.7333,
+     "end": 8.9133,
+     "probability": 0.9952
+    },
+    {
+     "text": "heart",
+     "start": 8.9133,
+     "end": 9.1133,
+     "probability": 0.9963
+    },
+    {
+     "text": "medication",
+     "start": 9.1133,
+     "end": 9.5533,
+     "probability": 0.9987
+    },
+    {
+     "text": "on",
+     "start": 9.5533,
+     "end": 9.8133,
+     "probability": 0.9964
+    },
+    {
+     "text": "a",
+     "start": 9.8133,
+     "end": 9.8933,
+     "probability": 0.9948
+    },
+    {
+     "text": "group",
+     "start": 9.8933,
+     "end": 10.0533,
+     "probability": 0.9992
+    },
+    {
+     "text": "of",
+     "start": 10.0533,
+     "end": 10.2333,
+     "probability": 0.9979
+    },
+    {
+     "text": "men",
+     "start": 10.2333,
+     "end": 10.4333,
+     "probability": 0.9985
+    },
+    {
+     "text": "in",
+     "start": 10.4333,
+     "end": 10.5933,
+     "probability": 0.9565
+    },
+    {
+     "text": "Wales.",
+     "start": 10.5933,
+     "end": 10.8533,
+     "probability": 0.9593
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 333,
+   "b": 379,
+   "text": "But the drug wasn't working.",
+   "words": [
+    {
+     "text": "But",
+     "start": 11.1,
+     "end": 11.32,
+     "probability": 0.7462
+    },
+    {
+     "text": "the",
+     "start": 11.32,
+     "end": 11.44,
+     "probability": 0.9901
+    },
+    {
+     "text": "drug",
+     "start": 11.44,
+     "end": 11.68,
+     "probability": 0.9958
+    },
+    {
+     "text": "wasn't",
+     "start": 11.68,
+     "end": 12.06,
+     "probability": 0.9982
+    },
+    {
+     "text": "working.",
+     "start": 12.06,
+     "end": 12.38,
+     "probability": 0.9998
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 379,
+   "b": 546,
+   "text": "So researchers decided to cancel the experiment and asked the men to return their unused pills.",
+   "words": [
+    {
+     "text": "So",
+     "start": 12.6333,
+     "end": 12.9933,
+     "probability": 0.8278
+    },
+    {
+     "text": "researchers",
+     "start": 12.9933,
+     "end": 13.4533,
+     "probability": 0.8029
+    },
+    {
+     "text": "decided",
+     "start": 13.4533,
+     "end": 13.9533,
+     "probability": 0.9926
+    },
+    {
+     "text": "to",
+     "start": 13.9533,
+     "end": 14.2133,
+     "probability": 0.9986
+    },
+    {
+     "text": "cancel",
+     "start": 14.2133,
+     "end": 14.4733,
+     "probability": 0.9955
+    },
+    {
+     "text": "the",
+     "start": 14.4733,
+     "end": 14.7333,
+     "probability": 0.9978
+    },
+    {
+     "text": "experiment",
+     "start": 14.7333,
+     "end": 15.2133,
+     "probability": 0.997
+    },
+    {
+     "text": "and",
+     "start": 15.2133,
+     "end": 15.7733,
+     "probability": 0.7601
+    },
+    {
+     "text": "asked",
+     "start": 15.7733,
+     "end": 16.0333,
+     "probability": 0.8214
+    },
+    {
+     "text": "the",
+     "start": 16.0333,
+     "end": 16.2133,
+     "probability": 0.9806
+    },
+    {
+     "text": "men",
+     "start": 16.2133,
+     "end": 16.3933,
+     "probability": 0.9965
+    },
+    {
+     "text": "to",
+     "start": 16.3933,
+     "end": 16.6133,
+     "probability": 0.9974
+    },
+    {
+     "text": "return",
+     "start": 16.6133,
+     "end": 16.9133,
+     "probability": 0.9977
+    },
+    {
+     "text": "their",
+     "start": 16.9133,
+     "end": 17.0933,
+     "probability": 0.9943
+    },
+    {
+     "text": "unused",
+     "start": 17.0933,
+     "end": 17.5533,
+     "probability": 0.9985
+    },
+    {
+     "text": "pills.",
+     "start": 17.5533,
+     "end": 17.9333,
+     "probability": 0.995
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 546,
+   "b": 597,
+   "text": "And that's when things got weird.",
+   "words": [
+    {
+     "text": "And",
+     "start": 18.2,
+     "end": 18.5,
+     "probability": 0.7931
+    },
+    {
+     "text": "that's",
+     "start": 18.5,
+     "end": 18.82,
+     "probability": 0.9816
+    },
+    {
+     "text": "when",
+     "start": 18.82,
+     "end": 18.94,
+     "probability": 0.9973
+    },
+    {
+     "text": "things",
+     "start": 18.94,
+     "end": 19.16,
+     "probability": 0.9967
+    },
+    {
+     "text": "got",
+     "start": 19.16,
+     "end": 19.4,
+     "probability": 0.994
+    },
+    {
+     "text": "weird.",
+     "start": 19.4,
+     "end": 19.64,
+     "probability": 0.9953
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 597,
+   "b": 638,
+   "text": "The men REFUSED.",
+   "words": [
+    {
+     "text": "The",
+     "start": 19.9,
+     "end": 20.2,
+     "probability": 0.6996
+    },
+    {
+     "text": "men",
+     "start": 20.2,
+     "end": 20.46,
+     "probability": 0.9849
+    },
+    {
+     "text": "refused.",
+     "start": 20.46,
+     "end": 21.02,
+     "probability": 0.9984
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 638,
+   "b": 807,
+   "text": "Some claimed they'd lost the pills. Others suddenly became very interested in keeping them.",
+   "words": [
+    {
+     "text": "Some",
+     "start": 21.2667,
+     "end": 21.9467,
+     "probability": 0.8274
+    },
+    {
+     "text": "claimed",
+     "start": 21.9467,
+     "end": 22.3267,
+     "probability": 0.9915
+    },
+    {
+     "text": "they'd",
+     "start": 22.3267,
+     "end": 22.7267,
+     "probability": 0.8699
+    },
+    {
+     "text": "lost",
+     "start": 22.7267,
+     "end": 22.9467,
+     "probability": 0.9949
+    },
+    {
+     "text": "the",
+     "start": 22.9467,
+     "end": 23.1667,
+     "probability": 0.9971
+    },
+    {
+     "text": "pills.",
+     "start": 23.1667,
+     "end": 23.5067,
+     "probability": 0.9767
+    },
+    {
+     "text": "Others",
+     "start": 24.4067,
+     "end": 24.4067,
+     "probability": 0.9804
+    },
+    {
+     "text": "suddenly",
+     "start": 24.4067,
+     "end": 24.8467,
+     "probability": 0.974
+    },
+    {
+     "text": "became",
+     "start": 24.8467,
+     "end": 25.2267,
+     "probability": 0.9928
+    },
+    {
+     "text": "very",
+     "start": 25.2267,
+     "end": 25.5867,
+     "probability": 0.9793
+    },
+    {
+     "text": "interested",
+     "start": 25.5867,
+     "end": 25.9667,
+     "probability": 0.9981
+    },
+    {
+     "text": "in",
+     "start": 25.9667,
+     "end": 26.2267,
+     "probability": 0.998
+    },
+    {
+     "text": "keeping",
+     "start": 26.2267,
+     "end": 26.4467,
+     "probability": 0.9986
+    },
+    {
+     "text": "them.",
+     "start": 26.4467,
+     "end": 26.7067,
+     "probability": 0.9976
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 807,
+   "b": 824,
+   "text": "Why?",
+   "words": [
+    {
+     "text": "Why?",
+     "start": 26.9,
+     "end": 27.22,
+     "probability": 0.6482
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 824,
+   "b": 892,
+   "text": "Because the drug was giving them erections.",
+   "words": [
+    {
+     "text": "Because",
+     "start": 27.4667,
+     "end": 27.7867,
+     "probability": 0.3676
+    },
+    {
+     "text": "the",
+     "start": 27.7867,
+     "end": 27.9867,
+     "probability": 0.9914
+    },
+    {
+     "text": "drug",
+     "start": 27.9867,
+     "end": 28.2467,
+     "probability": 0.9956
+    },
+    {
+     "text": "was",
+     "start": 28.2467,
+     "end": 28.4467,
+     "probability": 0.9945
+    },
+    {
+     "text": "giving",
+     "start": 28.4467,
+     "end": 28.6467,
+     "probability": 0.998
+    },
+    {
+     "text": "them",
+     "start": 28.6467,
+     "end": 28.9067,
+     "probability": 0.9968
+    },
+    {
+     "text": "erections.",
+     "start": 28.9067,
+     "end": 29.4867,
+     "probability": 0.9744
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 892,
+   "b": 1045,
+   "text": "Turns out, Pfizer had accidentally discovered something much more profitable than a heart medication.",
+   "words": [
+    {
+     "text": "Turns",
+     "start": 29.7333,
+     "end": 30.0133,
+     "probability": 0.9618
+    },
+    {
+     "text": "out,",
+     "start": 30.0133,
+     "end": 30.3333,
+     "probability": 0.9976
+    },
+    {
+     "text": "Pfizer",
+     "start": 30.5533,
+     "end": 30.8533,
+     "probability": 0.9857
+    },
+    {
+     "text": "had",
+     "start": 30.8533,
+     "end": 31.0533,
+     "probability": 0.9942
+    },
+    {
+     "text": "accidentally",
+     "start": 31.0533,
+     "end": 31.5333,
+     "probability": 0.891
+    },
+    {
+     "text": "discovered",
+     "start": 31.5333,
+     "end": 32.0533,
+     "probability": 0.9975
+    },
+    {
+     "text": "something",
+     "start": 32.0533,
+     "end": 32.4333,
+     "probability": 0.9962
+    },
+    {
+     "text": "much",
+     "start": 32.4333,
+     "end": 32.7133,
+     "probability": 0.9907
+    },
+    {
+     "text": "more",
+     "start": 32.7133,
+     "end": 32.9733,
+     "probability": 0.9985
+    },
+    {
+     "text": "profitable",
+     "start": 32.9733,
+     "end": 33.4133,
+     "probability": 0.9978
+    },
+    {
+     "text": "than",
+     "start": 33.4133,
+     "end": 33.7333,
+     "probability": 0.9861
+    },
+    {
+     "text": "a",
+     "start": 33.7333,
+     "end": 33.8533,
+     "probability": 0.9938
+    },
+    {
+     "text": "heart",
+     "start": 33.8533,
+     "end": 34.0933,
+     "probability": 0.9946
+    },
+    {
+     "text": "medication.",
+     "start": 34.0933,
+     "end": 34.5933,
+     "probability": 0.9978
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 1045,
+   "b": 1257,
+   "text": "They renamed it Viagra, got FDA approval in 1998, and changed the pharmaceutical industry forever.",
+   "words": [
+    {
+     "text": "They",
+     "start": 34.8333,
+     "end": 35.1333,
+     "probability": 0.903
+    },
+    {
+     "text": "renamed",
+     "start": 35.1333,
+     "end": 35.5133,
+     "probability": 0.988
+    },
+    {
+     "text": "it",
+     "start": 35.5133,
+     "end": 35.7533,
+     "probability": 0.9971
+    },
+    {
+     "text": "Viagra,",
+     "start": 35.7533,
+     "end": 36.3333,
+     "probability": 0.9096
+    },
+    {
+     "text": "got",
+     "start": 36.5533,
+     "end": 36.7733,
+     "probability": 0.9977
+    },
+    {
+     "text": "FDA",
+     "start": 36.7733,
+     "end": 37.3133,
+     "probability": 0.9926
+    },
+    {
+     "text": "approval",
+     "start": 37.3133,
+     "end": 37.7533,
+     "probability": 0.9905
+    },
+    {
+     "text": "in",
+     "start": 37.7533,
+     "end": 38.1333,
+     "probability": 0.9974
+    },
+    {
+     "text": "1998,",
+     "start": 38.1333,
+     "end": 38.9133,
+     "probability": 0.9959
+    },
+    {
+     "text": "and",
+     "start": 39.5533,
+     "end": 39.6733,
+     "probability": 0.994
+    },
+    {
+     "text": "changed",
+     "start": 39.6733,
+     "end": 39.9733,
+     "probability": 0.9797
+    },
+    {
+     "text": "the",
+     "start": 39.9733,
+     "end": 40.1733,
+     "probability": 0.9988
+    },
+    {
+     "text": "pharmaceutical",
+     "start": 40.1733,
+     "end": 40.6133,
+     "probability": 0.989
+    },
+    {
+     "text": "industry",
+     "start": 40.6133,
+     "end": 41.2133,
+     "probability": 0.9989
+    },
+    {
+     "text": "forever.",
+     "start": 41.2133,
+     "end": 41.6333,
+     "probability": 0.9921
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 1257,
+   "b": 1438,
+   "text": "And if you watched this video till the end... I have a feeling Viagra might have saved you from an embarrassing situation too.",
+   "words": [
+    {
+     "text": "And",
+     "start": 41.9,
+     "end": 42.14,
+     "probability": 0.8452
+    },
+    {
+     "text": "if",
+     "start": 42.14,
+     "end": 42.24,
+     "probability": 0.9791
+    },
+    {
+     "text": "you",
+     "start": 42.24,
+     "end": 42.34,
+     "probability": 0.9988
+    },
+    {
+     "text": "watched",
+     "start": 42.34,
+     "end": 42.56,
+     "probability": 0.6129
+    },
+    {
+     "text": "this",
+     "start": 42.56,
+     "end": 42.76,
+     "probability": 0.995
+    },
+    {
+     "text": "video",
+     "start": 42.76,
+     "end": 43.1,
+     "probability": 0.9975
+    },
+    {
+     "text": "till",
+     "start": 43.1,
+     "end": 43.32,
+     "probability": 0.5802
+    },
+    {
+     "text": "the",
+     "start": 43.32,
+     "end": 43.5,
+     "probability": 0.9987
+    },
+    {
+     "text": "end,",
+     "start": 43.5,
+     "end": 43.76,
+     "probability": 0.9994
+    },
+    {
+     "text": "I",
+     "start": 43.98,
+     "end": 44.08,
+     "probability": 0.9929
+    },
+    {
+     "text": "have",
+     "start": 44.08,
+     "end": 44.2,
+     "probability": 0.9948
+    },
+    {
+     "text": "a",
+     "start": 44.2,
+     "end": 44.32,
+     "probability": 0.9892
+    },
+    {
+     "text": "feeling",
+     "start": 44.32,
+     "end": 44.54,
+     "probability": 0.9994
+    },
+    {
+     "text": "Viagra",
+     "start": 44.54,
+     "end": 45.04,
+     "probability": 0.9735
+    },
+    {
+     "text": "might",
+     "start": 45.04,
+     "end": 45.28,
+     "probability": 0.9897
+    },
+    {
+     "text": "have",
+     "start": 45.28,
+     "end": 45.44,
+     "probability": 0.7192
+    },
+    {
+     "text": "saved",
+     "start": 45.44,
+     "end": 45.66,
+     "probability": 0.9976
+    },
+    {
+     "text": "you",
+     "start": 45.66,
+     "end": 45.82,
+     "probability": 0.9977
+    },
+    {
+     "text": "from",
+     "start": 45.82,
+     "end": 45.96,
+     "probability": 0.9959
+    },
+    {
+     "text": "an",
+     "start": 45.96,
+     "end": 46.06,
+     "probability": 0.993
+    },
+    {
+     "text": "embarrassing",
+     "start": 46.06,
+     "end": 46.48,
+     "probability": 0.9902
+    },
+    {
+     "text": "situation",
+     "start": 46.48,
+     "end": 47.0,
+     "probability": 0.9992
+    },
+    {
+     "text": "too.",
+     "start": 47.0,
+     "end": 47.38,
+     "probability": 0.7374
+    }
+   ]
+  }
+ ]
+}

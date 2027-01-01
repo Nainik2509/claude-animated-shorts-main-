@@ -1,0 +1,824 @@
+{
+ "fps": 30,
+ "totalFrames": 1203,
+ "duration": 40.1,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 152,
+   "text": "Imagine forgetting your wallet at dinner… and accidentally changing how the entire world pays.",
+   "words": [
+    {
+     "text": "Imagine",
+     "start": 0.0,
+     "end": 0.44,
+     "probability": 0.8265
+    },
+    {
+     "text": "forgetting",
+     "start": 0.44,
+     "end": 0.8,
+     "probability": 0.9827
+    },
+    {
+     "text": "your",
+     "start": 0.8,
+     "end": 1.04,
+     "probability": 0.9969
+    },
+    {
+     "text": "wallet",
+     "start": 1.04,
+     "end": 1.36,
+     "probability": 0.9972
+    },
+    {
+     "text": "at",
+     "start": 1.36,
+     "end": 1.58,
+     "probability": 0.9969
+    },
+    {
+     "text": "dinner",
+     "start": 1.58,
+     "end": 1.84,
+     "probability": 0.9992
+    },
+    {
+     "text": "and",
+     "start": 1.84,
+     "end": 2.4,
+     "probability": 0.6052
+    },
+    {
+     "text": "accidentally",
+     "start": 2.4,
+     "end": 2.88,
+     "probability": 0.9562
+    },
+    {
+     "text": "changing",
+     "start": 2.88,
+     "end": 3.4,
+     "probability": 0.9984
+    },
+    {
+     "text": "how",
+     "start": 3.4,
+     "end": 3.7,
+     "probability": 0.9983
+    },
+    {
+     "text": "the",
+     "start": 3.7,
+     "end": 3.82,
+     "probability": 0.9992
+    },
+    {
+     "text": "entire",
+     "start": 3.82,
+     "end": 4.2,
+     "probability": 0.9964
+    },
+    {
+     "text": "world",
+     "start": 4.2,
+     "end": 4.48,
+     "probability": 0.9989
+    },
+    {
+     "text": "pays.",
+     "start": 4.48,
+     "end": 4.8,
+     "probability": 0.9931
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 152,
+   "b": 315,
+   "text": "In 1949, businessman Frank was eating at a New York restaurant when the bill arrived.",
+   "words": [
+    {
+     "text": "In",
+     "start": 5.0667,
+     "end": 5.4267,
+     "probability": 0.972
+    },
+    {
+     "text": "1949,",
+     "start": 5.4267,
+     "end": 6.1667,
+     "probability": 0.997
+    },
+    {
+     "text": "businessman",
+     "start": 6.7467,
+     "end": 7.0467,
+     "probability": 0.9827
+    },
+    {
+     "text": "Frank",
+     "start": 7.0467,
+     "end": 7.5867,
+     "probability": 0.9766
+    },
+    {
+     "text": "was",
+     "start": 7.5867,
+     "end": 7.9667,
+     "probability": 0.9965
+    },
+    {
+     "text": "eating",
+     "start": 7.9667,
+     "end": 8.2067,
+     "probability": 0.9974
+    },
+    {
+     "text": "at",
+     "start": 8.2067,
+     "end": 8.4067,
+     "probability": 0.9947
+    },
+    {
+     "text": "a",
+     "start": 8.4067,
+     "end": 8.5667,
+     "probability": 0.9938
+    },
+    {
+     "text": "New",
+     "start": 8.5667,
+     "end": 8.6867,
+     "probability": 0.9861
+    },
+    {
+     "text": "York",
+     "start": 8.6867,
+     "end": 8.9067,
+     "probability": 0.9989
+    },
+    {
+     "text": "restaurant",
+     "start": 8.9067,
+     "end": 9.3067,
+     "probability": 0.9979
+    },
+    {
+     "text": "when",
+     "start": 9.3067,
+     "end": 9.5867,
+     "probability": 0.9942
+    },
+    {
+     "text": "the",
+     "start": 9.5867,
+     "end": 9.7267,
+     "probability": 0.9939
+    },
+    {
+     "text": "bill",
+     "start": 9.7267,
+     "end": 9.8667,
+     "probability": 0.9959
+    },
+    {
+     "text": "arrived.",
+     "start": 9.8667,
+     "end": 10.2467,
+     "probability": 0.9993
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 315,
+   "b": 410,
+   "text": "He reached for his wallet… and realized it wasn't there.",
+   "words": [
+    {
+     "text": "He",
+     "start": 10.5,
+     "end": 10.9,
+     "probability": 0.882
+    },
+    {
+     "text": "reached",
+     "start": 10.9,
+     "end": 11.14,
+     "probability": 0.9959
+    },
+    {
+     "text": "for",
+     "start": 11.14,
+     "end": 11.44,
+     "probability": 0.9956
+    },
+    {
+     "text": "his",
+     "start": 11.44,
+     "end": 11.58,
+     "probability": 0.9942
+    },
+    {
+     "text": "wallet",
+     "start": 11.58,
+     "end": 11.9,
+     "probability": 0.9955
+    },
+    {
+     "text": "and",
+     "start": 11.9,
+     "end": 12.32,
+     "probability": 0.8573
+    },
+    {
+     "text": "realized",
+     "start": 12.32,
+     "end": 12.66,
+     "probability": 0.9474
+    },
+    {
+     "text": "it",
+     "start": 12.66,
+     "end": 12.88,
+     "probability": 0.9808
+    },
+    {
+     "text": "wasn't",
+     "start": 12.88,
+     "end": 13.22,
+     "probability": 0.9907
+    },
+    {
+     "text": "there.",
+     "start": 13.22,
+     "end": 13.4,
+     "probability": 0.9986
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 410,
+   "b": 465,
+   "text": "His wife had to rescue him.",
+   "words": [
+    {
+     "text": "His",
+     "start": 13.6667,
+     "end": 13.9467,
+     "probability": 0.6978
+    },
+    {
+     "text": "wife",
+     "start": 13.9467,
+     "end": 14.2067,
+     "probability": 0.9963
+    },
+    {
+     "text": "had",
+     "start": 14.2067,
+     "end": 14.4667,
+     "probability": 0.9964
+    },
+    {
+     "text": "to",
+     "start": 14.4667,
+     "end": 14.6267,
+     "probability": 0.9991
+    },
+    {
+     "text": "rescue",
+     "start": 14.6267,
+     "end": 14.9067,
+     "probability": 0.9963
+    },
+    {
+     "text": "him.",
+     "start": 14.9067,
+     "end": 15.2267,
+     "probability": 0.9988
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 465,
+   "b": 518,
+   "text": "But here's where things get interesting.",
+   "words": [
+    {
+     "text": "But",
+     "start": 15.5,
+     "end": 15.76,
+     "probability": 0.8482
+    },
+    {
+     "text": "here's",
+     "start": 15.76,
+     "end": 16.02,
+     "probability": 0.9847
+    },
+    {
+     "text": "where",
+     "start": 16.02,
+     "end": 16.14,
+     "probability": 0.9882
+    },
+    {
+     "text": "things",
+     "start": 16.14,
+     "end": 16.36,
+     "probability": 0.996
+    },
+    {
+     "text": "get",
+     "start": 16.36,
+     "end": 16.56,
+     "probability": 0.9974
+    },
+    {
+     "text": "interesting.",
+     "start": 16.56,
+     "end": 17.02,
+     "probability": 0.9978
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 518,
+   "b": 630,
+   "text": "He started wondering: Why should paying for dinner depend on carrying cash?",
+   "words": [
+    {
+     "text": "He",
+     "start": 17.2667,
+     "end": 17.5667,
+     "probability": 0.7972
+    },
+    {
+     "text": "started",
+     "start": 17.5667,
+     "end": 17.7867,
+     "probability": 0.9962
+    },
+    {
+     "text": "wondering,",
+     "start": 17.7867,
+     "end": 18.2667,
+     "probability": 0.9969
+    },
+    {
+     "text": "why",
+     "start": 18.4867,
+     "end": 18.6867,
+     "probability": 0.4611
+    },
+    {
+     "text": "should",
+     "start": 18.6867,
+     "end": 18.9067,
+     "probability": 0.9986
+    },
+    {
+     "text": "paying",
+     "start": 18.9067,
+     "end": 19.1267,
+     "probability": 0.9915
+    },
+    {
+     "text": "for",
+     "start": 19.1267,
+     "end": 19.3667,
+     "probability": 0.9984
+    },
+    {
+     "text": "dinner",
+     "start": 19.3667,
+     "end": 19.5867,
+     "probability": 0.9947
+    },
+    {
+     "text": "depend",
+     "start": 19.5867,
+     "end": 19.9267,
+     "probability": 0.9948
+    },
+    {
+     "text": "on",
+     "start": 19.9267,
+     "end": 20.1467,
+     "probability": 0.9983
+    },
+    {
+     "text": "carrying",
+     "start": 20.1467,
+     "end": 20.3867,
+     "probability": 0.9755
+    },
+    {
+     "text": "cash?",
+     "start": 20.3867,
+     "end": 20.7467,
+     "probability": 0.9968
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 630,
+   "b": 750,
+   "text": "What if one card could let you eat at different restaurants and pay the bill later?",
+   "words": [
+    {
+     "text": "What",
+     "start": 21.0,
+     "end": 21.4,
+     "probability": 0.918
+    },
+    {
+     "text": "if",
+     "start": 21.4,
+     "end": 21.54,
+     "probability": 0.9942
+    },
+    {
+     "text": "one",
+     "start": 21.54,
+     "end": 21.82,
+     "probability": 0.881
+    },
+    {
+     "text": "card",
+     "start": 21.82,
+     "end": 22.12,
+     "probability": 0.9899
+    },
+    {
+     "text": "could",
+     "start": 22.12,
+     "end": 22.32,
+     "probability": 0.9847
+    },
+    {
+     "text": "let",
+     "start": 22.32,
+     "end": 22.46,
+     "probability": 0.9977
+    },
+    {
+     "text": "you",
+     "start": 22.46,
+     "end": 22.62,
+     "probability": 0.9993
+    },
+    {
+     "text": "eat",
+     "start": 22.62,
+     "end": 22.84,
+     "probability": 0.9966
+    },
+    {
+     "text": "at",
+     "start": 22.84,
+     "end": 23.02,
+     "probability": 0.9946
+    },
+    {
+     "text": "different",
+     "start": 23.02,
+     "end": 23.26,
+     "probability": 0.9944
+    },
+    {
+     "text": "restaurants",
+     "start": 23.26,
+     "end": 23.7,
+     "probability": 0.9982
+    },
+    {
+     "text": "and",
+     "start": 23.7,
+     "end": 23.92,
+     "probability": 0.9872
+    },
+    {
+     "text": "pay",
+     "start": 23.92,
+     "end": 24.1,
+     "probability": 0.9991
+    },
+    {
+     "text": "the",
+     "start": 24.1,
+     "end": 24.24,
+     "probability": 0.9984
+    },
+    {
+     "text": "bill",
+     "start": 24.24,
+     "end": 24.46,
+     "probability": 0.996
+    },
+    {
+     "text": "later?",
+     "start": 24.46,
+     "end": 24.74,
+     "probability": 0.9972
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 750,
+   "b": 882,
+   "text": "He teamed up with two partners and launched the Diners Club card in 1950.",
+   "words": [
+    {
+     "text": "He",
+     "start": 25.0,
+     "end": 25.36,
+     "probability": 0.9361
+    },
+    {
+     "text": "teamed",
+     "start": 25.36,
+     "end": 25.58,
+     "probability": 0.9897
+    },
+    {
+     "text": "up",
+     "start": 25.58,
+     "end": 25.76,
+     "probability": 0.9931
+    },
+    {
+     "text": "with",
+     "start": 25.76,
+     "end": 25.92,
+     "probability": 0.998
+    },
+    {
+     "text": "two",
+     "start": 25.92,
+     "end": 26.14,
+     "probability": 0.9489
+    },
+    {
+     "text": "partners",
+     "start": 26.14,
+     "end": 26.5,
+     "probability": 0.9933
+    },
+    {
+     "text": "and",
+     "start": 26.5,
+     "end": 26.8,
+     "probability": 0.9431
+    },
+    {
+     "text": "launched",
+     "start": 26.8,
+     "end": 27.08,
+     "probability": 0.9963
+    },
+    {
+     "text": "the",
+     "start": 27.08,
+     "end": 27.32,
+     "probability": 0.9602
+    },
+    {
+     "text": "Diners",
+     "start": 27.32,
+     "end": 27.66,
+     "probability": 0.7372
+    },
+    {
+     "text": "Club",
+     "start": 27.66,
+     "end": 27.9,
+     "probability": 0.9427
+    },
+    {
+     "text": "card",
+     "start": 27.9,
+     "end": 28.24,
+     "probability": 0.6572
+    },
+    {
+     "text": "in",
+     "start": 28.24,
+     "end": 28.46,
+     "probability": 0.9957
+    },
+    {
+     "text": "1950.",
+     "start": 28.46,
+     "end": 29.14,
+     "probability": 0.9937
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 882,
+   "b": 947,
+   "text": "It started with just 200 members.",
+   "words": [
+    {
+     "text": "It",
+     "start": 29.4,
+     "end": 29.64,
+     "probability": 0.8755
+    },
+    {
+     "text": "started",
+     "start": 29.64,
+     "end": 29.9,
+     "probability": 0.9903
+    },
+    {
+     "text": "with",
+     "start": 29.9,
+     "end": 30.18,
+     "probability": 0.9942
+    },
+    {
+     "text": "just",
+     "start": 30.18,
+     "end": 30.42,
+     "probability": 0.9889
+    },
+    {
+     "text": "200",
+     "start": 30.42,
+     "end": 30.86,
+     "probability": 0.9263
+    },
+    {
+     "text": "members.",
+     "start": 30.86,
+     "end": 31.3,
+     "probability": 0.9865
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 947,
+   "b": 1074,
+   "text": "But soon, restaurants began accepting it, and the idea spread.",
+   "words": [
+    {
+     "text": "But",
+     "start": 31.5667,
+     "end": 31.7667,
+     "probability": 0.8276
+    },
+    {
+     "text": "soon",
+     "start": 31.7667,
+     "end": 32.1267,
+     "probability": 0.9927
+    },
+    {
+     "text": "restaurants",
+     "start": 32.1267,
+     "end": 32.8467,
+     "probability": 0.0666
+    },
+    {
+     "text": "began",
+     "start": 32.8467,
+     "end": 33.3667,
+     "probability": 0.9833
+    },
+    {
+     "text": "accepting",
+     "start": 33.3667,
+     "end": 33.8267,
+     "probability": 0.9966
+    },
+    {
+     "text": "it",
+     "start": 33.8267,
+     "end": 34.1467,
+     "probability": 0.9956
+    },
+    {
+     "text": "and",
+     "start": 34.1467,
+     "end": 34.4867,
+     "probability": 0.5505
+    },
+    {
+     "text": "the",
+     "start": 34.4867,
+     "end": 34.6067,
+     "probability": 0.9978
+    },
+    {
+     "text": "idea",
+     "start": 34.6067,
+     "end": 34.9867,
+     "probability": 0.9975
+    },
+    {
+     "text": "spread.",
+     "start": 34.9867,
+     "end": 35.5467,
+     "probability": 0.9955
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 1074,
+   "b": 1203,
+   "text": "One forgotten wallet had helped spark an entirely new way to pay.",
+   "words": [
+    {
+     "text": "One",
+     "start": 35.8,
+     "end": 36.18,
+     "probability": 0.7928
+    },
+    {
+     "text": "forgotten",
+     "start": 36.18,
+     "end": 36.62,
+     "probability": 0.9822
+    },
+    {
+     "text": "wallet",
+     "start": 36.62,
+     "end": 37.1,
+     "probability": 0.9753
+    },
+    {
+     "text": "had",
+     "start": 37.1,
+     "end": 37.32,
+     "probability": 0.9895
+    },
+    {
+     "text": "helped",
+     "start": 37.32,
+     "end": 37.58,
+     "probability": 0.9959
+    },
+    {
+     "text": "spark",
+     "start": 37.58,
+     "end": 37.92,
+     "probability": 0.9902
+    },
+    {
+     "text": "an",
+     "start": 37.92,
+     "end": 38.1,
+     "probability": 0.996
+    },
+    {
+     "text": "entirely",
+     "start": 38.1,
+     "end": 38.52,
+     "probability": 0.9992
+    },
+    {
+     "text": "new",
+     "start": 38.52,
+     "end": 38.96,
+     "probability": 0.9981
+    },
+    {
+     "text": "way",
+     "start": 38.96,
+     "end": 39.14,
+     "probability": 0.9988
+    },
+    {
+     "text": "to",
+     "start": 39.14,
+     "end": 39.28,
+     "probability": 0.9971
+    },
+    {
+     "text": "pay.",
+     "start": 39.28,
+     "end": 39.52,
+     "probability": 0.999
+    }
+   ]
+  }
+ ]
+}

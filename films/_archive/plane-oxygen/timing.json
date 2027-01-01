@@ -1,0 +1,668 @@
+{
+ "fps": 30,
+ "totalFrames": 1111,
+ "duration": 37.03333333333333,
+ "speed": 1.0,
+ "voice": "owner's ElevenLabs take (airplane_oxygen.mp3), gaps >.25 s trimmed, atempo 1.1",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 148,
+   "text": "A plane can carry 300 passengers at 35,000 feet for 15 hours...",
+   "words": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.2182
+    },
+    {
+     "text": "plane",
+     "start": 0.2182,
+     "end": 0.4
+    },
+    {
+     "text": "can",
+     "start": 0.4,
+     "end": 0.6364
+    },
+    {
+     "text": "carry",
+     "start": 0.6364,
+     "end": 0.8909
+    },
+    {
+     "text": "300",
+     "start": 0.8909,
+     "end": 1.4545
+    },
+    {
+     "text": "passengers",
+     "start": 1.4545,
+     "end": 2.0364
+    },
+    {
+     "text": "at",
+     "start": 2.0364,
+     "end": 2.2727
+    },
+    {
+     "text": "35,000",
+     "start": 2.2727,
+     "end": 3.1636
+    },
+    {
+     "text": "feet",
+     "start": 3.1636,
+     "end": 3.4182
+    },
+    {
+     "text": "for",
+     "start": 3.4182,
+     "end": 3.6364
+    },
+    {
+     "text": "15",
+     "start": 3.6364,
+     "end": 4.0909
+    },
+    {
+     "text": "hours...",
+     "start": 4.0909,
+     "end": 4.5091
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 148,
+   "b": 267,
+   "text": "but here's the crazy part: there isn't an oxygen tank for every passenger.",
+   "words": [
+    {
+     "text": "but",
+     "start": 5.0182,
+     "end": 5.1091
+    },
+    {
+     "text": "here's",
+     "start": 5.1091,
+     "end": 5.3818
+    },
+    {
+     "text": "the",
+     "start": 5.3818,
+     "end": 5.5091
+    },
+    {
+     "text": "crazy",
+     "start": 5.5091,
+     "end": 5.8727
+    },
+    {
+     "text": "part:",
+     "start": 5.8727,
+     "end": 6.2182
+    },
+    {
+     "text": "there",
+     "start": 6.4182,
+     "end": 6.6364
+    },
+    {
+     "text": "isn't",
+     "start": 6.6364,
+     "end": 6.9818
+    },
+    {
+     "text": "an",
+     "start": 6.9818,
+     "end": 7.1273
+    },
+    {
+     "text": "oxygen",
+     "start": 7.1273,
+     "end": 7.4727
+    },
+    {
+     "text": "tank",
+     "start": 7.4727,
+     "end": 7.7636
+    },
+    {
+     "text": "for",
+     "start": 7.7636,
+     "end": 7.9636
+    },
+    {
+     "text": "every",
+     "start": 7.9636,
+     "end": 8.2727
+    },
+    {
+     "text": "passenger.",
+     "start": 8.2727,
+     "end": 8.7636
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 267,
+   "b": 324,
+   "text": "So how is everyone still breathing?",
+   "words": [
+    {
+     "text": "So",
+     "start": 8.9909,
+     "end": 9.3182
+    },
+    {
+     "text": "how",
+     "start": 9.3182,
+     "end": 9.6273
+    },
+    {
+     "text": "is",
+     "start": 9.6273,
+     "end": 9.8091
+    },
+    {
+     "text": "everyone",
+     "start": 9.8091,
+     "end": 10.0273
+    },
+    {
+     "text": "still",
+     "start": 10.0273,
+     "end": 10.3182
+    },
+    {
+     "text": "breathing?",
+     "start": 10.3182,
+     "end": 10.6636
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 324,
+   "b": 396,
+   "text": "The secret is hidden inside the jet engines.",
+   "words": [
+    {
+     "text": "The",
+     "start": 10.8909,
+     "end": 11.0364
+    },
+    {
+     "text": "secret",
+     "start": 11.0364,
+     "end": 11.3273
+    },
+    {
+     "text": "is",
+     "start": 11.3273,
+     "end": 11.6
+    },
+    {
+     "text": "hidden",
+     "start": 11.6,
+     "end": 11.8364
+    },
+    {
+     "text": "inside",
+     "start": 11.8364,
+     "end": 12.3273
+    },
+    {
+     "text": "the",
+     "start": 12.3273,
+     "end": 12.5091
+    },
+    {
+     "text": "jet",
+     "start": 12.5091,
+     "end": 12.7273
+    },
+    {
+     "text": "engines.",
+     "start": 12.7273,
+     "end": 13.0727
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 396,
+   "b": 468,
+   "text": "They compress the freezing, thin air outside,",
+   "words": [
+    {
+     "text": "They",
+     "start": 13.3,
+     "end": 13.4273
+    },
+    {
+     "text": "compress",
+     "start": 13.4273,
+     "end": 13.7545
+    },
+    {
+     "text": "the",
+     "start": 13.7545,
+     "end": 14.0273
+    },
+    {
+     "text": "freezing,",
+     "start": 14.0273,
+     "end": 14.4091
+    },
+    {
+     "text": "thin",
+     "start": 14.5727,
+     "end": 14.7909
+    },
+    {
+     "text": "air",
+     "start": 14.7909,
+     "end": 15.0091
+    },
+    {
+     "text": "outside,",
+     "start": 15.0091,
+     "end": 15.4636
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 468,
+   "b": 585,
+   "text": "and a special system cools and filters it before pumping it straight into the cabin.",
+   "words": [
+    {
+     "text": "and",
+     "start": 15.6909,
+     "end": 15.7818
+    },
+    {
+     "text": "a",
+     "start": 15.7818,
+     "end": 15.9273
+    },
+    {
+     "text": "special",
+     "start": 15.9273,
+     "end": 16.1818
+    },
+    {
+     "text": "system",
+     "start": 16.1818,
+     "end": 16.5455
+    },
+    {
+     "text": "cools",
+     "start": 16.5455,
+     "end": 17.0545
+    },
+    {
+     "text": "and",
+     "start": 17.0545,
+     "end": 17.1455
+    },
+    {
+     "text": "filters",
+     "start": 17.1455,
+     "end": 17.4727
+    },
+    {
+     "text": "it",
+     "start": 17.4727,
+     "end": 17.7273
+    },
+    {
+     "text": "before",
+     "start": 17.7273,
+     "end": 17.9818
+    },
+    {
+     "text": "pumping",
+     "start": 17.9818,
+     "end": 18.2545
+    },
+    {
+     "text": "it",
+     "start": 18.2545,
+     "end": 18.4182
+    },
+    {
+     "text": "straight",
+     "start": 18.4182,
+     "end": 18.7455
+    },
+    {
+     "text": "into",
+     "start": 18.7455,
+     "end": 18.9636
+    },
+    {
+     "text": "the",
+     "start": 18.9636,
+     "end": 19.1273
+    },
+    {
+     "text": "cabin.",
+     "start": 19.1273,
+     "end": 19.3455
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 585,
+   "b": 665,
+   "text": "But what happens if cabin pressure suddenly drops?",
+   "words": [
+    {
+     "text": "But",
+     "start": 19.5727,
+     "end": 19.7
+    },
+    {
+     "text": "what",
+     "start": 19.7,
+     "end": 19.9
+    },
+    {
+     "text": "happens",
+     "start": 19.9,
+     "end": 20.1909
+    },
+    {
+     "text": "if",
+     "start": 20.1909,
+     "end": 20.4455
+    },
+    {
+     "text": "cabin",
+     "start": 20.4455,
+     "end": 20.6818
+    },
+    {
+     "text": "pressure",
+     "start": 20.6818,
+     "end": 20.9727
+    },
+    {
+     "text": "suddenly",
+     "start": 20.9727,
+     "end": 21.3364
+    },
+    {
+     "text": "drops?",
+     "start": 21.3364,
+     "end": 21.7182
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 665,
+   "b": 732,
+   "text": "Yellow oxygen masks fall from the ceiling.",
+   "words": [
+    {
+     "text": "Yellow",
+     "start": 22.2273,
+     "end": 22.5182
+    },
+    {
+     "text": "oxygen",
+     "start": 22.5182,
+     "end": 22.9545
+    },
+    {
+     "text": "masks",
+     "start": 22.9545,
+     "end": 23.3727
+    },
+    {
+     "text": "fall",
+     "start": 23.3727,
+     "end": 23.6818
+    },
+    {
+     "text": "from",
+     "start": 23.6818,
+     "end": 23.8818
+    },
+    {
+     "text": "the",
+     "start": 23.8818,
+     "end": 24.0091
+    },
+    {
+     "text": "ceiling.",
+     "start": 24.0091,
+     "end": 24.2636
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 732,
+   "b": 846,
+   "text": "And here's the real twist: there's no oxygen tank behind those masks either!",
+   "words": [
+    {
+     "text": "And",
+     "start": 24.4909,
+     "end": 24.6182
+    },
+    {
+     "text": "here's",
+     "start": 24.6182,
+     "end": 24.8727
+    },
+    {
+     "text": "the",
+     "start": 24.8727,
+     "end": 25.0
+    },
+    {
+     "text": "real",
+     "start": 25.0,
+     "end": 25.2182
+    },
+    {
+     "text": "twist:",
+     "start": 25.2182,
+     "end": 25.5273
+    },
+    {
+     "text": "there's",
+     "start": 25.5273,
+     "end": 26.0545
+    },
+    {
+     "text": "no",
+     "start": 26.0545,
+     "end": 26.2364
+    },
+    {
+     "text": "oxygen",
+     "start": 26.2364,
+     "end": 26.6182
+    },
+    {
+     "text": "tank",
+     "start": 26.6182,
+     "end": 26.8727
+    },
+    {
+     "text": "behind",
+     "start": 26.8727,
+     "end": 27.1455
+    },
+    {
+     "text": "those",
+     "start": 27.1455,
+     "end": 27.4182
+    },
+    {
+     "text": "masks",
+     "start": 27.4182,
+     "end": 27.7455
+    },
+    {
+     "text": "either!",
+     "start": 27.7455,
+     "end": 28.0909
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 846,
+   "b": 989,
+   "text": "A tiny chemical generator above your seat actually creates oxygen when you pull the mask down.",
+   "words": [
+    {
+     "text": "A",
+     "start": 28.3182,
+     "end": 28.4091
+    },
+    {
+     "text": "tiny",
+     "start": 28.4091,
+     "end": 28.7182
+    },
+    {
+     "text": "chemical",
+     "start": 28.7182,
+     "end": 29.0818
+    },
+    {
+     "text": "generator",
+     "start": 29.0818,
+     "end": 29.5364
+    },
+    {
+     "text": "above",
+     "start": 29.5364,
+     "end": 29.8455
+    },
+    {
+     "text": "your",
+     "start": 29.8455,
+     "end": 30.0273
+    },
+    {
+     "text": "seat",
+     "start": 30.0273,
+     "end": 30.3
+    },
+    {
+     "text": "actually",
+     "start": 30.3,
+     "end": 30.7909
+    },
+    {
+     "text": "creates",
+     "start": 30.7909,
+     "end": 31.2455
+    },
+    {
+     "text": "oxygen",
+     "start": 31.2455,
+     "end": 31.6818
+    },
+    {
+     "text": "when",
+     "start": 31.6818,
+     "end": 31.9182
+    },
+    {
+     "text": "you",
+     "start": 31.9182,
+     "end": 32.0273
+    },
+    {
+     "text": "pull",
+     "start": 32.0273,
+     "end": 32.1727
+    },
+    {
+     "text": "the",
+     "start": 32.1727,
+     "end": 32.3
+    },
+    {
+     "text": "mask",
+     "start": 32.3,
+     "end": 32.5364
+    },
+    {
+     "text": "down.",
+     "start": 32.5364,
+     "end": 32.8273
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 989,
+   "b": 1111,
+   "text": "Yes, the plane literally makes the air you breathe!",
+   "words": [
+    {
+     "text": "Yes,",
+     "start": 33.0545,
+     "end": 33.3273
+    },
+    {
+     "text": "the",
+     "start": 33.6182,
+     "end": 33.7273
+    },
+    {
+     "text": "plane",
+     "start": 33.7273,
+     "end": 34.0
+    },
+    {
+     "text": "literally",
+     "start": 34.0,
+     "end": 34.4909
+    },
+    {
+     "text": "makes",
+     "start": 34.4909,
+     "end": 34.9273
+    },
+    {
+     "text": "the",
+     "start": 34.9273,
+     "end": 35.1636
+    },
+    {
+     "text": "air",
+     "start": 35.1636,
+     "end": 35.3455
+    },
+    {
+     "text": "you",
+     "start": 35.3455,
+     "end": 35.5273
+    },
+    {
+     "text": "breathe!",
+     "start": 35.5273,
+     "end": 35.8
+    }
+   ]
+  }
+ ]
+}

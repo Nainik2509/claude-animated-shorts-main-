@@ -1,0 +1,585 @@
+{
+ "fps": 30,
+ "totalFrames": 813,
+ "duration": 27.1,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 85,
+   "text": "He threw away 8,000 bitcoin. It’s still in the garbage.",
+   "words": [
+    {
+     "text": "He",
+     "start": 0.0,
+     "end": 0.2456,
+     "probability": 0.6775
+    },
+    {
+     "text": "threw",
+     "start": 0.2456,
+     "end": 0.4386,
+     "probability": 0.9687
+    },
+    {
+     "text": "away",
+     "start": 0.4386,
+     "end": 0.7368,
+     "probability": 0.9979
+    },
+    {
+     "text": "8000",
+     "start": 0.7368,
+     "end": 1.1404,
+     "probability": 0.5107
+    },
+    {
+     "text": "Bitcoin.",
+     "start": 1.1404,
+     "end": 1.614,
+     "probability": 0.6425
+    },
+    {
+     "text": "It's",
+     "start": 1.807,
+     "end": 1.9474,
+     "probability": 0.9803
+    },
+    {
+     "text": "still",
+     "start": 1.9474,
+     "end": 2.0702,
+     "probability": 0.9974
+    },
+    {
+     "text": "in",
+     "start": 2.0702,
+     "end": 2.193,
+     "probability": 0.9963
+    },
+    {
+     "text": "the",
+     "start": 2.193,
+     "end": 2.2807,
+     "probability": 0.997
+    },
+    {
+     "text": "garbage.",
+     "start": 2.2807,
+     "end": 2.5088,
+     "probability": 0.992
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 85,
+   "b": 244,
+   "text": "In 2009, James Howells mined them on his computer, when bitcoin was worth almost nothing.",
+   "words": [
+    {
+     "text": "In",
+     "start": 2.8362,
+     "end": 3.1696,
+     "probability": 0.9115
+    },
+    {
+     "text": "2009,",
+     "start": 3.1696,
+     "end": 3.8187,
+     "probability": 0.9981
+    },
+    {
+     "text": "James",
+     "start": 4.1169,
+     "end": 4.2748,
+     "probability": 0.9969
+    },
+    {
+     "text": "Howells",
+     "start": 4.2748,
+     "end": 4.6608,
+     "probability": 0.8657
+    },
+    {
+     "text": "mined",
+     "start": 4.6608,
+     "end": 4.9766,
+     "probability": 0.968
+    },
+    {
+     "text": "them",
+     "start": 4.9766,
+     "end": 5.2046,
+     "probability": 0.9975
+    },
+    {
+     "text": "on",
+     "start": 5.2046,
+     "end": 5.345,
+     "probability": 0.9975
+    },
+    {
+     "text": "his",
+     "start": 5.345,
+     "end": 5.4503,
+     "probability": 0.9975
+    },
+    {
+     "text": "computer",
+     "start": 5.4503,
+     "end": 5.8187,
+     "probability": 0.998
+    },
+    {
+     "text": "when",
+     "start": 5.8187,
+     "end": 6.3801,
+     "probability": 0.3805
+    },
+    {
+     "text": "Bitcoin",
+     "start": 6.3801,
+     "end": 6.6608,
+     "probability": 0.8254
+    },
+    {
+     "text": "was",
+     "start": 6.6608,
+     "end": 6.8713,
+     "probability": 0.9988
+    },
+    {
+     "text": "worth",
+     "start": 6.8713,
+     "end": 7.0994,
+     "probability": 0.9903
+    },
+    {
+     "text": "almost",
+     "start": 7.0994,
+     "end": 7.4678,
+     "probability": 0.9971
+    },
+    {
+     "text": "nothing.",
+     "start": 7.4678,
+     "end": 7.8713,
+     "probability": 0.9978
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 244,
+   "b": 361,
+   "text": "In 2013, he cleared out his desk, and the hard drive went out with the trash.",
+   "words": [
+    {
+     "text": "In",
+     "start": 8.1287,
+     "end": 8.3568,
+     "probability": 0.9276
+    },
+    {
+     "text": "2013,",
+     "start": 8.3568,
+     "end": 8.7778,
+     "probability": 0.9983
+    },
+    {
+     "text": "he",
+     "start": 9.1111,
+     "end": 9.2164,
+     "probability": 0.9963
+    },
+    {
+     "text": "cleared",
+     "start": 9.2164,
+     "end": 9.4269,
+     "probability": 0.9945
+    },
+    {
+     "text": "out",
+     "start": 9.4269,
+     "end": 9.5848,
+     "probability": 0.9959
+    },
+    {
+     "text": "his",
+     "start": 9.5848,
+     "end": 9.7252,
+     "probability": 0.9984
+    },
+    {
+     "text": "desk",
+     "start": 9.7252,
+     "end": 10.0059,
+     "probability": 0.9968
+    },
+    {
+     "text": "and",
+     "start": 10.0059,
+     "end": 10.3918,
+     "probability": 0.6161
+    },
+    {
+     "text": "the",
+     "start": 10.3918,
+     "end": 10.4796,
+     "probability": 0.9929
+    },
+    {
+     "text": "hard",
+     "start": 10.4796,
+     "end": 10.7252,
+     "probability": 0.995
+    },
+    {
+     "text": "drive",
+     "start": 10.7252,
+     "end": 10.9357,
+     "probability": 0.9706
+    },
+    {
+     "text": "went",
+     "start": 10.9357,
+     "end": 11.1287,
+     "probability": 0.9938
+    },
+    {
+     "text": "out",
+     "start": 11.1287,
+     "end": 11.269,
+     "probability": 0.9967
+    },
+    {
+     "text": "with",
+     "start": 11.269,
+     "end": 11.4094,
+     "probability": 0.9945
+    },
+    {
+     "text": "the",
+     "start": 11.4094,
+     "end": 11.4971,
+     "probability": 0.9922
+    },
+    {
+     "text": "trash.",
+     "start": 11.4971,
+     "end": 11.7603,
+     "probability": 0.9973
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 361,
+   "b": 408,
+   "text": "Then bitcoin exploded.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 12.0468,
+     "end": 12.3625,
+     "probability": 0.6422
+    },
+    {
+     "text": "Bitcoin",
+     "start": 12.3625,
+     "end": 12.7836,
+     "probability": 0.8775
+    },
+    {
+     "text": "exploded.",
+     "start": 12.7836,
+     "end": 13.2748,
+     "probability": 0.9566
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 408,
+   "b": 504,
+   "text": "His coins were worth millions. Then hundreds of millions.",
+   "words": [
+    {
+     "text": "His",
+     "start": 13.5965,
+     "end": 13.8772,
+     "probability": 0.8626
+    },
+    {
+     "text": "coins",
+     "start": 13.8772,
+     "end": 14.1754,
+     "probability": 0.995
+    },
+    {
+     "text": "were",
+     "start": 14.1754,
+     "end": 14.386,
+     "probability": 0.9939
+    },
+    {
+     "text": "worth",
+     "start": 14.386,
+     "end": 14.5614,
+     "probability": 0.9988
+    },
+    {
+     "text": "millions,",
+     "start": 14.5614,
+     "end": 15.0175,
+     "probability": 0.99
+    },
+    {
+     "text": "then",
+     "start": 15.2105,
+     "end": 15.386,
+     "probability": 0.9791
+    },
+    {
+     "text": "hundreds",
+     "start": 15.386,
+     "end": 15.8596,
+     "probability": 0.9821
+    },
+    {
+     "text": "of",
+     "start": 15.8596,
+     "end": 16.1754,
+     "probability": 0.9969
+    },
+    {
+     "text": "millions.",
+     "start": 16.1754,
+     "end": 16.4561,
+     "probability": 0.9967
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 504,
+   "b": 608,
+   "text": "He begged the city to let him dig. He offered them a share. He sued.",
+   "words": [
+    {
+     "text": "He",
+     "start": 16.8129,
+     "end": 17.0234,
+     "probability": 0.8165
+    },
+    {
+     "text": "begged",
+     "start": 17.0234,
+     "end": 17.269,
+     "probability": 0.9873
+    },
+    {
+     "text": "the",
+     "start": 17.269,
+     "end": 17.462,
+     "probability": 0.9934
+    },
+    {
+     "text": "city",
+     "start": 17.462,
+     "end": 17.6375,
+     "probability": 0.9878
+    },
+    {
+     "text": "to",
+     "start": 17.6375,
+     "end": 17.848,
+     "probability": 0.9966
+    },
+    {
+     "text": "let",
+     "start": 17.848,
+     "end": 17.9708,
+     "probability": 0.9981
+    },
+    {
+     "text": "him",
+     "start": 17.9708,
+     "end": 18.1111,
+     "probability": 0.9714
+    },
+    {
+     "text": "dig.",
+     "start": 18.1111,
+     "end": 18.3392,
+     "probability": 0.9864
+    },
+    {
+     "text": "He",
+     "start": 18.5322,
+     "end": 18.6024,
+     "probability": 0.993
+    },
+    {
+     "text": "offered",
+     "start": 18.6024,
+     "end": 18.8655,
+     "probability": 0.9984
+    },
+    {
+     "text": "them",
+     "start": 18.8655,
+     "end": 19.0585,
+     "probability": 0.9967
+    },
+    {
+     "text": "a",
+     "start": 19.0585,
+     "end": 19.1813,
+     "probability": 0.9964
+    },
+    {
+     "text": "share.",
+     "start": 19.1813,
+     "end": 19.4445,
+     "probability": 0.9933
+    },
+    {
+     "text": "He",
+     "start": 19.848,
+     "end": 19.9357,
+     "probability": 0.9898
+    },
+    {
+     "text": "sued.",
+     "start": 19.9357,
+     "end": 20.0059,
+     "probability": 0.9936
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 608,
+   "b": 684,
+   "text": "In 2025, the court threw out his case.",
+   "words": [
+    {
+     "text": "In",
+     "start": 20.2632,
+     "end": 20.4912,
+     "probability": 0.9285
+    },
+    {
+     "text": "2025,",
+     "start": 20.4912,
+     "end": 20.9474,
+     "probability": 0.9922
+    },
+    {
+     "text": "the",
+     "start": 21.4211,
+     "end": 21.4737,
+     "probability": 0.9939
+    },
+    {
+     "text": "court",
+     "start": 21.4737,
+     "end": 21.6491,
+     "probability": 0.8668
+    },
+    {
+     "text": "threw",
+     "start": 21.6491,
+     "end": 21.9474,
+     "probability": 0.9897
+    },
+    {
+     "text": "out",
+     "start": 21.9474,
+     "end": 22.1228,
+     "probability": 0.9976
+    },
+    {
+     "text": "his",
+     "start": 22.1228,
+     "end": 22.2807,
+     "probability": 0.9953
+    },
+    {
+     "text": "case.",
+     "start": 22.2807,
+     "end": 22.4912,
+     "probability": 0.9993
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 684,
+   "b": 813,
+   "text": "So the drive is still buried. In the garbage.",
+   "words": [
+    {
+     "text": "So",
+     "start": 22.807,
+     "end": 23.1053,
+     "probability": 0.7412
+    },
+    {
+     "text": "the",
+     "start": 23.1053,
+     "end": 23.3684,
+     "probability": 0.6305
+    },
+    {
+     "text": "drive",
+     "start": 23.3684,
+     "end": 23.7018,
+     "probability": 0.9916
+    },
+    {
+     "text": "is",
+     "start": 23.7018,
+     "end": 23.9474,
+     "probability": 0.9961
+    },
+    {
+     "text": "still",
+     "start": 23.9474,
+     "end": 24.2281,
+     "probability": 0.9981
+    },
+    {
+     "text": "buried",
+     "start": 24.2281,
+     "end": 24.5965,
+     "probability": 0.9985
+    },
+    {
+     "text": "in",
+     "start": 24.5965,
+     "end": 25.0351,
+     "probability": 0.8937
+    },
+    {
+     "text": "the",
+     "start": 25.0351,
+     "end": 25.1404,
+     "probability": 0.9982
+    },
+    {
+     "text": "garbage.",
+     "start": 25.1404,
+     "end": 25.4386,
+     "probability": 0.9942
+    }
+   ]
+  }
+ ],
+ "speed": 1.14
+}

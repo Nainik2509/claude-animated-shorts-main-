@@ -1,0 +1,581 @@
+{
+ "fps": 30,
+ "totalFrames": 733,
+ "duration": 24.433333333333334,
+ "voice": "my_voice_vee reference clone",
+ "provider": "Local Qwen3-TTS-12Hz-1.7B-Base-8bit via MLX",
+ "timingSource": "faster-whisper small.en word timestamps",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 76,
+   "text": "What if the wall behind you only exists when you look at it?",
+   "words": [
+    {
+     "text": "What",
+     "start": 0.0,
+     "end": 0.2982,
+     "probability": 0.8749
+    },
+    {
+     "text": "if",
+     "start": 0.2982,
+     "end": 0.386,
+     "probability": 0.9941
+    },
+    {
+     "text": "the",
+     "start": 0.386,
+     "end": 0.5088,
+     "probability": 0.993
+    },
+    {
+     "text": "wall",
+     "start": 0.5088,
+     "end": 0.6842,
+     "probability": 0.9971
+    },
+    {
+     "text": "behind",
+     "start": 0.6842,
+     "end": 0.9649,
+     "probability": 0.9826
+    },
+    {
+     "text": "you",
+     "start": 0.9649,
+     "end": 1.1754,
+     "probability": 0.9944
+    },
+    {
+     "text": "only",
+     "start": 1.1754,
+     "end": 1.386,
+     "probability": 0.9785
+    },
+    {
+     "text": "exists",
+     "start": 1.386,
+     "end": 1.7018,
+     "probability": 0.9778
+    },
+    {
+     "text": "when",
+     "start": 1.7018,
+     "end": 1.9123,
+     "probability": 0.9961
+    },
+    {
+     "text": "you",
+     "start": 1.9123,
+     "end": 2.0175,
+     "probability": 0.9981
+    },
+    {
+     "text": "look",
+     "start": 2.0175,
+     "end": 2.1404,
+     "probability": 0.9986
+    },
+    {
+     "text": "at",
+     "start": 2.1404,
+     "end": 2.2982,
+     "probability": 0.9983
+    },
+    {
+     "text": "it?",
+     "start": 2.2982,
+     "end": 2.4035,
+     "probability": 0.9977
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 76,
+   "b": 231,
+   "text": "Fire tiny particles through two slits, and they spread like waves, painting stripes on a screen.",
+   "words": [
+    {
+     "text": "Fire",
+     "start": 2.5439,
+     "end": 3.0175,
+     "probability": 0.8492
+    },
+    {
+     "text": "tiny",
+     "start": 3.0175,
+     "end": 3.3333,
+     "probability": 0.9923
+    },
+    {
+     "text": "particles",
+     "start": 3.3333,
+     "end": 3.7895,
+     "probability": 0.9989
+    },
+    {
+     "text": "through",
+     "start": 3.7895,
+     "end": 4.0351,
+     "probability": 0.9968
+    },
+    {
+     "text": "two",
+     "start": 4.0351,
+     "end": 4.2982,
+     "probability": 0.9884
+    },
+    {
+     "text": "slits",
+     "start": 4.2982,
+     "end": 4.6842,
+     "probability": 0.9977
+    },
+    {
+     "text": "and",
+     "start": 4.6842,
+     "end": 5.0526,
+     "probability": 0.6141
+    },
+    {
+     "text": "they",
+     "start": 5.0526,
+     "end": 5.1579,
+     "probability": 0.9963
+    },
+    {
+     "text": "spread",
+     "start": 5.1579,
+     "end": 5.4386,
+     "probability": 0.9991
+    },
+    {
+     "text": "like",
+     "start": 5.4386,
+     "end": 5.6316,
+     "probability": 0.9991
+    },
+    {
+     "text": "waves,",
+     "start": 5.6316,
+     "end": 6.1404,
+     "probability": 0.9989
+    },
+    {
+     "text": "painting",
+     "start": 6.3333,
+     "end": 6.5263,
+     "probability": 0.9952
+    },
+    {
+     "text": "stripes",
+     "start": 6.5263,
+     "end": 6.9474,
+     "probability": 0.9892
+    },
+    {
+     "text": "on",
+     "start": 6.9474,
+     "end": 7.1228,
+     "probability": 0.9993
+    },
+    {
+     "text": "a",
+     "start": 7.1228,
+     "end": 7.193,
+     "probability": 0.9782
+    },
+    {
+     "text": "screen.",
+     "start": 7.193,
+     "end": 7.4386,
+     "probability": 0.9991
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 231,
+   "b": 402,
+   "text": "But put a detector at the slits to see which way each one goes… and the stripes vanish. They act like tiny bullets instead.",
+   "words": [
+    {
+     "text": "But",
+     "start": 7.6901,
+     "end": 7.9357,
+     "probability": 0.607
+    },
+    {
+     "text": "put",
+     "start": 7.9357,
+     "end": 8.0761,
+     "probability": 0.9668
+    },
+    {
+     "text": "a",
+     "start": 8.0761,
+     "end": 8.1638,
+     "probability": 0.9927
+    },
+    {
+     "text": "detector",
+     "start": 8.1638,
+     "end": 8.4445,
+     "probability": 0.9943
+    },
+    {
+     "text": "at",
+     "start": 8.4445,
+     "end": 8.6725,
+     "probability": 0.9919
+    },
+    {
+     "text": "the",
+     "start": 8.6725,
+     "end": 8.7954,
+     "probability": 0.9952
+    },
+    {
+     "text": "slits",
+     "start": 8.7954,
+     "end": 9.0585,
+     "probability": 0.9884
+    },
+    {
+     "text": "to",
+     "start": 9.0585,
+     "end": 9.1989,
+     "probability": 0.9859
+    },
+    {
+     "text": "see",
+     "start": 9.1989,
+     "end": 9.3743,
+     "probability": 0.9983
+    },
+    {
+     "text": "which",
+     "start": 9.3743,
+     "end": 9.6024,
+     "probability": 0.9963
+    },
+    {
+     "text": "way",
+     "start": 9.6024,
+     "end": 9.8129,
+     "probability": 0.9971
+    },
+    {
+     "text": "each",
+     "start": 9.8129,
+     "end": 10.0059,
+     "probability": 0.9979
+    },
+    {
+     "text": "one",
+     "start": 10.0059,
+     "end": 10.1989,
+     "probability": 0.9837
+    },
+    {
+     "text": "goes",
+     "start": 10.1989,
+     "end": 10.462,
+     "probability": 0.9984
+    },
+    {
+     "text": "and",
+     "start": 10.462,
+     "end": 10.7778,
+     "probability": 0.4987
+    },
+    {
+     "text": "the",
+     "start": 10.7778,
+     "end": 10.8831,
+     "probability": 0.9967
+    },
+    {
+     "text": "stripes",
+     "start": 10.8831,
+     "end": 11.1989,
+     "probability": 0.9829
+    },
+    {
+     "text": "vanish.",
+     "start": 11.1989,
+     "end": 11.5673,
+     "probability": 0.9966
+    },
+    {
+     "text": "They",
+     "start": 11.7603,
+     "end": 11.8304,
+     "probability": 0.987
+    },
+    {
+     "text": "act",
+     "start": 11.8304,
+     "end": 12.0234,
+     "probability": 0.9985
+    },
+    {
+     "text": "like",
+     "start": 12.0234,
+     "end": 12.1989,
+     "probability": 0.9986
+    },
+    {
+     "text": "tiny",
+     "start": 12.1989,
+     "end": 12.5146,
+     "probability": 0.9988
+    },
+    {
+     "text": "bullets",
+     "start": 12.5146,
+     "end": 12.8129,
+     "probability": 0.9982
+    },
+    {
+     "text": "instead.",
+     "start": 12.8129,
+     "end": 13.1813,
+     "probability": 0.9923
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 402,
+   "b": 467,
+   "text": "Just measuring them changes what they do.",
+   "words": [
+    {
+     "text": "Just",
+     "start": 13.3918,
+     "end": 13.655,
+     "probability": 0.5624
+    },
+    {
+     "text": "measuring",
+     "start": 13.655,
+     "end": 14.0585,
+     "probability": 0.9804
+    },
+    {
+     "text": "them.",
+     "start": 14.0585,
+     "end": 14.3392,
+     "probability": 0.9983
+    },
+    {
+     "text": "Changes",
+     "start": 14.5322,
+     "end": 14.7778,
+     "probability": 0.9698
+    },
+    {
+     "text": "what",
+     "start": 14.7778,
+     "end": 15.0234,
+     "probability": 0.9965
+    },
+    {
+     "text": "they",
+     "start": 15.0234,
+     "end": 15.1813,
+     "probability": 0.9982
+    },
+    {
+     "text": "do.",
+     "start": 15.1813,
+     "end": 15.3392,
+     "probability": 0.9988
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 467,
+   "b": 624,
+   "text": "Some people think that’s a clue we’re in a simulation, one that only renders what gets measured, like a video game.",
+   "words": [
+    {
+     "text": "Some",
+     "start": 15.5555,
+     "end": 15.9239,
+     "probability": 0.9236
+    },
+    {
+     "text": "people",
+     "start": 15.9239,
+     "end": 16.0818,
+     "probability": 0.9991
+    },
+    {
+     "text": "think",
+     "start": 16.0818,
+     "end": 16.3099,
+     "probability": 0.9957
+    },
+    {
+     "text": "that's",
+     "start": 16.3099,
+     "end": 16.5555,
+     "probability": 0.9868
+    },
+    {
+     "text": "a",
+     "start": 16.5555,
+     "end": 16.6257,
+     "probability": 0.9979
+    },
+    {
+     "text": "clue.",
+     "start": 16.6257,
+     "end": 16.8187,
+     "probability": 0.9955
+    },
+    {
+     "text": "We're",
+     "start": 17.0117,
+     "end": 17.1169,
+     "probability": 0.9859
+    },
+    {
+     "text": "in",
+     "start": 17.1169,
+     "end": 17.2046,
+     "probability": 0.9974
+    },
+    {
+     "text": "a",
+     "start": 17.2046,
+     "end": 17.3099,
+     "probability": 0.9928
+    },
+    {
+     "text": "simulation.",
+     "start": 17.3099,
+     "end": 17.731,
+     "probability": 0.9977
+    },
+    {
+     "text": "One",
+     "start": 18.2573,
+     "end": 18.0994,
+     "probability": 0.9927
+    },
+    {
+     "text": "that",
+     "start": 18.0994,
+     "end": 18.2748,
+     "probability": 0.9965
+    },
+    {
+     "text": "only",
+     "start": 18.2748,
+     "end": 18.5204,
+     "probability": 0.9977
+    },
+    {
+     "text": "renders",
+     "start": 18.5204,
+     "end": 18.8713,
+     "probability": 0.9873
+    },
+    {
+     "text": "what",
+     "start": 18.8713,
+     "end": 19.1169,
+     "probability": 0.9957
+    },
+    {
+     "text": "gets",
+     "start": 19.1169,
+     "end": 19.2924,
+     "probability": 0.9828
+    },
+    {
+     "text": "measured.",
+     "start": 19.2924,
+     "end": 19.6608,
+     "probability": 0.9977
+    },
+    {
+     "text": "Like",
+     "start": 20.0292,
+     "end": 20.152,
+     "probability": 0.9882
+    },
+    {
+     "text": "a",
+     "start": 20.152,
+     "end": 20.2748,
+     "probability": 0.9891
+    },
+    {
+     "text": "video",
+     "start": 20.2748,
+     "end": 20.4503,
+     "probability": 0.9544
+    },
+    {
+     "text": "game.",
+     "start": 20.4503,
+     "end": 20.5555,
+     "probability": 0.9982
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 624,
+   "b": 733,
+   "text": "Physicists still can’t fully explain it.",
+   "words": [
+    {
+     "text": "Physicists",
+     "start": 20.7895,
+     "end": 21.5263,
+     "probability": 0.733
+    },
+    {
+     "text": "still",
+     "start": 21.5263,
+     "end": 21.7895,
+     "probability": 0.981
+    },
+    {
+     "text": "can't",
+     "start": 21.7895,
+     "end": 22.1579,
+     "probability": 0.9978
+    },
+    {
+     "text": "fully",
+     "start": 22.1579,
+     "end": 22.2982,
+     "probability": 0.999
+    },
+    {
+     "text": "explain",
+     "start": 22.2982,
+     "end": 22.6667,
+     "probability": 0.9979
+    },
+    {
+     "text": "it.",
+     "start": 22.6667,
+     "end": 22.8421,
+     "probability": 0.9985
+    }
+   ]
+  }
+ ],
+ "speed": 1.14
+}
