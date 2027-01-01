@@ -1,0 +1,723 @@
+{
+ "fps": 30,
+ "totalFrames": 1223,
+ "duration": 40.766666666666666,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 179,
+   "text": "In Finland, the same speeding ticket can cost one man fifty dollars, and another man over a hundred thousand.",
+   "words": [
+    {
+     "text": "In",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "text": "Finland,",
+     "start": 0.26,
+     "end": 0.62
+    },
+    {
+     "text": "the",
+     "start": 1.06,
+     "end": 1.18
+    },
+    {
+     "text": "same",
+     "start": 1.18,
+     "end": 1.46
+    },
+    {
+     "text": "speeding",
+     "start": 1.46,
+     "end": 1.84
+    },
+    {
+     "text": "ticket",
+     "start": 1.84,
+     "end": 2.18
+    },
+    {
+     "text": "can",
+     "start": 2.18,
+     "end": 2.42
+    },
+    {
+     "text": "cost",
+     "start": 2.42,
+     "end": 2.66
+    },
+    {
+     "text": "one",
+     "start": 2.66,
+     "end": 3.02
+    },
+    {
+     "text": "man",
+     "start": 3.02,
+     "end": 3.28
+    },
+    {
+     "text": "fifty",
+     "start": 3.28,
+     "end": 3.53
+    },
+    {
+     "text": "dollars,",
+     "start": 3.53,
+     "end": 3.78
+    },
+    {
+     "text": "and",
+     "start": 3.78,
+     "end": 4.54
+    },
+    {
+     "text": "another",
+     "start": 4.54,
+     "end": 4.82
+    },
+    {
+     "text": "man",
+     "start": 4.82,
+     "end": 5.14
+    },
+    {
+     "text": "over",
+     "start": 5.14,
+     "end": 5.31
+    },
+    {
+     "text": "a",
+     "start": 5.31,
+     "end": 5.48
+    },
+    {
+     "text": "hundred",
+     "start": 5.48,
+     "end": 5.78
+    },
+    {
+     "text": "thousand.",
+     "start": 5.78,
+     "end": 6.08
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 179,
+   "b": 313,
+   "text": "It's called a day fine. The ticket isn't a fixed price.",
+   "words": [
+    {
+     "text": "It's",
+     "start": 6.08,
+     "end": 7.39
+    },
+    {
+     "text": "called",
+     "start": 7.39,
+     "end": 7.65
+    },
+    {
+     "text": "a",
+     "start": 7.65,
+     "end": 7.93
+    },
+    {
+     "text": "day",
+     "start": 7.93,
+     "end": 8.19
+    },
+    {
+     "text": "fine.",
+     "start": 8.19,
+     "end": 8.53
+    },
+    {
+     "text": "The",
+     "start": 8.78,
+     "end": 8.86
+    },
+    {
+     "text": "ticket",
+     "start": 8.86,
+     "end": 9.1
+    },
+    {
+     "text": "isn't",
+     "start": 9.1,
+     "end": 9.46
+    },
+    {
+     "text": "a",
+     "start": 9.46,
+     "end": 9.64
+    },
+    {
+     "text": "fixed",
+     "start": 9.64,
+     "end": 9.88
+    },
+    {
+     "text": "price.",
+     "start": 9.88,
+     "end": 10.3
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 313,
+   "b": 389,
+   "text": "It's based on how many days of income you'd earn.",
+   "words": [
+    {
+     "text": "It's",
+     "start": 10.55,
+     "end": 10.71
+    },
+    {
+     "text": "based",
+     "start": 10.71,
+     "end": 10.87
+    },
+    {
+     "text": "on",
+     "start": 10.87,
+     "end": 11.11
+    },
+    {
+     "text": "how",
+     "start": 11.11,
+     "end": 11.37
+    },
+    {
+     "text": "many",
+     "start": 11.37,
+     "end": 11.57
+    },
+    {
+     "text": "days",
+     "start": 11.57,
+     "end": 11.79
+    },
+    {
+     "text": "of",
+     "start": 11.79,
+     "end": 12.01
+    },
+    {
+     "text": "income",
+     "start": 12.01,
+     "end": 12.35
+    },
+    {
+     "text": "you'd",
+     "start": 12.35,
+     "end": 12.69
+    },
+    {
+     "text": "earn.",
+     "start": 12.69,
+     "end": 12.83
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 389,
+   "b": 483,
+   "text": "So go too fast as a student, and it stings a little.",
+   "words": [
+    {
+     "text": "So",
+     "start": 13.08,
+     "end": 13.16
+    },
+    {
+     "text": "go",
+     "start": 13.16,
+     "end": 13.48
+    },
+    {
+     "text": "too",
+     "start": 13.48,
+     "end": 13.66
+    },
+    {
+     "text": "fast",
+     "start": 13.66,
+     "end": 13.96
+    },
+    {
+     "text": "as",
+     "start": 13.96,
+     "end": 14.16
+    },
+    {
+     "text": "a",
+     "start": 14.16,
+     "end": 14.34
+    },
+    {
+     "text": "student,",
+     "start": 14.34,
+     "end": 14.62
+    },
+    {
+     "text": "and",
+     "start": 14.62,
+     "end": 15.1
+    },
+    {
+     "text": "it",
+     "start": 15.1,
+     "end": 15.26
+    },
+    {
+     "text": "stings",
+     "start": 15.26,
+     "end": 15.62
+    },
+    {
+     "text": "a",
+     "start": 15.62,
+     "end": 15.8
+    },
+    {
+     "text": "little.",
+     "start": 15.8,
+     "end": 15.96
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 483,
+   "b": 578,
+   "text": "Go too fast as a CEO, and it hurts.",
+   "words": [
+    {
+     "text": "Go",
+     "start": 16.21,
+     "end": 16.35
+    },
+    {
+     "text": "too",
+     "start": 16.35,
+     "end": 16.55
+    },
+    {
+     "text": "fast",
+     "start": 16.55,
+     "end": 16.83
+    },
+    {
+     "text": "as",
+     "start": 16.83,
+     "end": 17.03
+    },
+    {
+     "text": "a",
+     "start": 17.03,
+     "end": 17.17
+    },
+    {
+     "text": "CEO,",
+     "start": 17.17,
+     "end": 17.51
+    },
+    {
+     "text": "and",
+     "start": 17.51,
+     "end": 18.17
+    },
+    {
+     "text": "it",
+     "start": 18.17,
+     "end": 18.31
+    },
+    {
+     "text": "hurts.",
+     "start": 18.31,
+     "end": 18.67
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 578,
+   "b": 787,
+   "text": "In 2002, a Nokia executive was fined more than a hundred thousand euros for doing 75 in a 50 zone.",
+   "words": [
+    {
+     "text": "In",
+     "start": 19.37,
+     "end": 19.49
+    },
+    {
+     "text": "2002,",
+     "start": 19.49,
+     "end": 20.27
+    },
+    {
+     "text": "a",
+     "start": 20.65,
+     "end": 20.71
+    },
+    {
+     "text": "Nokia",
+     "start": 20.71,
+     "end": 21.03
+    },
+    {
+     "text": "executive",
+     "start": 21.03,
+     "end": 21.53
+    },
+    {
+     "text": "was",
+     "start": 21.53,
+     "end": 21.87
+    },
+    {
+     "text": "fined",
+     "start": 21.87,
+     "end": 22.15
+    },
+    {
+     "text": "more",
+     "start": 22.15,
+     "end": 22.41
+    },
+    {
+     "text": "than",
+     "start": 22.41,
+     "end": 22.49
+    },
+    {
+     "text": "a",
+     "start": 22.49,
+     "end": 22.57
+    },
+    {
+     "text": "hundred",
+     "start": 22.57,
+     "end": 22.8
+    },
+    {
+     "text": "thousand",
+     "start": 22.8,
+     "end": 23.03
+    },
+    {
+     "text": "euros",
+     "start": 23.03,
+     "end": 24.03
+    },
+    {
+     "text": "for",
+     "start": 24.03,
+     "end": 24.33
+    },
+    {
+     "text": "doing",
+     "start": 24.33,
+     "end": 24.57
+    },
+    {
+     "text": "75",
+     "start": 24.57,
+     "end": 25.13
+    },
+    {
+     "text": "in",
+     "start": 25.13,
+     "end": 25.65
+    },
+    {
+     "text": "a",
+     "start": 25.65,
+     "end": 25.79
+    },
+    {
+     "text": "50",
+     "start": 25.79,
+     "end": 26.07
+    },
+    {
+     "text": "zone.",
+     "start": 26.07,
+     "end": 26.35
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 787,
+   "b": 844,
+   "text": "The idea is simple.",
+   "words": [
+    {
+     "text": "The",
+     "start": 26.35,
+     "end": 27.01
+    },
+    {
+     "text": "idea",
+     "start": 27.01,
+     "end": 27.27
+    },
+    {
+     "text": "is",
+     "start": 27.27,
+     "end": 27.59
+    },
+    {
+     "text": "simple.",
+     "start": 27.59,
+     "end": 27.97
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 844,
+   "b": 962,
+   "text": "A fine should hurt everyone equally, not just the people who can't afford it.",
+   "words": [
+    {
+     "text": "A",
+     "start": 28.22,
+     "end": 28.27
+    },
+    {
+     "text": "fine",
+     "start": 28.24,
+     "end": 28.46
+    },
+    {
+     "text": "should",
+     "start": 28.46,
+     "end": 28.7
+    },
+    {
+     "text": "hurt",
+     "start": 28.7,
+     "end": 28.96
+    },
+    {
+     "text": "everyone",
+     "start": 28.96,
+     "end": 29.48
+    },
+    {
+     "text": "equally,",
+     "start": 29.48,
+     "end": 29.94
+    },
+    {
+     "text": "not",
+     "start": 30.19,
+     "end": 30.37
+    },
+    {
+     "text": "just",
+     "start": 30.37,
+     "end": 30.55
+    },
+    {
+     "text": "the",
+     "start": 30.55,
+     "end": 30.73
+    },
+    {
+     "text": "people",
+     "start": 30.73,
+     "end": 30.95
+    },
+    {
+     "text": "who",
+     "start": 30.95,
+     "end": 31.13
+    },
+    {
+     "text": "can't",
+     "start": 31.13,
+     "end": 31.41
+    },
+    {
+     "text": "afford",
+     "start": 31.41,
+     "end": 31.63
+    },
+    {
+     "text": "it.",
+     "start": 31.63,
+     "end": 31.93
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 962,
+   "b": 1042,
+   "text": "A fine is only a punishment if you feel it.",
+   "words": [
+    {
+     "text": "A",
+     "start": 32.18,
+     "end": 32.23
+    },
+    {
+     "text": "fine",
+     "start": 32.2,
+     "end": 32.46
+    },
+    {
+     "text": "is",
+     "start": 32.46,
+     "end": 32.64
+    },
+    {
+     "text": "only",
+     "start": 32.64,
+     "end": 32.94
+    },
+    {
+     "text": "a",
+     "start": 32.94,
+     "end": 33.14
+    },
+    {
+     "text": "punishment",
+     "start": 33.14,
+     "end": 33.46
+    },
+    {
+     "text": "if",
+     "start": 33.46,
+     "end": 33.86
+    },
+    {
+     "text": "you",
+     "start": 33.86,
+     "end": 34.0
+    },
+    {
+     "text": "feel",
+     "start": 34.0,
+     "end": 34.28
+    },
+    {
+     "text": "it.",
+     "start": 34.28,
+     "end": 34.58
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 1042,
+   "b": 1106,
+   "text": "In Finland, you always do.",
+   "words": [
+    {
+     "text": "In",
+     "start": 34.83,
+     "end": 34.97
+    },
+    {
+     "text": "Finland,",
+     "start": 34.97,
+     "end": 35.27
+    },
+    {
+     "text": "you",
+     "start": 35.71,
+     "end": 35.87
+    },
+    {
+     "text": "always",
+     "start": 35.87,
+     "end": 36.35
+    },
+    {
+     "text": "do.",
+     "start": 36.35,
+     "end": 36.73
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 1106,
+   "b": 1223,
+   "text": "Send this to the friend who speeds in a nice car.",
+   "words": [
+    {
+     "text": "Send",
+     "start": 36.98,
+     "end": 37.18
+    },
+    {
+     "text": "this",
+     "start": 37.18,
+     "end": 37.34
+    },
+    {
+     "text": "to",
+     "start": 37.34,
+     "end": 37.52
+    },
+    {
+     "text": "the",
+     "start": 37.52,
+     "end": 37.64
+    },
+    {
+     "text": "friend",
+     "start": 37.64,
+     "end": 37.84
+    },
+    {
+     "text": "who",
+     "start": 37.84,
+     "end": 38.0
+    },
+    {
+     "text": "speeds",
+     "start": 38.0,
+     "end": 38.38
+    },
+    {
+     "text": "in",
+     "start": 38.38,
+     "end": 38.58
+    },
+    {
+     "text": "a",
+     "start": 38.58,
+     "end": 38.7
+    },
+    {
+     "text": "nice",
+     "start": 38.7,
+     "end": 38.9
+    },
+    {
+     "text": "car.",
+     "start": 38.9,
+     "end": 39.26
+    }
+   ]
+  }
+ ]
+}

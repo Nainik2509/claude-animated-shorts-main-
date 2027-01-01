@@ -1,0 +1,326 @@
+{
+ "fps": 30,
+ "totalFrames": 1369,
+ "note": "frames are video frames at 30 fps (time = frame/30 s); every cue is keyed to a word of timing.json via cues.ts",
+ "shots": {
+  "chase": 0,
+  "stop": 308,
+  "search": 687,
+  "hide": 795,
+  "garage": 980,
+  "spot": 1059,
+  "poster": 1256
+ },
+ "events": [
+  {
+   "frame": 0,
+   "time": 0,
+   "event": "bed: police sirens chasing (hook to L4)"
+  },
+  {
+   "frame": 0,
+   "time": 0,
+   "event": "bed: getaway sports-car engine roar"
+  },
+  {
+   "frame": 0,
+   "time": 0,
+   "event": "bed: beach waves + gulls (boulevard, to L8)"
+  },
+  {
+   "frame": 0,
+   "time": 0,
+   "event": "tire squeal: the getaway coupe fishtails"
+  },
+  {
+   "frame": 2,
+   "time": 0.067,
+   "event": "HUD: WANTED pop + 3 stars flash"
+  },
+  {
+   "frame": 2,
+   "time": 0.067,
+   "event": "shop alarm bell ringing (robbed jewellery shop)"
+  },
+  {
+   "frame": 52,
+   "time": 1.733,
+   "event": "engine boost: pulling away from the cruisers"
+  },
+  {
+   "frame": 137,
+   "time": 4.567,
+   "event": "whoosh: orbit round to the front"
+  },
+  {
+   "frame": 139,
+   "time": 4.633,
+   "event": "HUD: 4th star pops (SPOTTED)"
+  },
+  {
+   "frame": 139,
+   "time": 4.633,
+   "event": "CCTV servo whirr: camera snaps onto him"
+  },
+  {
+   "frame": 221,
+   "time": 7.367,
+   "event": "shop alarm (passing the robbed shop)"
+  },
+  {
+   "frame": 265,
+   "time": 8.833,
+   "event": "CCTV servo whirr x3 (cameras swivel)"
+  },
+  {
+   "frame": 267,
+   "time": 8.9,
+   "event": "HUD: clue badge pop (CCTV)"
+  },
+  {
+   "frame": 283,
+   "time": 9.433,
+   "event": "phone camera shutter (witness)"
+  },
+  {
+   "frame": 289,
+   "time": 9.633,
+   "event": "HUD: clue badge pop (face)"
+  },
+  {
+   "frame": 307,
+   "time": 10.233,
+   "event": "tires screech: stop at the red light"
+  },
+  {
+   "frame": 319,
+   "time": 10.633,
+   "event": "whoosh: crane up to the meter"
+  },
+  {
+   "frame": 356,
+   "time": 11.867,
+   "event": "bed: police radio chatter (to L8)"
+  },
+  {
+   "frame": 358,
+   "time": 11.933,
+   "event": "whoosh: crane down to the laptop"
+  },
+  {
+   "frame": 386,
+   "time": 12.867,
+   "event": "laptop keyboard typing"
+  },
+  {
+   "frame": 453,
+   "time": 15.1,
+   "event": "whip whoosh to the face macro"
+  },
+  {
+   "frame": 456,
+   "time": 15.2,
+   "event": "HUD clue pop + CLUE ADDED card: FACE"
+  },
+  {
+   "frame": 481,
+   "time": 16.033,
+   "event": "whip whoosh to the outfit macro"
+  },
+  {
+   "frame": 484,
+   "time": 16.133,
+   "event": "HUD clue pop + CLUE ADDED card: OUTFIT"
+  },
+  {
+   "frame": 507,
+   "time": 16.9,
+   "event": "whip whoosh to the plate macro"
+  },
+  {
+   "frame": 510,
+   "time": 17,
+   "event": "HUD clue pop + CLUE ADDED card: CAR"
+  },
+  {
+   "frame": 551,
+   "time": 18.367,
+   "event": "whip whoosh to the lens macro"
+  },
+  {
+   "frame": 554,
+   "time": 18.467,
+   "event": "HUD clue pop + CLUE ADDED card: CCTV"
+  },
+  {
+   "frame": 570,
+   "time": 19,
+   "event": "camera lens zoom/servo + shutter"
+  },
+  {
+   "frame": 607,
+   "time": 20.233,
+   "event": "HUD star 1 pops"
+  },
+  {
+   "frame": 616,
+   "time": 20.533,
+   "event": "HUD star 2 + police car pulls in"
+  },
+  {
+   "frame": 626,
+   "time": 20.867,
+   "event": "HUD star 3"
+  },
+  {
+   "frame": 644,
+   "time": 21.467,
+   "event": "HUD star 4 + police car skids in"
+  },
+  {
+   "frame": 654,
+   "time": 21.8,
+   "event": "HUD star 5"
+  },
+  {
+   "frame": 673,
+   "time": 22.433,
+   "event": "HUD star 6 + sirens flare"
+  },
+  {
+   "frame": 690,
+   "time": 23,
+   "event": "whoosh: to the dusk street"
+  },
+  {
+   "frame": 690,
+   "time": 23,
+   "event": "bed: quiet evening street + distant sea (to L11)"
+  },
+  {
+   "frame": 696,
+   "time": 23.2,
+   "event": "walkie-talkie click"
+  },
+  {
+   "frame": 780,
+   "time": 26,
+   "event": "neon \"?\" buzz on"
+  },
+  {
+   "frame": 796,
+   "time": 26.533,
+   "event": "getaway car rolls into the alley"
+  },
+  {
+   "frame": 798,
+   "time": 26.6,
+   "event": "HUD stars turn red"
+  },
+  {
+   "frame": 798,
+   "time": 26.6,
+   "event": "bed: distant sirens searching (to L11)"
+  },
+  {
+   "frame": 840,
+   "time": 28,
+   "event": "CHASE ESCAPED card"
+  },
+  {
+   "frame": 874,
+   "time": 29.133,
+   "event": "engine off"
+  },
+  {
+   "frame": 876,
+   "time": 29.2,
+   "event": "patrol car passes the alley, siren"
+  },
+  {
+   "frame": 923,
+   "time": 30.767,
+   "event": "whoosh: crane up to the hot zone"
+  },
+  {
+   "frame": 965,
+   "time": 32.167,
+   "event": "hot zone alarm pulse"
+  },
+  {
+   "frame": 984,
+   "time": 32.8,
+   "event": "spray paint burst: new car"
+  },
+  {
+   "frame": 1007,
+   "time": 33.567,
+   "event": "zip + cloth swish: new outfit"
+  },
+  {
+   "frame": 1037,
+   "time": 34.567,
+   "event": "pop: disguise on"
+  },
+  {
+   "frame": 1062,
+   "time": 35.4,
+   "event": "car rolls past the cop"
+  },
+  {
+   "frame": 1078,
+   "time": 35.933,
+   "event": "coffee sip"
+  },
+  {
+   "frame": 1097,
+   "time": 36.567,
+   "event": "double-take sting"
+  },
+  {
+   "frame": 1099,
+   "time": 36.633,
+   "event": "RECOGNIZED card"
+  },
+  {
+   "frame": 1118,
+   "time": 37.267,
+   "event": "police cars peel out"
+  },
+  {
+   "frame": 1142,
+   "time": 38.067,
+   "event": "bed: sirens back on (to L14)"
+  },
+  {
+   "frame": 1148,
+   "time": 38.267,
+   "event": "HUD 6 stars flash + engine floors it"
+  },
+  {
+   "frame": 1178,
+   "time": 39.267,
+   "event": "engine roar pulling away"
+  },
+  {
+   "frame": 1222,
+   "time": 40.733,
+   "event": "COPS LOST card + stars blink out"
+  },
+  {
+   "frame": 1260,
+   "time": 42,
+   "event": "car passes the poster"
+  },
+  {
+   "frame": 1307,
+   "time": 43.567,
+   "event": "face dissolves to a question mark"
+  },
+  {
+   "frame": 1323,
+   "time": 44.1,
+   "event": "NO MATCH stamp thud"
+  }
+ ]
+}

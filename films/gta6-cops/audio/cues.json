@@ -1,0 +1,514 @@
+[
+ {
+  "frame": 0,
+  "time": 0.0,
+  "sound": "2029",
+  "db": -27,
+  "why": "police siren chase bed (hook)",
+  "bed": true,
+  "lev_vs_voice_db": -8.0
+ },
+ {
+  "frame": 0,
+  "time": 0.0,
+  "sound": "0534",
+  "db": -29,
+  "why": "getaway engine roar bed",
+  "bed": true,
+  "lev_vs_voice_db": -8.0
+ },
+ {
+  "frame": 0,
+  "time": 0.0,
+  "sound": "0267",
+  "db": -36,
+  "why": "beach waves + gulls (boulevard)",
+  "bed": true,
+  "lev_vs_voice_db": -8.0
+ },
+ {
+  "frame": 0,
+  "time": 0.0,
+  "sound": "0500",
+  "db": -18,
+  "why": "tire squeal: the getaway car fishtails",
+  "lev_vs_voice_db": -8.0
+ },
+ {
+  "frame": 2,
+  "time": 0.07,
+  "sound": "0172",
+  "db": -26,
+  "why": "shop alarm ringing",
+  "lev_vs_voice_db": -7.6
+ },
+ {
+  "frame": 4,
+  "time": 0.13,
+  "sound": "1417",
+  "db": -26,
+  "why": "HUD: WANTED ping",
+  "lev_vs_voice_db": -7.1
+ },
+ {
+  "frame": 52,
+  "time": 1.73,
+  "sound": "0600",
+  "db": -18,
+  "why": "engine boost: losing the cops",
+  "lev_vs_voice_db": -22.3
+ },
+ {
+  "frame": 135,
+  "time": 4.5,
+  "sound": "1417",
+  "db": -24,
+  "why": "HUD: star added + SPOTTED ping",
+  "lev_vs_voice_db": -8.2
+ },
+ {
+  "frame": 137,
+  "time": 4.57,
+  "sound": "1796",
+  "db": -26,
+  "why": "whip round to the front",
+  "lev_vs_voice_db": -8.3
+ },
+ {
+  "frame": 221,
+  "time": 7.37,
+  "sound": "0172",
+  "db": -25,
+  "why": "shop alarm (the crime)",
+  "lev_vs_voice_db": -22.7
+ },
+ {
+  "frame": 265,
+  "time": 8.83,
+  "sound": "0448",
+  "db": -22,
+  "why": "CCTV camera servo click",
+  "lev_vs_voice_db": -9.2
+ },
+ {
+  "frame": 267,
+  "time": 8.9,
+  "sound": "1417",
+  "db": -25,
+  "why": "HUD: CLUE ADDED ping",
+  "lev_vs_voice_db": -9.1
+ },
+ {
+  "frame": 283,
+  "time": 9.43,
+  "sound": "3435",
+  "db": -24,
+  "why": "traffic passes the witness",
+  "lev_vs_voice_db": -9.4
+ },
+ {
+  "frame": 289,
+  "time": 9.63,
+  "sound": "1417",
+  "db": -25,
+  "why": "HUD: CLUE ADDED ping 2",
+  "lev_vs_voice_db": -9.7
+ },
+ {
+  "frame": 307,
+  "time": 10.23,
+  "sound": "2370",
+  "db": -21,
+  "why": "tires screech: stop at the red light",
+  "lev_vs_voice_db": -13.3
+ },
+ {
+  "frame": 319,
+  "time": 10.63,
+  "sound": "1796",
+  "db": -27,
+  "why": "crane-up whoosh to the meter",
+  "lev_vs_voice_db": -7.9
+ },
+ {
+  "frame": 356,
+  "time": 11.87,
+  "sound": "0591",
+  "db": -31,
+  "why": "police radio chatter (suspect file)",
+  "bed": true,
+  "lev_vs_voice_db": -21.5
+ },
+ {
+  "frame": 358,
+  "time": 11.93,
+  "sound": "1796",
+  "db": -29,
+  "why": "crane-down whoosh to the laptop",
+  "lev_vs_voice_db": -21.5
+ },
+ {
+  "frame": 453,
+  "time": 15.1,
+  "sound": "1796",
+  "db": -26,
+  "why": "whip to the face macro",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 456,
+  "time": 15.2,
+  "sound": "1417",
+  "db": -23,
+  "why": "HUD clue pop: face",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 481,
+  "time": 16.03,
+  "sound": "1796",
+  "db": -26,
+  "why": "whip to the outfit macro",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 484,
+  "time": 16.13,
+  "sound": "1417",
+  "db": -23,
+  "why": "HUD clue pop: outfit",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 507,
+  "time": 16.9,
+  "sound": "1796",
+  "db": -26,
+  "why": "whip to the getaway macro",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 510,
+  "time": 17.0,
+  "sound": "1417",
+  "db": -23,
+  "why": "HUD clue pop: getaway",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 551,
+  "time": 18.37,
+  "sound": "1796",
+  "db": -26,
+  "why": "whip to the CCTV macro",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 554,
+  "time": 18.47,
+  "sound": "1417",
+  "db": -23,
+  "why": "HUD clue pop: CCTV",
+  "lev_vs_voice_db": -7.7
+ },
+ {
+  "frame": 570,
+  "time": 19.0,
+  "sound": "0448",
+  "db": -20,
+  "why": "CCTV shutter click",
+  "lev_vs_voice_db": -45.2
+ },
+ {
+  "frame": 607,
+  "time": 20.23,
+  "sound": "1417",
+  "db": -26.0,
+  "why": "HUD star 1 pops",
+  "lev_vs_voice_db": -11.0
+ },
+ {
+  "frame": 615,
+  "time": 20.5,
+  "sound": "0389",
+  "db": -24,
+  "why": "police car pulls in",
+  "lev_vs_voice_db": -23.2
+ },
+ {
+  "frame": 644,
+  "time": 21.47,
+  "sound": "2368",
+  "db": -22,
+  "why": "police car skids in",
+  "lev_vs_voice_db": -7.0
+ },
+ {
+  "frame": 644,
+  "time": 21.47,
+  "sound": "1417",
+  "db": -24.8,
+  "why": "HUD star 4 pops",
+  "lev_vs_voice_db": -7.0
+ },
+ {
+  "frame": 654,
+  "time": 21.8,
+  "sound": "1417",
+  "db": -24.4,
+  "why": "HUD star 5 pops",
+  "lev_vs_voice_db": -5.9
+ },
+ {
+  "frame": 673,
+  "time": 22.43,
+  "sound": "1417",
+  "db": -24.0,
+  "why": "HUD star 6 pops",
+  "lev_vs_voice_db": -8.7
+ },
+ {
+  "frame": 690,
+  "time": 23.0,
+  "sound": "1059",
+  "db": -34,
+  "why": "quiet evening street + sea",
+  "bed": true,
+  "lev_vs_voice_db": -10.2
+ },
+ {
+  "frame": 690,
+  "time": 23.0,
+  "sound": "1796",
+  "db": -28,
+  "why": "transition whoosh to the evening street",
+  "lev_vs_voice_db": -10.2
+ },
+ {
+  "frame": 694,
+  "time": 23.13,
+  "sound": "1417",
+  "db": -25.6,
+  "why": "HUD star 2 pops",
+  "lev_vs_voice_db": -10.2
+ },
+ {
+  "frame": 696,
+  "time": 23.2,
+  "sound": "0589",
+  "db": -24,
+  "why": "walkie-talkie start",
+  "lev_vs_voice_db": -8.8
+ },
+ {
+  "frame": 704,
+  "time": 23.47,
+  "sound": "1417",
+  "db": -25.2,
+  "why": "HUD star 3 pops",
+  "lev_vs_voice_db": -10.2
+ },
+ {
+  "frame": 731,
+  "time": 24.37,
+  "sound": "1417",
+  "db": -26,
+  "why": "COPS LOST ping",
+  "lev_vs_voice_db": -11.1
+ },
+ {
+  "frame": 780,
+  "time": 26.0,
+  "sound": "1417",
+  "db": -28,
+  "why": "WHO? tag ping",
+  "lev_vs_voice_db": -13.0
+ },
+ {
+  "frame": 796,
+  "time": 26.53,
+  "sound": "0389",
+  "db": -24,
+  "why": "getaway car rolls into the alley",
+  "lev_vs_voice_db": -22.3
+ },
+ {
+  "frame": 798,
+  "time": 26.6,
+  "sound": "0886",
+  "db": -34,
+  "why": "distant sirens: the search continues",
+  "bed": true,
+  "lev_vs_voice_db": -21.7
+ },
+ {
+  "frame": 840,
+  "time": 28.0,
+  "sound": "1417",
+  "db": -26,
+  "why": "CHASE ESCAPED ping",
+  "lev_vs_voice_db": -9.2
+ },
+ {
+  "frame": 874,
+  "time": 29.13,
+  "sound": "0655",
+  "db": -24,
+  "why": "engine off + door creak",
+  "lev_vs_voice_db": -16.0
+ },
+ {
+  "frame": 876,
+  "time": 29.2,
+  "sound": "2029",
+  "db": -20,
+  "why": "patrol car passes the alley (siren)",
+  "lev_vs_voice_db": -15.9
+ },
+ {
+  "frame": 922,
+  "time": 30.73,
+  "sound": "1796",
+  "db": -26,
+  "why": "crane up to the hot zone",
+  "lev_vs_voice_db": -9.7
+ },
+ {
+  "frame": 965,
+  "time": 32.17,
+  "sound": "0172",
+  "db": -27,
+  "why": "hot zone alarm pulse",
+  "lev_vs_voice_db": -23.0
+ },
+ {
+  "frame": 984,
+  "time": 32.8,
+  "sound": "0747",
+  "db": -20,
+  "why": "spray paint burst: new car",
+  "lev_vs_voice_db": -8.9
+ },
+ {
+  "frame": 986,
+  "time": 32.87,
+  "sound": "1417",
+  "db": -26,
+  "why": "NEW CAR ping",
+  "lev_vs_voice_db": -8.9
+ },
+ {
+  "frame": 1007,
+  "time": 33.57,
+  "sound": "0014",
+  "db": -18,
+  "why": "zip: new outfit",
+  "lev_vs_voice_db": -10.2
+ },
+ {
+  "frame": 1009,
+  "time": 33.63,
+  "sound": "1417",
+  "db": -26,
+  "why": "NEW OUTFIT ping",
+  "lev_vs_voice_db": -9.6
+ },
+ {
+  "frame": 1037,
+  "time": 34.57,
+  "sound": "1074",
+  "db": -20,
+  "why": "pop: disguise on",
+  "lev_vs_voice_db": -15.8
+ },
+ {
+  "frame": 1062,
+  "time": 35.4,
+  "sound": "0267",
+  "db": -36,
+  "why": "beach waves (late afternoon)",
+  "bed": true,
+  "lev_vs_voice_db": -25.1
+ },
+ {
+  "frame": 1062,
+  "time": 35.4,
+  "sound": "0389",
+  "db": -24,
+  "why": "car B rolls past the cop",
+  "lev_vs_voice_db": -25.1
+ },
+ {
+  "frame": 1097,
+  "time": 36.57,
+  "sound": "1074",
+  "db": -23,
+  "why": "double-take pop",
+  "lev_vs_voice_db": -7.2
+ },
+ {
+  "frame": 1099,
+  "time": 36.63,
+  "sound": "1417",
+  "db": -23,
+  "why": "RECOGNIZED ping",
+  "lev_vs_voice_db": -7.2
+ },
+ {
+  "frame": 1118,
+  "time": 37.27,
+  "sound": "2370",
+  "db": -20,
+  "why": "police cars peel out",
+  "lev_vs_voice_db": -10.2
+ },
+ {
+  "frame": 1142,
+  "time": 38.07,
+  "sound": "2731",
+  "db": -28,
+  "why": "sirens back on (chase back)",
+  "bed": true,
+  "lev_vs_voice_db": -12.5
+ },
+ {
+  "frame": 1148,
+  "time": 38.27,
+  "sound": "0600",
+  "db": -19,
+  "why": "getaway engine floors it",
+  "lev_vs_voice_db": -27.6
+ },
+ {
+  "frame": 1178,
+  "time": 39.27,
+  "sound": "0534",
+  "db": -22,
+  "why": "engine roar: pulling away",
+  "lev_vs_voice_db": -11.9
+ },
+ {
+  "frame": 1260,
+  "time": 42.0,
+  "sound": "3435",
+  "db": -24,
+  "why": "car passes the poster",
+  "lev_vs_voice_db": -32.6
+ },
+ {
+  "frame": 1307,
+  "time": 43.57,
+  "sound": "1796",
+  "db": -22,
+  "why": "face dissolves to a question mark",
+  "lev_vs_voice_db": -14.5
+ },
+ {
+  "frame": 1323,
+  "time": 44.1,
+  "sound": "0448",
+  "db": -16,
+  "why": "NO MATCH stamp",
+  "lev_vs_voice_db": -38.8
+ }
+]

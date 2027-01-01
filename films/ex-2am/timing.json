@@ -1,0 +1,759 @@
+{
+ "fps": 30,
+ "totalFrames": 1278,
+ "duration": 42.6,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 36,
+   "text": "It's 2 AM.",
+   "words": [
+    {
+     "text": "It's",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "text": "2",
+     "start": 0.4,
+     "end": 0.68
+    },
+    {
+     "text": "AM.",
+     "start": 0.68,
+     "end": 1.06
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 36,
+   "b": 126,
+   "text": "You're staring at your phone, typing a message to your ex.",
+   "words": [
+    {
+     "text": "You're",
+     "start": 1.31,
+     "end": 1.37
+    },
+    {
+     "text": "staring",
+     "start": 1.37,
+     "end": 1.67
+    },
+    {
+     "text": "at",
+     "start": 1.67,
+     "end": 1.89
+    },
+    {
+     "text": "your",
+     "start": 1.89,
+     "end": 2.03
+    },
+    {
+     "text": "phone,",
+     "start": 2.03,
+     "end": 2.43
+    },
+    {
+     "text": "typing",
+     "start": 2.68,
+     "end": 2.9
+    },
+    {
+     "text": "a",
+     "start": 2.9,
+     "end": 3.12
+    },
+    {
+     "text": "message",
+     "start": 3.12,
+     "end": 3.36
+    },
+    {
+     "text": "to",
+     "start": 3.36,
+     "end": 3.64
+    },
+    {
+     "text": "your",
+     "start": 3.64,
+     "end": 3.8
+    },
+    {
+     "text": "ex.",
+     "start": 3.8,
+     "end": 4.04
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 126,
+   "b": 231,
+   "text": "You tell yourself it's weakness. It's not. It's your brain.",
+   "words": [
+    {
+     "text": "You",
+     "start": 4.29,
+     "end": 4.35
+    },
+    {
+     "text": "tell",
+     "start": 4.35,
+     "end": 4.61
+    },
+    {
+     "text": "yourself",
+     "start": 4.61,
+     "end": 4.95
+    },
+    {
+     "text": "it's",
+     "start": 4.95,
+     "end": 5.17
+    },
+    {
+     "text": "weakness.",
+     "start": 5.17,
+     "end": 5.59
+    },
+    {
+     "text": "It's",
+     "start": 6.19,
+     "end": 6.35
+    },
+    {
+     "text": "not.",
+     "start": 6.35,
+     "end": 6.63
+    },
+    {
+     "text": "It's",
+     "start": 6.88,
+     "end": 7.02
+    },
+    {
+     "text": "your",
+     "start": 7.02,
+     "end": 7.16
+    },
+    {
+     "text": "brain.",
+     "start": 7.16,
+     "end": 7.54
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 231,
+   "b": 377,
+   "text": "In one small brain-scan study, people who'd just been dumped looked at photos of their ex.",
+   "words": [
+    {
+     "text": "In",
+     "start": 7.79,
+     "end": 7.89
+    },
+    {
+     "text": "one",
+     "start": 7.89,
+     "end": 8.15
+    },
+    {
+     "text": "small",
+     "start": 8.15,
+     "end": 8.53
+    },
+    {
+     "text": "brain-scan",
+     "start": 8.53,
+     "end": 9.09
+    },
+    {
+     "text": "study,",
+     "start": 9.09,
+     "end": 9.53
+    },
+    {
+     "text": "people",
+     "start": 9.78,
+     "end": 9.96
+    },
+    {
+     "text": "who'd",
+     "start": 9.96,
+     "end": 10.22
+    },
+    {
+     "text": "just",
+     "start": 10.22,
+     "end": 10.42
+    },
+    {
+     "text": "been",
+     "start": 10.42,
+     "end": 10.68
+    },
+    {
+     "text": "dumped",
+     "start": 10.68,
+     "end": 11.02
+    },
+    {
+     "text": "looked",
+     "start": 11.02,
+     "end": 11.3
+    },
+    {
+     "text": "at",
+     "start": 11.3,
+     "end": 11.5
+    },
+    {
+     "text": "photos",
+     "start": 11.5,
+     "end": 11.74
+    },
+    {
+     "text": "of",
+     "start": 11.74,
+     "end": 12.0
+    },
+    {
+     "text": "their",
+     "start": 12.0,
+     "end": 12.14
+    },
+    {
+     "text": "ex.",
+     "start": 12.14,
+     "end": 12.42
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 377,
+   "b": 501,
+   "text": "Their reward and craving areas lit up, the same ones tied to addiction.",
+   "words": [
+    {
+     "text": "Their",
+     "start": 12.67,
+     "end": 12.77
+    },
+    {
+     "text": "reward",
+     "start": 12.77,
+     "end": 13.17
+    },
+    {
+     "text": "and",
+     "start": 13.17,
+     "end": 13.37
+    },
+    {
+     "text": "craving",
+     "start": 13.37,
+     "end": 13.73
+    },
+    {
+     "text": "areas",
+     "start": 13.73,
+     "end": 14.17
+    },
+    {
+     "text": "lit",
+     "start": 14.17,
+     "end": 14.47
+    },
+    {
+     "text": "up,",
+     "start": 14.47,
+     "end": 14.75
+    },
+    {
+     "text": "the",
+     "start": 15.0,
+     "end": 15.1
+    },
+    {
+     "text": "same",
+     "start": 15.1,
+     "end": 15.36
+    },
+    {
+     "text": "ones",
+     "start": 15.36,
+     "end": 15.62
+    },
+    {
+     "text": "tied",
+     "start": 15.62,
+     "end": 15.86
+    },
+    {
+     "text": "to",
+     "start": 15.86,
+     "end": 16.04
+    },
+    {
+     "text": "addiction.",
+     "start": 16.04,
+     "end": 16.56
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 501,
+   "b": 609,
+   "text": "So you're not missing them. You're withdrawing. And why 2 AM?",
+   "words": [
+    {
+     "text": "So",
+     "start": 16.81,
+     "end": 16.99
+    },
+    {
+     "text": "you're",
+     "start": 16.99,
+     "end": 17.17
+    },
+    {
+     "text": "not",
+     "start": 17.17,
+     "end": 17.33
+    },
+    {
+     "text": "missing",
+     "start": 17.33,
+     "end": 17.69
+    },
+    {
+     "text": "them.",
+     "start": 17.69,
+     "end": 18.09
+    },
+    {
+     "text": "You're",
+     "start": 18.34,
+     "end": 18.48
+    },
+    {
+     "text": "withdrawing.",
+     "start": 18.48,
+     "end": 19.0
+    },
+    {
+     "text": "And",
+     "start": 19.25,
+     "end": 19.35
+    },
+    {
+     "text": "why",
+     "start": 19.35,
+     "end": 19.59
+    },
+    {
+     "text": "2",
+     "start": 19.59,
+     "end": 19.85
+    },
+    {
+     "text": "AM?",
+     "start": 19.85,
+     "end": 20.15
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 609,
+   "b": 641,
+   "text": "Because you're tired.",
+   "words": [
+    {
+     "text": "Because",
+     "start": 20.4,
+     "end": 20.62
+    },
+    {
+     "text": "you're",
+     "start": 20.62,
+     "end": 20.88
+    },
+    {
+     "text": "tired.",
+     "start": 20.88,
+     "end": 21.2
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 641,
+   "b": 749,
+   "text": "The part of your brain that says don't do it is weakest late at night.",
+   "words": [
+    {
+     "text": "The",
+     "start": 21.45,
+     "end": 21.57
+    },
+    {
+     "text": "part",
+     "start": 21.57,
+     "end": 21.77
+    },
+    {
+     "text": "of",
+     "start": 21.77,
+     "end": 22.05
+    },
+    {
+     "text": "your",
+     "start": 22.05,
+     "end": 22.14
+    },
+    {
+     "text": "brain",
+     "start": 22.14,
+     "end": 22.23
+    },
+    {
+     "text": "that",
+     "start": 22.23,
+     "end": 22.45
+    },
+    {
+     "text": "says",
+     "start": 22.45,
+     "end": 22.69
+    },
+    {
+     "text": "don't",
+     "start": 22.69,
+     "end": 23.27
+    },
+    {
+     "text": "do",
+     "start": 23.27,
+     "end": 23.45
+    },
+    {
+     "text": "it",
+     "start": 23.45,
+     "end": 23.67
+    },
+    {
+     "text": "is",
+     "start": 23.67,
+     "end": 23.95
+    },
+    {
+     "text": "weakest",
+     "start": 23.95,
+     "end": 24.33
+    },
+    {
+     "text": "late",
+     "start": 24.33,
+     "end": 24.65
+    },
+    {
+     "text": "at",
+     "start": 24.65,
+     "end": 24.79
+    },
+    {
+     "text": "night.",
+     "start": 24.79,
+     "end": 25.07
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 749,
+   "b": 865,
+   "text": "The part that craves is loudest. So the fix isn't willpower.",
+   "words": [
+    {
+     "text": "The",
+     "start": 25.07,
+     "end": 25.45
+    },
+    {
+     "text": "part",
+     "start": 25.45,
+     "end": 25.65
+    },
+    {
+     "text": "that",
+     "start": 25.65,
+     "end": 25.85
+    },
+    {
+     "text": "craves",
+     "start": 25.85,
+     "end": 26.45
+    },
+    {
+     "text": "is",
+     "start": 26.45,
+     "end": 26.63
+    },
+    {
+     "text": "loudest.",
+     "start": 26.63,
+     "end": 27.31
+    },
+    {
+     "text": "So",
+     "start": 27.31,
+     "end": 27.69
+    },
+    {
+     "text": "the",
+     "start": 27.69,
+     "end": 27.81
+    },
+    {
+     "text": "fix",
+     "start": 27.81,
+     "end": 28.05
+    },
+    {
+     "text": "isn't",
+     "start": 28.05,
+     "end": 28.55
+    },
+    {
+     "text": "willpower.",
+     "start": 28.55,
+     "end": 28.93
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 865,
+   "b": 986,
+   "text": "Put the phone in another room. Mute their story. Delete the number.",
+   "words": [
+    {
+     "text": "Put",
+     "start": 28.93,
+     "end": 29.47
+    },
+    {
+     "text": "the",
+     "start": 29.47,
+     "end": 29.63
+    },
+    {
+     "text": "phone",
+     "start": 29.63,
+     "end": 29.89
+    },
+    {
+     "text": "in",
+     "start": 29.89,
+     "end": 30.05
+    },
+    {
+     "text": "another",
+     "start": 30.05,
+     "end": 30.31
+    },
+    {
+     "text": "room.",
+     "start": 30.31,
+     "end": 30.75
+    },
+    {
+     "text": "Mute",
+     "start": 30.75,
+     "end": 31.21
+    },
+    {
+     "text": "their",
+     "start": 31.21,
+     "end": 31.39
+    },
+    {
+     "text": "story.",
+     "start": 31.39,
+     "end": 31.89
+    },
+    {
+     "text": "Delete",
+     "start": 31.89,
+     "end": 32.39
+    },
+    {
+     "text": "the",
+     "start": 32.39,
+     "end": 32.63
+    },
+    {
+     "text": "number.",
+     "start": 32.63,
+     "end": 32.97
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 986,
+   "b": 1023,
+   "text": "You're not weak.",
+   "words": [
+    {
+     "text": "You're",
+     "start": 32.97,
+     "end": 33.55
+    },
+    {
+     "text": "not",
+     "start": 33.55,
+     "end": 33.75
+    },
+    {
+     "text": "weak.",
+     "start": 33.75,
+     "end": 34.19
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 1023,
+   "b": 1127,
+   "text": "You're in withdrawal, at 2 AM, with your phone in reach.",
+   "words": [
+    {
+     "text": "You're",
+     "start": 34.19,
+     "end": 34.67
+    },
+    {
+     "text": "in",
+     "start": 34.67,
+     "end": 34.77
+    },
+    {
+     "text": "withdrawal,",
+     "start": 34.77,
+     "end": 35.27
+    },
+    {
+     "text": "at",
+     "start": 35.27,
+     "end": 35.77
+    },
+    {
+     "text": "2",
+     "start": 35.77,
+     "end": 36.01
+    },
+    {
+     "text": "AM,",
+     "start": 36.01,
+     "end": 36.37
+    },
+    {
+     "text": "with",
+     "start": 36.57,
+     "end": 36.73
+    },
+    {
+     "text": "your",
+     "start": 36.73,
+     "end": 36.89
+    },
+    {
+     "text": "phone",
+     "start": 36.89,
+     "end": 37.17
+    },
+    {
+     "text": "in",
+     "start": 37.17,
+     "end": 37.31
+    },
+    {
+     "text": "reach.",
+     "start": 37.31,
+     "end": 37.65
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 1127,
+   "b": 1278,
+   "text": "Send this to someone who still watches their ex's story.",
+   "words": [
+    {
+     "text": "Send",
+     "start": 37.65,
+     "end": 38.85
+    },
+    {
+     "text": "this",
+     "start": 38.85,
+     "end": 39.01
+    },
+    {
+     "text": "to",
+     "start": 39.01,
+     "end": 39.17
+    },
+    {
+     "text": "someone",
+     "start": 39.17,
+     "end": 39.43
+    },
+    {
+     "text": "who",
+     "start": 39.43,
+     "end": 39.57
+    },
+    {
+     "text": "still",
+     "start": 39.57,
+     "end": 39.87
+    },
+    {
+     "text": "watches",
+     "start": 39.87,
+     "end": 40.21
+    },
+    {
+     "text": "their",
+     "start": 40.21,
+     "end": 40.45
+    },
+    {
+     "text": "ex's",
+     "start": 40.45,
+     "end": 40.83
+    },
+    {
+     "text": "story.",
+     "start": 40.83,
+     "end": 41.13
+    }
+   ]
+  }
+ ]
+}

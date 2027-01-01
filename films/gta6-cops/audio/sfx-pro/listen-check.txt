@@ -1,0 +1,61 @@
+GTA6 Cops PRO mix listen-check  (voice median = 0 dB; hits target <= -8, beds -26..-33 before ducking)
+integrated -14.10 LUFS, true peak -1.50 dBTP, 47 hits + 9 beds over 45.6 s
+hits per 10 s window (step 5 s): 9 8 12 12 10 11 12 10 4
+
+frame   time sound      cue_vs_voiceref voice_here cue-voice_here  why
+    0   0.00 mk-2930              -32.2        0.6          -32.8  [bed] city traffic ambience (boulevard)
+    0   0.00 mk-361               -33.2        0.8          -34.0  [bed] downtown crowd murmur (boulevard)
+    0   0.00 mk-1641              -30.1        0.7          -30.8  [bed] US police siren wail/yelp chasing (hook)
+    0   0.00 fs-614627            -12.0        3.4          -15.4  tyre screech: getaway coupe fishtails
+    0   0.00 fs-159744            -14.0       -5.1           -8.9  cruiser siren passes the camera (real Doppler pass-by)
+    2   0.07 mk-786               -21.0       -2.6          -18.4  HUD: WANTED + 3 stars, warning swell
+   52   1.73 fs-113205            -32.2        0.7          -32.9  [bed] sports-car engine under the chase
+   52   1.73 fs-339703            -12.0       -0.2          -11.8  engine rev + acceleration: pulling away
+  122   4.07 mk-1490              -17.0       -4.2          -12.8  transition whoosh: orbit to the front
+  139   4.63 mk-1436              -17.0       -4.8          -12.2  CCTV servo whirr: camera snaps onto him
+  265   8.83 mk-1436              -18.0       -4.1          -13.9  CCTV cameras swivel (servo)
+  283   9.43 mk-1430              -14.0       -4.0          -10.0  witness phone camera shutter
+  289   9.63 mk-2357              -18.0       -3.4          -14.6  HUD: clue badge pop
+  301  10.03 fs-233558            -10.0        6.9          -16.9  tyre screech: stop at the red light
+  304  10.13 mk-1489              -19.0        4.1          -23.1  whoosh: crane up to the meter
+  356  11.87 fs-825989            -15.0       -1.3          -13.7  police radio squelch chirp (dispatch opens)
+  367  12.23 mk-2561              -21.0       -0.9          -20.1  radio static tail (no speech)
+  445  14.83 mk-1491              -20.0       -7.3          -12.7  whip whoosh to the face macro
+  456  15.20 mk-2354              -16.0       -1.3          -14.7  HUD: CLUE ADDED soft pop (face)
+  484  16.13 mk-2354              -16.0       -0.4          -15.6  HUD: CLUE ADDED soft pop (outfit)
+  510  17.00 mk-2354              -16.0        3.9          -19.9  HUD: CLUE ADDED soft pop (car)
+  554  18.47 mk-2354              -16.0       -0.3          -15.7  HUD: CLUE ADDED soft pop (CCTV)
+  570  19.00 mk-1436              -17.0       -2.7          -14.3  CCTV lens zoom servo whirr
+  584  19.47 mk-1133              -14.0       -2.6          -11.4  CCTV camera shutter: caught
+  599  19.97 mk-786               -16.0       -1.5          -14.5  warning swell as the six stars appear
+  644  21.47 fs-71736             -13.0       -1.5          -11.5  police car skids in (tyres)
+  660  22.00 mk-1492              -17.0        6.0          -23.0  transition whoosh to the dusk street
+  673  22.43 fs-157866            -15.0        6.2          -21.2  sirens flare: yelp burst on star 6
+  687  22.90 mk-2930              -34.7        0.8          -35.5  [bed] city traffic, quieter (dusk street / alley)
+  693  23.10 mk-1107              -15.0        2.7          -17.7  HUD: stars turn hollow, gentle chime
+  706  23.53 fs-825989            -17.0        1.4          -18.4  walkie-talkie squelch
+  796  26.53 fs-152660            -16.0        2.8          -18.8  getaway car rolls into the alley
+  798  26.60 mk-2700              -32.1        0.9          -33.0  [bed] police helicopter rotor overhead: the search
+  798  26.60 mk-2298              -22.0       -2.0          -20.0  HUD: red stars, low tense pulse
+  840  28.00 mk-2867              -18.0       -3.4          -14.6  HUD: CHASE ESCAPED soft tone
+  852  28.40 fs-159742            -14.0       -1.5          -12.5  patrol car passes the alley (siren Doppler)
+  884  29.47 mk-1564              -14.0       -3.9          -10.1  car door closes in the alley
+  908  30.27 mk-1489              -19.0        4.0          -23.0  whoosh: crane up to the hot zone
+  962  32.07 fs-707374            -14.0       -4.4           -9.6  spray can shake + hiss: new car colour
+  965  32.17 mk-2295              -20.0       -1.1          -18.9  HUD: hot zone, low pulse
+  970  32.33 mk-1898              -15.0        3.7          -18.7  clothes swish: new outfit
+ 1027  34.23 fs-334219            -18.0       -0.3          -17.7  cloth rustle: cap/glasses on
+ 1037  34.57 mk-2358              -18.0        5.8          -23.8  HUD: disguise on, soft pop
+ 1056  35.20 fs-339700            -15.0        4.5          -19.5  car rolls past the cop
+ 1059  35.30 mk-2930              -34.1        1.1          -35.2  [bed] city traffic (spotted street, poster)
+ 1059  35.30 mk-361               -35.1        2.2          -37.3  [bed] downtown crowd murmur (sidewalk cop)
+ 1097  36.57 mk-2569              -15.0        3.6          -18.6  HUD: RECOGNIZED tense tone
+ 1114  37.13 fs-233558            -12.0        2.8          -14.8  police cars peel out (tyres)
+ 1124  37.47 fs-157866            -16.0       -0.0          -16.0  yelp: pursuit restarts
+ 1142  38.07 fs-223824            -30.7        0.3          -31.0  [bed] sirens back on: wail + yelp (chase back)
+ 1148  38.27 fs-339703            -12.0       -1.6          -10.4  engine floors it
+ 1186  39.53 mk-1538              -16.0        4.2          -20.2  fast car drive-by: pulling away
+ 1222  40.73 mk-1107              -16.0       -3.2          -12.8  HUD: COPS LOST, stars blink out (chime)
+ 1250  41.67 fs-339700            -17.0        2.1          -19.1  car passes the poster
+ 1277  42.57 mk-1492              -18.0       -0.5          -17.5  whoosh: face dissolves to ?
+ 1323  44.10 mk-2297              -12.0      -21.2            9.2  NO MATCH stamp thud

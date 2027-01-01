@@ -1,0 +1,774 @@
+{
+ "fps": 30,
+ "totalFrames": 1322,
+ "duration": 44.06666666666667,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 95,
+   "text": "In Japan, you can rent a dad. And a mom.",
+   "words": [
+    {
+     "text": "In",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "text": "Japan,",
+     "start": 0.22,
+     "end": 0.54
+    },
+    {
+     "text": "you",
+     "start": 1.1,
+     "end": 1.16
+    },
+    {
+     "text": "can",
+     "start": 1.16,
+     "end": 1.34
+    },
+    {
+     "text": "rent",
+     "start": 1.34,
+     "end": 1.6
+    },
+    {
+     "text": "a",
+     "start": 1.6,
+     "end": 1.82
+    },
+    {
+     "text": "dad.",
+     "start": 1.82,
+     "end": 2.18
+    },
+    {
+     "text": "And",
+     "start": 2.43,
+     "end": 2.65
+    },
+    {
+     "text": "a",
+     "start": 2.65,
+     "end": 2.75
+    },
+    {
+     "text": "mom.",
+     "start": 2.75,
+     "end": 3.01
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 95,
+   "b": 193,
+   "text": "And an entire wedding party. It's a real business.",
+   "words": [
+    {
+     "text": "And",
+     "start": 3.26,
+     "end": 3.54
+    },
+    {
+     "text": "an",
+     "start": 3.54,
+     "end": 3.72
+    },
+    {
+     "text": "entire",
+     "start": 3.72,
+     "end": 4.24
+    },
+    {
+     "text": "wedding",
+     "start": 4.24,
+     "end": 4.64
+    },
+    {
+     "text": "party.",
+     "start": 4.64,
+     "end": 5.04
+    },
+    {
+     "text": "It's",
+     "start": 5.29,
+     "end": 5.49
+    },
+    {
+     "text": "a",
+     "start": 5.49,
+     "end": 5.59
+    },
+    {
+     "text": "real",
+     "start": 5.59,
+     "end": 5.85
+    },
+    {
+     "text": "business.",
+     "start": 5.85,
+     "end": 6.29
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 193,
+   "b": 315,
+   "text": "Agencies send actors to play your father, your friend, even your husband.",
+   "words": [
+    {
+     "text": "Agencies",
+     "start": 6.54,
+     "end": 6.82
+    },
+    {
+     "text": "send",
+     "start": 6.82,
+     "end": 7.2
+    },
+    {
+     "text": "actors",
+     "start": 7.2,
+     "end": 7.62
+    },
+    {
+     "text": "to",
+     "start": 7.62,
+     "end": 7.88
+    },
+    {
+     "text": "play",
+     "start": 7.88,
+     "end": 8.06
+    },
+    {
+     "text": "your",
+     "start": 8.06,
+     "end": 8.22
+    },
+    {
+     "text": "father,",
+     "start": 8.22,
+     "end": 8.56
+    },
+    {
+     "text": "your",
+     "start": 8.98,
+     "end": 9.08
+    },
+    {
+     "text": "friend,",
+     "start": 9.08,
+     "end": 9.46
+    },
+    {
+     "text": "even",
+     "start": 9.71,
+     "end": 9.87
+    },
+    {
+     "text": "your",
+     "start": 9.87,
+     "end": 10.03
+    },
+    {
+     "text": "husband.",
+     "start": 10.03,
+     "end": 10.35
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 315,
+   "b": 400,
+   "text": "Some are hired for one day. Others for years.",
+   "words": [
+    {
+     "text": "Some",
+     "start": 10.6,
+     "end": 10.72
+    },
+    {
+     "text": "are",
+     "start": 10.72,
+     "end": 10.88
+    },
+    {
+     "text": "hired",
+     "start": 10.88,
+     "end": 11.1
+    },
+    {
+     "text": "for",
+     "start": 11.1,
+     "end": 11.34
+    },
+    {
+     "text": "one",
+     "start": 11.34,
+     "end": 11.56
+    },
+    {
+     "text": "day.",
+     "start": 11.56,
+     "end": 11.86
+    },
+    {
+     "text": "Others",
+     "start": 12.11,
+     "end": 12.37
+    },
+    {
+     "text": "for",
+     "start": 12.37,
+     "end": 12.81
+    },
+    {
+     "text": "years.",
+     "start": 12.81,
+     "end": 13.17
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 400,
+   "b": 504,
+   "text": "A groom hires fake coworkers so his wedding doesn't look empty.",
+   "words": [
+    {
+     "text": "A",
+     "start": 13.42,
+     "end": 13.54
+    },
+    {
+     "text": "groom",
+     "start": 13.54,
+     "end": 13.8
+    },
+    {
+     "text": "hires",
+     "start": 13.8,
+     "end": 14.18
+    },
+    {
+     "text": "fake",
+     "start": 14.18,
+     "end": 14.54
+    },
+    {
+     "text": "coworkers",
+     "start": 14.54,
+     "end": 15.0
+    },
+    {
+     "text": "so",
+     "start": 15.0,
+     "end": 15.38
+    },
+    {
+     "text": "his",
+     "start": 15.38,
+     "end": 15.52
+    },
+    {
+     "text": "wedding",
+     "start": 15.52,
+     "end": 15.8
+    },
+    {
+     "text": "doesn't",
+     "start": 15.8,
+     "end": 16.1
+    },
+    {
+     "text": "look",
+     "start": 16.1,
+     "end": 16.28
+    },
+    {
+     "text": "empty.",
+     "start": 16.28,
+     "end": 16.64
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 504,
+   "b": 634,
+   "text": "A single mom hires a dad so her kid isn't treated differently at school.",
+   "words": [
+    {
+     "text": "A",
+     "start": 16.89,
+     "end": 17.05
+    },
+    {
+     "text": "single",
+     "start": 17.05,
+     "end": 17.29
+    },
+    {
+     "text": "mom",
+     "start": 17.29,
+     "end": 17.61
+    },
+    {
+     "text": "hires",
+     "start": 17.61,
+     "end": 17.97
+    },
+    {
+     "text": "a",
+     "start": 17.97,
+     "end": 18.23
+    },
+    {
+     "text": "dad",
+     "start": 18.23,
+     "end": 18.69
+    },
+    {
+     "text": "so",
+     "start": 18.69,
+     "end": 19.13
+    },
+    {
+     "text": "her",
+     "start": 19.13,
+     "end": 19.29
+    },
+    {
+     "text": "kid",
+     "start": 19.29,
+     "end": 19.51
+    },
+    {
+     "text": "isn't",
+     "start": 19.51,
+     "end": 19.77
+    },
+    {
+     "text": "treated",
+     "start": 19.77,
+     "end": 20.01
+    },
+    {
+     "text": "differently",
+     "start": 20.01,
+     "end": 20.43
+    },
+    {
+     "text": "at",
+     "start": 20.43,
+     "end": 20.67
+    },
+    {
+     "text": "school.",
+     "start": 20.67,
+     "end": 20.97
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 634,
+   "b": 761,
+   "text": "It sounds funny, until you hear why. Not money. Not tricks.",
+   "words": [
+    {
+     "text": "It",
+     "start": 21.22,
+     "end": 21.34
+    },
+    {
+     "text": "sounds",
+     "start": 21.34,
+     "end": 21.62
+    },
+    {
+     "text": "funny,",
+     "start": 21.62,
+     "end": 22.04
+    },
+    {
+     "text": "until",
+     "start": 22.29,
+     "end": 22.65
+    },
+    {
+     "text": "you",
+     "start": 22.65,
+     "end": 22.83
+    },
+    {
+     "text": "hear",
+     "start": 22.83,
+     "end": 23.01
+    },
+    {
+     "text": "why.",
+     "start": 23.01,
+     "end": 23.35
+    },
+    {
+     "text": "Not",
+     "start": 23.35,
+     "end": 24.07
+    },
+    {
+     "text": "money.",
+     "start": 24.07,
+     "end": 24.45
+    },
+    {
+     "text": "Not",
+     "start": 24.7,
+     "end": 24.76
+    },
+    {
+     "text": "tricks.",
+     "start": 24.76,
+     "end": 25.2
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 761,
+   "b": 847,
+   "text": "Shame, loneliness, and pressure to look normal.",
+   "words": [
+    {
+     "text": "Shame,",
+     "start": 25.45,
+     "end": 25.71
+    },
+    {
+     "text": "loneliness,",
+     "start": 25.96,
+     "end": 26.28
+    },
+    {
+     "text": "and",
+     "start": 26.8,
+     "end": 26.92
+    },
+    {
+     "text": "pressure",
+     "start": 26.92,
+     "end": 27.26
+    },
+    {
+     "text": "to",
+     "start": 27.26,
+     "end": 27.54
+    },
+    {
+     "text": "look",
+     "start": 27.54,
+     "end": 27.68
+    },
+    {
+     "text": "normal.",
+     "start": 27.68,
+     "end": 28.08
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 847,
+   "b": 959,
+   "text": "The actors say the strangest part is that clients start to mean it.",
+   "words": [
+    {
+     "text": "The",
+     "start": 28.33,
+     "end": 28.45
+    },
+    {
+     "text": "actors",
+     "start": 28.45,
+     "end": 28.71
+    },
+    {
+     "text": "say",
+     "start": 28.71,
+     "end": 29.03
+    },
+    {
+     "text": "the",
+     "start": 29.03,
+     "end": 29.21
+    },
+    {
+     "text": "strangest",
+     "start": 29.21,
+     "end": 29.77
+    },
+    {
+     "text": "part",
+     "start": 29.77,
+     "end": 30.01
+    },
+    {
+     "text": "is",
+     "start": 30.01,
+     "end": 30.29
+    },
+    {
+     "text": "that",
+     "start": 30.29,
+     "end": 30.47
+    },
+    {
+     "text": "clients",
+     "start": 30.47,
+     "end": 30.79
+    },
+    {
+     "text": "start",
+     "start": 30.79,
+     "end": 31.13
+    },
+    {
+     "text": "to",
+     "start": 31.13,
+     "end": 31.29
+    },
+    {
+     "text": "mean",
+     "start": 31.29,
+     "end": 31.53
+    },
+    {
+     "text": "it.",
+     "start": 31.53,
+     "end": 31.81
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 959,
+   "b": 1042,
+   "text": "The hugs are real, even when the family isn't.",
+   "words": [
+    {
+     "text": "The",
+     "start": 32.06,
+     "end": 32.14
+    },
+    {
+     "text": "hugs",
+     "start": 32.14,
+     "end": 32.32
+    },
+    {
+     "text": "are",
+     "start": 32.32,
+     "end": 32.56
+    },
+    {
+     "text": "real,",
+     "start": 32.56,
+     "end": 32.96
+    },
+    {
+     "text": "even",
+     "start": 33.21,
+     "end": 33.43
+    },
+    {
+     "text": "when",
+     "start": 33.43,
+     "end": 33.63
+    },
+    {
+     "text": "the",
+     "start": 33.63,
+     "end": 33.75
+    },
+    {
+     "text": "family",
+     "start": 33.75,
+     "end": 34.03
+    },
+    {
+     "text": "isn't.",
+     "start": 34.03,
+     "end": 34.57
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "a": 1042,
+   "b": 1138,
+   "text": "So in Japan, family isn't always who you're born to.",
+   "words": [
+    {
+     "text": "So",
+     "start": 34.82,
+     "end": 34.92
+    },
+    {
+     "text": "in",
+     "start": 34.92,
+     "end": 35.12
+    },
+    {
+     "text": "Japan,",
+     "start": 35.12,
+     "end": 35.48
+    },
+    {
+     "text": "family",
+     "start": 35.98,
+     "end": 36.2
+    },
+    {
+     "text": "isn't",
+     "start": 36.2,
+     "end": 36.62
+    },
+    {
+     "text": "always",
+     "start": 36.62,
+     "end": 36.88
+    },
+    {
+     "text": "who",
+     "start": 36.88,
+     "end": 37.08
+    },
+    {
+     "text": "you're",
+     "start": 37.08,
+     "end": 37.26
+    },
+    {
+     "text": "born",
+     "start": 37.26,
+     "end": 37.48
+    },
+    {
+     "text": "to.",
+     "start": 37.48,
+     "end": 37.78
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "a": 1138,
+   "b": 1203,
+   "text": "Sometimes it's just who shows up.",
+   "words": [
+    {
+     "text": "Sometimes",
+     "start": 38.03,
+     "end": 38.41
+    },
+    {
+     "text": "it's",
+     "start": 38.61,
+     "end": 39.09
+    },
+    {
+     "text": "just",
+     "start": 39.09,
+     "end": 39.23
+    },
+    {
+     "text": "who",
+     "start": 39.23,
+     "end": 39.45
+    },
+    {
+     "text": "shows",
+     "start": 39.45,
+     "end": 39.63
+    },
+    {
+     "text": "up.",
+     "start": 39.63,
+     "end": 39.95
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "a": 1203,
+   "b": 1322,
+   "text": "Send this to the friend who'd pick the best fake dad.",
+   "words": [
+    {
+     "text": "Send",
+     "start": 40.2,
+     "end": 40.34
+    },
+    {
+     "text": "this",
+     "start": 40.34,
+     "end": 40.48
+    },
+    {
+     "text": "to",
+     "start": 40.48,
+     "end": 40.64
+    },
+    {
+     "text": "the",
+     "start": 40.64,
+     "end": 40.78
+    },
+    {
+     "text": "friend",
+     "start": 40.78,
+     "end": 40.98
+    },
+    {
+     "text": "who'd",
+     "start": 40.98,
+     "end": 41.24
+    },
+    {
+     "text": "pick",
+     "start": 41.24,
+     "end": 41.38
+    },
+    {
+     "text": "the",
+     "start": 41.38,
+     "end": 41.56
+    },
+    {
+     "text": "best",
+     "start": 41.56,
+     "end": 41.92
+    },
+    {
+     "text": "fake",
+     "start": 41.92,
+     "end": 42.24
+    },
+    {
+     "text": "dad.",
+     "start": 42.24,
+     "end": 42.56
+    }
+   ]
+  }
+ ]
+}

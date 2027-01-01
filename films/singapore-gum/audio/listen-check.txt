@@ -1,0 +1,36 @@
+Singapore Gum SFX listen-check  (voice median = 0 dB; hits target -12..-21, beds -27..-32 before ducking)
+integrated -14.00 LUFS, true peak -1.60 dBTP, length 1873600 samples = 39.0333 s (target 1873600), 27 hits + 4 beds
+hits per 10 s window (step 5 s): 6 12 13 6 4 4 4 2
+
+frame   time         src sound      cue_vs_vref voice_here cue-voice_here  event: why
+    0   0.00           - mk-1837          -33.6        0.0          -33.6  [bed] bed shop: shop: refrigerator hum room tone
+    6   0.20     default mk-1907          -16.8        1.8          -18.6  drawer shut: wooden drawer slides shut
+   60   2.00     default fs-563265        -17.0        0.4          -17.4  coin tap: coin placed on the counter
+  121   4.03     default fs-335364        -18.0        1.6          -19.6  shutter down: small roller shutter rattles down, clunks shut
+  155   5.17     default mk-1104          -18.0       -1.9          -16.1  card flip: card flip
+  212   7.07     default mk-3204          -16.0       -0.4          -15.6  tray set down: plastic tray set on the counter
+  223   7.43           - mk-1639          -32.0        1.1          -33.1  [bed] bed train: metro station / train ambience (no speech)
+  245   8.17     default mk-324           -18.0       -1.6          -16.4  gum stick: sticky gum squish
+  300  10.00     default mk-224           -21.0       -1.4          -19.6  door chime: generic 3-tone door chime (ascending triad)
+  310  10.33     default mk-1638          -19.0       -1.8          -17.2  doors close: sliding door motor / slide closing
+  322  10.73     default mk-1638          -16.0        4.5          -20.5  doors jam: doors bump on the jam (soft thunk)
+  332  11.07     default mk-1637          -19.0       -3.5          -15.5  doors reopen: sliding door motor: reopen
+  349  11.63     default fs-705390        -19.0      -11.3           -7.7  train stop: air brake hiss / pneumatic release
+  360  12.00           - mk-3199          -35.8        2.2          -38.0  [bed] bed lobby: quiet indoor lobby room tone
+  409  13.63     default mk-1117          -18.0        4.4          -22.4  button press: button click
+  418  13.93     default mk-3102          -18.0        1.7          -19.7  sticky peel: sticky peel off the button
+  429  14.30     default fs-383804        -16.0        1.8          -17.8  mail flap: metal mailbox flap clack
+  440  14.67     default mk-3100          -19.0      -16.9           -2.1  envelope peel: envelope flap peel
+  447  14.90           - mk-1837          -33.1       -0.3          -32.8  [bed] bed shop 2: shop: refrigerator hum room tone (return)
+  468  15.60     default mk-2383          -19.0        2.4          -21.4  invoice unroll: paper invoice unrolls
+  531  17.70     default mk-2854          -17.0       -0.7          -16.3  shutter latch: shutter latch / padlock click
+  586  19.53     default mk-2857          -19.0        0.9          -19.9  drawer latch: small drawer latch click
+  592  19.73     default fs-689125        -21.0        0.9          -21.9  step: soft shoe step
+  633  21.10     default mk-1906          -17.0        0.2          -17.2  drawer open: drawer slides open
+  713  23.77     default mk-2385          -20.0        0.6          -20.6  pack rustle: small package rustle
+  800  26.67     default mk-2370          -21.0      -18.0           -3.0  pen scratch: pen writing on paper
+  893  29.77     default fs-344432        -18.0       -2.2          -15.8  carton slide: cardboard carton slides
+  905  30.17     default mk-2858          -17.0       -0.3          -16.7  hatch latch: hatch latch
+ 1020  34.00     default mk-2996          -19.0       -1.5          -17.5  bag fold: paper bag crinkle / fold
+ 1104  36.80     default fs-269338        -19.0       -4.2          -14.8  wrapper crinkle: candy wrapper crinkle
+ 1140  38.00     default mk-486           -16.0     -219.8          203.8  bin lid: pedal bin lid clicks shut

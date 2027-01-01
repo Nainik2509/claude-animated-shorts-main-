@@ -1,0 +1,660 @@
+{
+ "fps": 30,
+ "totalFrames": 1171,
+ "duration": 39.03333333333333,
+ "speed": 1.0,
+ "voice": "ElevenLabs PVC Mike - 2D & 3D POV Storytime (owner take, 2026-11-12)",
+ "timingSource": "faster-whisper small.en, fuzzy-aligned to caption tokens",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 108,
+   "text": "In Singapore, you can't walk into a shop and buy chewing gum.",
+   "words": [
+    {
+     "text": "In",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "text": "Singapore,",
+     "start": 0.22,
+     "end": 0.56
+    },
+    {
+     "text": "you",
+     "start": 1.2,
+     "end": 1.25
+    },
+    {
+     "text": "can't",
+     "start": 1.22,
+     "end": 1.58
+    },
+    {
+     "text": "walk",
+     "start": 1.58,
+     "end": 1.72
+    },
+    {
+     "text": "into",
+     "start": 1.72,
+     "end": 1.96
+    },
+    {
+     "text": "a",
+     "start": 1.96,
+     "end": 2.14
+    },
+    {
+     "text": "shop",
+     "start": 2.14,
+     "end": 2.44
+    },
+    {
+     "text": "and",
+     "start": 2.44,
+     "end": 2.62
+    },
+    {
+     "text": "buy",
+     "start": 2.62,
+     "end": 2.82
+    },
+    {
+     "text": "chewing",
+     "start": 2.82,
+     "end": 3.18
+    },
+    {
+     "text": "gum.",
+     "start": 3.18,
+     "end": 3.44
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "a": 108,
+   "b": 229,
+   "text": "It's been banned from sale since 1992. The reason?",
+   "words": [
+    {
+     "text": "It's",
+     "start": 3.69,
+     "end": 3.85
+    },
+    {
+     "text": "been",
+     "start": 3.85,
+     "end": 4.03
+    },
+    {
+     "text": "banned",
+     "start": 4.03,
+     "end": 4.31
+    },
+    {
+     "text": "from",
+     "start": 4.31,
+     "end": 4.53
+    },
+    {
+     "text": "sale",
+     "start": 4.53,
+     "end": 4.89
+    },
+    {
+     "text": "since",
+     "start": 4.89,
+     "end": 5.17
+    },
+    {
+     "text": "1992.",
+     "start": 5.17,
+     "end": 5.99
+    },
+    {
+     "text": "The",
+     "start": 6.87,
+     "end": 6.99
+    },
+    {
+     "text": "reason?",
+     "start": 6.99,
+     "end": 7.23
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "a": 229,
+   "b": 366,
+   "text": "People were sticking it on train doors, so the doors couldn't close and the trains stopped.",
+   "words": [
+    {
+     "text": "People",
+     "start": 7.75,
+     "end": 7.93
+    },
+    {
+     "text": "were",
+     "start": 7.93,
+     "end": 8.15
+    },
+    {
+     "text": "sticking",
+     "start": 8.15,
+     "end": 8.47
+    },
+    {
+     "text": "it",
+     "start": 8.47,
+     "end": 8.69
+    },
+    {
+     "text": "on",
+     "start": 8.69,
+     "end": 8.85
+    },
+    {
+     "text": "train",
+     "start": 8.85,
+     "end": 9.19
+    },
+    {
+     "text": "doors,",
+     "start": 9.19,
+     "end": 9.51
+    },
+    {
+     "text": "so",
+     "start": 9.75,
+     "end": 9.91
+    },
+    {
+     "text": "the",
+     "start": 9.91,
+     "end": 10.03
+    },
+    {
+     "text": "doors",
+     "start": 10.03,
+     "end": 10.25
+    },
+    {
+     "text": "couldn't",
+     "start": 10.25,
+     "end": 10.65
+    },
+    {
+     "text": "close",
+     "start": 10.65,
+     "end": 10.97
+    },
+    {
+     "text": "and",
+     "start": 10.97,
+     "end": 11.23
+    },
+    {
+     "text": "the",
+     "start": 11.23,
+     "end": 11.37
+    },
+    {
+     "text": "trains",
+     "start": 11.37,
+     "end": 11.63
+    },
+    {
+     "text": "stopped.",
+     "start": 11.63,
+     "end": 12.05
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "a": 366,
+   "b": 453,
+   "text": "They also stuck it in elevator buttons and mailboxes.",
+   "words": [
+    {
+     "text": "They",
+     "start": 12.3,
+     "end": 12.4
+    },
+    {
+     "text": "also",
+     "start": 12.4,
+     "end": 12.7
+    },
+    {
+     "text": "stuck",
+     "start": 12.7,
+     "end": 12.98
+    },
+    {
+     "text": "it",
+     "start": 12.98,
+     "end": 13.12
+    },
+    {
+     "text": "in",
+     "start": 13.12,
+     "end": 13.28
+    },
+    {
+     "text": "elevator",
+     "start": 13.28,
+     "end": 13.62
+    },
+    {
+     "text": "buttons",
+     "start": 13.62,
+     "end": 14.04
+    },
+    {
+     "text": "and",
+     "start": 14.04,
+     "end": 14.3
+    },
+    {
+     "text": "mailboxes.",
+     "start": 14.3,
+     "end": 14.94
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "a": 453,
+   "b": 569,
+   "text": "The cleanup bill got huge, so the government banned selling it.",
+   "words": [
+    {
+     "text": "The",
+     "start": 15.19,
+     "end": 15.33
+    },
+    {
+     "text": "cleanup",
+     "start": 15.33,
+     "end": 15.61
+    },
+    {
+     "text": "bill",
+     "start": 15.61,
+     "end": 15.91
+    },
+    {
+     "text": "got",
+     "start": 15.91,
+     "end": 16.23
+    },
+    {
+     "text": "huge,",
+     "start": 16.23,
+     "end": 16.73
+    },
+    {
+     "text": "so",
+     "start": 17.11,
+     "end": 17.29
+    },
+    {
+     "text": "the",
+     "start": 17.29,
+     "end": 17.41
+    },
+    {
+     "text": "government",
+     "start": 17.41,
+     "end": 17.69
+    },
+    {
+     "text": "banned",
+     "start": 17.69,
+     "end": 18.17
+    },
+    {
+     "text": "selling",
+     "start": 18.17,
+     "end": 18.55
+    },
+    {
+     "text": "it.",
+     "start": 18.55,
+     "end": 18.81
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "a": 569,
+   "b": 599,
+   "text": "And here's the twist.",
+   "words": [
+    {
+     "text": "And",
+     "start": 19.06,
+     "end": 19.16
+    },
+    {
+     "text": "here's",
+     "start": 19.16,
+     "end": 19.4
+    },
+    {
+     "text": "the",
+     "start": 19.4,
+     "end": 19.54
+    },
+    {
+     "text": "twist.",
+     "start": 19.54,
+     "end": 19.82
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "a": 599,
+   "b": 821,
+   "text": "Today you can still get gum, but only the medical kind, like nicotine or dental gum, sold through pharmacists who record your name.",
+   "words": [
+    {
+     "text": "Today",
+     "start": 20.07,
+     "end": 20.33
+    },
+    {
+     "text": "you",
+     "start": 20.55,
+     "end": 20.63
+    },
+    {
+     "text": "can",
+     "start": 20.63,
+     "end": 20.77
+    },
+    {
+     "text": "still",
+     "start": 20.77,
+     "end": 21.11
+    },
+    {
+     "text": "get",
+     "start": 21.11,
+     "end": 21.35
+    },
+    {
+     "text": "gum,",
+     "start": 21.35,
+     "end": 21.69
+    },
+    {
+     "text": "but",
+     "start": 21.94,
+     "end": 22.06
+    },
+    {
+     "text": "only",
+     "start": 22.06,
+     "end": 22.4
+    },
+    {
+     "text": "the",
+     "start": 22.4,
+     "end": 22.62
+    },
+    {
+     "text": "medical",
+     "start": 22.62,
+     "end": 23.0
+    },
+    {
+     "text": "kind,",
+     "start": 23.0,
+     "end": 23.36
+    },
+    {
+     "text": "like",
+     "start": 23.61,
+     "end": 23.75
+    },
+    {
+     "text": "nicotine",
+     "start": 23.75,
+     "end": 24.17
+    },
+    {
+     "text": "or",
+     "start": 24.17,
+     "end": 24.47
+    },
+    {
+     "text": "dental",
+     "start": 24.47,
+     "end": 24.85
+    },
+    {
+     "text": "gum,",
+     "start": 24.85,
+     "end": 25.11
+    },
+    {
+     "text": "sold",
+     "start": 25.33,
+     "end": 25.61
+    },
+    {
+     "text": "through",
+     "start": 25.61,
+     "end": 25.83
+    },
+    {
+     "text": "pharmacists",
+     "start": 25.83,
+     "end": 26.47
+    },
+    {
+     "text": "who",
+     "start": 26.47,
+     "end": 26.65
+    },
+    {
+     "text": "record",
+     "start": 26.65,
+     "end": 26.99
+    },
+    {
+     "text": "your",
+     "start": 26.99,
+     "end": 27.19
+    },
+    {
+     "text": "name.",
+     "start": 27.19,
+     "end": 27.45
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "a": 821,
+   "b": 941,
+   "text": "Chewing it isn't illegal. Selling and importing it is.",
+   "words": [
+    {
+     "text": "Chewing",
+     "start": 27.45,
+     "end": 28.25
+    },
+    {
+     "text": "it",
+     "start": 28.25,
+     "end": 28.41
+    },
+    {
+     "text": "isn't",
+     "start": 28.41,
+     "end": 28.79
+    },
+    {
+     "text": "illegal.",
+     "start": 28.79,
+     "end": 29.11
+    },
+    {
+     "text": "Selling",
+     "start": 29.77,
+     "end": 29.85
+    },
+    {
+     "text": "and",
+     "start": 29.85,
+     "end": 30.17
+    },
+    {
+     "text": "importing",
+     "start": 30.17,
+     "end": 30.55
+    },
+    {
+     "text": "it",
+     "start": 30.55,
+     "end": 30.87
+    },
+    {
+     "text": "is.",
+     "start": 30.87,
+     "end": 31.23
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "a": 941,
+   "b": 1051,
+   "text": "So in Singapore, gum isn't a snack. It's a prescription.",
+   "words": [
+    {
+     "text": "So",
+     "start": 31.48,
+     "end": 31.53
+    },
+    {
+     "text": "in",
+     "start": 31.5,
+     "end": 31.62
+    },
+    {
+     "text": "Singapore,",
+     "start": 31.62,
+     "end": 32.02
+    },
+    {
+     "text": "gum",
+     "start": 32.6,
+     "end": 32.68
+    },
+    {
+     "text": "isn't",
+     "start": 32.68,
+     "end": 33.08
+    },
+    {
+     "text": "a",
+     "start": 33.08,
+     "end": 33.2
+    },
+    {
+     "text": "snack.",
+     "start": 33.2,
+     "end": 33.54
+    },
+    {
+     "text": "It's",
+     "start": 33.79,
+     "end": 33.93
+    },
+    {
+     "text": "a",
+     "start": 33.93,
+     "end": 33.99
+    },
+    {
+     "text": "prescription.",
+     "start": 33.99,
+     "end": 34.41
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "a": 1051,
+   "b": 1171,
+   "text": "Send this to the friend who sticks gum under the table.",
+   "words": [
+    {
+     "text": "Send",
+     "start": 35.13,
+     "end": 35.33
+    },
+    {
+     "text": "this",
+     "start": 35.33,
+     "end": 35.51
+    },
+    {
+     "text": "to",
+     "start": 35.51,
+     "end": 35.67
+    },
+    {
+     "text": "the",
+     "start": 35.67,
+     "end": 35.81
+    },
+    {
+     "text": "friend",
+     "start": 35.81,
+     "end": 36.03
+    },
+    {
+     "text": "who",
+     "start": 36.03,
+     "end": 36.21
+    },
+    {
+     "text": "sticks",
+     "start": 36.21,
+     "end": 36.45
+    },
+    {
+     "text": "gum",
+     "start": 36.45,
+     "end": 36.79
+    },
+    {
+     "text": "under",
+     "start": 36.79,
+     "end": 37.01
+    },
+    {
+     "text": "the",
+     "start": 37.01,
+     "end": 37.19
+    },
+    {
+     "text": "table.",
+     "start": 37.19,
+     "end": 37.49
+    }
+   ]
+  }
+ ]
+}

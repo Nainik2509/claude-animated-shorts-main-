@@ -1,0 +1,139 @@
+[
+ {
+  "shot": "1a",
+  "src": "53C6gUqRpK4",
+  "t": 11.85,
+  "dur": 3.433,
+  "gain_db": -34.7
+ },
+ {
+  "shot": "1b",
+  "src": "GVTE_MuInQg",
+  "t": 4.333,
+  "dur": 2.233,
+  "gain_db": -36.3
+ },
+ {
+  "shot": "3",
+  "src": "QdBZY2fkU-0",
+  "t": 57.283,
+  "dur": 2.6,
+  "gain_db": -30.7
+ },
+ {
+  "shot": "9b",
+  "src": "QdBZY2fkU-0",
+  "t": 60.383,
+  "dur": 1.667,
+  "gain_db": -30.7
+ },
+ {
+  "shot": "10",
+  "src": "VQRLujxTm3c",
+  "t": 153.733,
+  "dur": 2.367,
+  "gain_db": -33.3
+ },
+ {
+  "shot": "11a",
+  "src": "L-9NI3mHZVo",
+  "t": 9.033,
+  "dur": 1.3,
+  "gain_db": -32.4
+ },
+ {
+  "shot": "11b",
+  "src": "L-9NI3mHZVo",
+  "t": 3.933,
+  "dur": 2.0,
+  "gain_db": -32.4
+ },
+ {
+  "shot": "12a",
+  "src": "VQRLujxTm3c",
+  "t": 108.183,
+  "dur": 2.233,
+  "gain_db": -33.3
+ },
+ {
+  "shot": "12b",
+  "src": "GVTE_MuInQg",
+  "t": 7.433,
+  "dur": 2.3,
+  "gain_db": -36.3
+ },
+ {
+  "shot": "13",
+  "src": "53C6gUqRpK4",
+  "t": 7.833,
+  "dur": 2.933,
+  "gain_db": -34.7
+ },
+ {
+  "shot": "14",
+  "src": "QdBZY2fkU-0",
+  "t": 76.333,
+  "dur": 4.033,
+  "gain_db": -30.7
+ },
+ {
+  "sfx": "mk-1641",
+  "frame": 0,
+  "gain_db": -21,
+  "why": "police siren under the hook chase"
+ },
+ {
+  "sfx": "mk-2700",
+  "frame": 98,
+  "gain_db": -20,
+  "why": "helicopter rotor under the heli shot"
+ },
+ {
+  "sfx": "mk-1898",
+  "frame": 304,
+  "gain_db": -14,
+  "why": "soft swish as the meter card arrives"
+ },
+ {
+  "sfx": "mk-2354",
+  "frame": 456,
+  "gain_db": -12,
+  "why": "pop: FACE icon"
+ },
+ {
+  "sfx": "mk-2354",
+  "frame": 484,
+  "gain_db": -12,
+  "why": "pop: OUTFIT icon"
+ },
+ {
+  "sfx": "mk-2354",
+  "frame": 510,
+  "gain_db": -12,
+  "why": "pop: CAR icon"
+ },
+ {
+  "sfx": "mk-1133",
+  "frame": 554,
+  "gain_db": -10,
+  "why": "shutter: CCTV icon"
+ },
+ {
+  "sfx": "fs-825989",
+  "frame": 798,
+  "gain_db": -22,
+  "why": "radio chirp: red stars, the search"
+ },
+ {
+  "sfx": "mk-1898",
+  "frame": 1009,
+  "gain_db": -16,
+  "why": "cloth swish: change clothes"
+ },
+ {
+  "sfx": "fs-825989",
+  "frame": 1062,
+  "gain_db": -22,
+  "why": "radio chirp: one officer"
+ }
+]
