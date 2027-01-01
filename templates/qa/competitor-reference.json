@@ -1,0 +1,8 @@
+{
+ "frames": 1200,
+ "flat_frames": 0,
+ "world_motion_share": 0.707,
+ "longest_frozen_world_s": 2.27,
+ "camera_moving_share": 0.306,
+ "zoom_dominant_share_of_moving": 0.286
+}
