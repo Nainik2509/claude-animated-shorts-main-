@@ -1,0 +1,16 @@
+{
+  "name": "claude-animated-shorts",
+  "description": "Code-rendered vertical animated story shorts with three.js, headless Chrome and FFmpeg.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "render": "node engine/render.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.65.1",
+    "postprocessing": "6.39.6",
+    "three": "0.187.0"
+  }
+}

@@ -1,0 +1,73 @@
+# This repository holds source and notes only. Media stays on the production machine.
+
+# Dependencies, caches, render output
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+**/render/
+**/qa/
+**/proofs/
+**/frames/
+**/cells/
+**/stills/
+**/cache/
+*.log
+templates/blender/queue/*.json
+
+# Video, audio, images, fonts, 3D and data binaries
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.glb
+*.gltf
+*.bin
+*.hdr
+*.exr
+*.blend
+*.blend1
+*.npy
+*.npz
+
+# Relative links to the shared caption font (the font itself is not committed)
+!films/*/assets/Montserrat.ttf
+!templates/starter/assets/Montserrat.ttf
+
+# QA scripts and written reviews are source
+!**/qa/
+**/qa/*
+!**/qa/*.py
+!**/qa/*.sh
+!**/qa/*.md
+!templates/qa/**
+
+# Local libraries
+templates/library/models/
+templates/library/textures/
+templates/library/hdri/
+templates/library/previews/
+
+# Third-party material kept for private study only
+references/competitor-scripts-top.md
+references/sheets/
+films/analysis-v6/script-data/
+
+# Secrets
+.env
+.env.*
+
+# Embedded third-party frames
+templates/style-bible/refs/direction/*.html
