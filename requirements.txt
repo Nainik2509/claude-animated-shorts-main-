@@ -1,0 +1,7 @@
+numpy
+scipy
+edge-tts
+Pillow
+soundfile
+faster-whisper
+opencv-python

@@ -5,17 +5,15 @@
 //
 // Options: --stills, --frames a,b,c, --width px, --shots 1,2, --output path, --entry file.ts,
 //          --proof name, --nocaps, --nopre, --cam spec, --hostat spec, --cover id
-import {createRequire} from 'node:module';
 import {createServer} from 'node:http';
 import {createHash} from 'node:crypto';
 import {spawn, spawnSync} from 'node:child_process';
 import {once} from 'node:events';
 import {existsSync} from 'node:fs';
 import {mkdir, readdir, readFile, stat, writeFile} from 'node:fs/promises';
-import {homedir} from 'node:os';
-import {dirname, join, resolve} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {join, resolve} from 'node:path';
 import {validRenderSegment} from './render-cache.mjs';
+import {chromePath, nodePaths, toolRequire} from './toolchain.mjs';
 
 const FPS = 30;
 const LOAD_TIMEOUT_MS = 120000;
@@ -38,7 +36,6 @@ const option = (name, fallback) => {
 };
 
 const startedAt = Date.now();
-const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const root = resolve(filmDir);
 const width = Number(option('--width', flag('--stills') ? '540' : '1440'));
 const proof = option('--proof', '');
@@ -49,16 +46,10 @@ if (!existsSync(join(root, 'assets', 'Montserrat.ttf'))) {
 }
 for (const dir of ['render', 'qa', 'proofs']) await mkdir(join(root, dir), {recursive: true});
 
-// JS dependencies: TOOL_ROOT, else this repo, else the shared tools folder.
-const toolRoot = resolve(process.env.TOOL_ROOT
-  || (existsSync(join(repo, 'node_modules')) ? repo : join(homedir(), 'sticky-tales-tools')));
-const require = createRequire(join(toolRoot, 'package.json'));
-const chromePath = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-
-const bundle = await require('esbuild').build({
+const bundle = await toolRequire('esbuild').build({
   entryPoints: [join(root, option('--entry', 'film.ts'))],
   bundle: true, write: false, format: 'iife', minify: true,
-  nodePaths: [join(toolRoot, 'node_modules')],
+  nodePaths,
 });
 const code = bundle.outputFiles[0].text;
 
@@ -106,7 +97,7 @@ for (const name of ['cam', 'hostat', 'cover']) {
   if (value) query.set(name, value);
 }
 
-const browser = await require('playwright').chromium.launch({
+const browser = await toolRequire('playwright').chromium.launch({
   executablePath: chromePath,
   headless: true,
   args: ['--allow-file-access-from-files', '--disable-background-timer-throttling',

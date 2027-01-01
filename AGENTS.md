@@ -15,7 +15,7 @@ Channel: https://www.youtube.com/@DoodleStoryTalesOfficial
 
 ## Code layout
 
-- `engine/`: shared code. Change behaviour here, never in a per-film copy. It affects every film, so render stills of at least two films after a change.
+- `engine/`: shared code. Change behaviour here, never in a per-film copy. It affects every film, so run `npm run check` and render stills of at least two films after a change.
 - `films/<name>/`: one film. Import shared code from `../../engine/`.
 - `templates/starter/`: copy this to start a film.
 - Render: `node engine/render.mjs films/<name> [--stills --frames 0,60]`.

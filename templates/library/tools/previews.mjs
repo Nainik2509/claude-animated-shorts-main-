@@ -1,15 +1,12 @@
 // Render templates/library/previews/<category>.jpg contact sheets and write size/tris/preview back into CATALOGUE.json.
 // usage (from repo root): node templates/library/tools/previews.mjs [category ...]
-// Needs three/esbuild/playwright: TOOL_ROOT (default ~/sticky-tales-tools) and Chrome.
-import {createRequire} from 'node:module';
+// Needs three, esbuild, playwright and Chrome: see engine/toolchain.mjs.
 import {createServer} from 'node:http';
 import {resolve, join} from 'node:path';
 import {readFile, writeFile, mkdir} from 'node:fs/promises';
-import {homedir} from 'node:os';
+import {chromePath, nodePaths, toolRequire} from '../../../engine/toolchain.mjs';
 const lib = resolve('templates/library');
-const toolRoot = resolve(process.env.TOOL_ROOT || join(homedir(), 'sticky-tales-tools'));
-const require = createRequire(join(toolRoot, 'package.json'));
-const code = (await require('esbuild').build({entryPoints: [join(lib, 'tools', 'preview.ts')], bundle: true, write: false, format: 'iife', minify: true, nodePaths: [join(toolRoot, 'node_modules')]})).outputFiles[0].text;
+const code = (await toolRequire('esbuild').build({entryPoints: [join(lib, 'tools', 'preview.ts')], bundle: true, write: false, format: 'iife', minify: true, nodePaths})).outputFiles[0].text;
 const html = '<!doctype html><meta charset="utf-8"><body style="margin:0"><script src="/_preview/p.js"></script></body>';
 const server = createServer(async (req, res) => {
   const rel = decodeURIComponent((req.url || '/').split('?')[0]);
@@ -19,7 +16,7 @@ const server = createServer(async (req, res) => {
   try {res.end(await readFile(p));} catch {res.writeHead(404); res.end();}
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
-const browser = await require('playwright').chromium.launch({executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--js-flags=--max-old-space-size=4096']});
+const browser = await toolRequire('playwright').chromium.launch({executablePath: chromePath, headless: true, args: ['--use-angle=metal', '--js-flags=--max-old-space-size=4096']});
 const catPath = join(lib, 'CATALOGUE.json'), cat = JSON.parse(await readFile(catPath, 'utf8'));
 const cats = process.argv.slice(2).length ? process.argv.slice(2) : [...new Set(cat.assets.filter(a => a.kind === 'model').map(a => a.category))].sort();
 await mkdir(join(lib, 'previews'), {recursive: true});
