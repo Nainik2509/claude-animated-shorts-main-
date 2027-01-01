@@ -1,0 +1,472 @@
+[
+ {
+  "text": "In 1932",
+  "start": 0.066,
+  "end": 1.107
+ },
+ {
+  "text": "Australia",
+  "start": 1.2,
+  "end": 1.697
+ },
+ {
+  "text": "sent",
+  "start": 1.708,
+  "end": 1.927
+ },
+ {
+  "text": "soldiers",
+  "start": 1.938,
+  "end": 2.42
+ },
+ {
+  "text": "with",
+  "start": 2.431,
+  "end": 2.596
+ },
+ {
+  "text": "machine",
+  "start": 2.607,
+  "end": 2.958
+ },
+ {
+  "text": "guns",
+  "start": 2.969,
+  "end": 3.276
+ },
+ {
+  "text": "to",
+  "start": 3.286,
+  "end": 3.374
+ },
+ {
+  "text": "fight",
+  "start": 3.385,
+  "end": 3.648
+ },
+ {
+  "text": "birds",
+  "start": 3.659,
+  "end": 4.076
+ },
+ {
+  "text": "Thousands",
+  "start": 4.15,
+  "end": 4.618
+ },
+ {
+  "text": "of",
+  "start": 4.629,
+  "end": 4.695
+ },
+ {
+  "text": "hungry",
+  "start": 4.706,
+  "end": 5.09
+ },
+ {
+  "text": "emus",
+  "start": 5.101,
+  "end": 5.561
+ },
+ {
+  "text": "were",
+  "start": 5.572,
+  "end": 5.759
+ },
+ {
+  "text": "wrecking",
+  "start": 5.77,
+  "end": 6.055
+ },
+ {
+  "text": "crops",
+  "start": 6.066,
+  "end": 6.493
+ },
+ {
+  "text": "in",
+  "start": 6.515,
+  "end": 6.669
+ },
+ {
+  "text": "Western",
+  "start": 6.68,
+  "end": 6.998
+ },
+ {
+  "text": "Australia",
+  "start": 7.009,
+  "end": 7.623
+ },
+ {
+  "text": "Farmers",
+  "start": 7.724,
+  "end": 8.118
+ },
+ {
+  "text": "begged",
+  "start": 8.129,
+  "end": 8.458
+ },
+ {
+  "text": "the",
+  "start": 8.469,
+  "end": 8.535
+ },
+ {
+  "text": "army",
+  "start": 8.546,
+  "end": 8.886
+ },
+ {
+  "text": "for",
+  "start": 8.897,
+  "end": 9.05
+ },
+ {
+  "text": "help",
+  "start": 9.061,
+  "end": 9.445
+ },
+ {
+  "text": "Major",
+  "start": 9.506,
+  "end": 9.824
+ },
+ {
+  "text": "Meredith",
+  "start": 9.835,
+  "end": 10.284
+ },
+ {
+  "text": "arrived",
+  "start": 10.306,
+  "end": 10.811
+ },
+ {
+  "text": "with",
+  "start": 10.822,
+  "end": 10.986
+ },
+ {
+  "text": "two",
+  "start": 10.997,
+  "end": 11.184
+ },
+ {
+  "text": "Lewis",
+  "start": 11.195,
+  "end": 11.48
+ },
+ {
+  "text": "guns",
+  "start": 11.491,
+  "end": 11.874
+ },
+ {
+  "text": "and",
+  "start": 11.885,
+  "end": 12.028
+ },
+ {
+  "text": "ten",
+  "start": 12.039,
+  "end": 12.225
+ },
+ {
+  "text": "thousand",
+  "start": 12.236,
+  "end": 12.576
+ },
+ {
+  "text": "bullets",
+  "start": 12.587,
+  "end": 13.026
+ },
+ {
+  "text": "The",
+  "start": 13.136,
+  "end": 13.201
+ },
+ {
+  "text": "first",
+  "start": 13.212,
+  "end": 13.53
+ },
+ {
+  "text": "ambush",
+  "start": 13.541,
+  "end": 14.002
+ },
+ {
+  "text": "ended",
+  "start": 14.024,
+  "end": 14.397
+ },
+ {
+  "text": "when",
+  "start": 14.408,
+  "end": 14.539
+ },
+ {
+  "text": "a",
+  "start": 14.55,
+  "end": 14.627
+ },
+ {
+  "text": "gun",
+  "start": 14.638,
+  "end": 14.89
+ },
+ {
+  "text": "jammed",
+  "start": 14.901,
+  "end": 15.307
+ },
+ {
+  "text": "after",
+  "start": 15.318,
+  "end": 15.592
+ },
+ {
+  "text": "twelve",
+  "start": 15.603,
+  "end": 15.899
+ },
+ {
+  "text": "birds",
+  "start": 15.91,
+  "end": 16.348
+ },
+ {
+  "text": "The",
+  "start": 16.447,
+  "end": 16.491
+ },
+ {
+  "text": "emus",
+  "start": 16.502,
+  "end": 16.908
+ },
+ {
+  "text": "scattered",
+  "start": 16.919,
+  "end": 17.346
+ },
+ {
+  "text": "into",
+  "start": 17.357,
+  "end": 17.566
+ },
+ {
+  "text": "small",
+  "start": 17.577,
+  "end": 17.906
+ },
+ {
+  "text": "groups",
+  "start": 17.917,
+  "end": 18.311
+ },
+ {
+  "text": "hard",
+  "start": 18.322,
+  "end": 18.618
+ },
+ {
+  "text": "to",
+  "start": 18.629,
+  "end": 18.695
+ },
+ {
+  "text": "corner",
+  "start": 18.706,
+  "end": 19.145
+ },
+ {
+  "text": "Meredith",
+  "start": 19.246,
+  "end": 19.662
+ },
+ {
+  "text": "later",
+  "start": 19.673,
+  "end": 19.98
+ },
+ {
+  "text": "claimed",
+  "start": 19.991,
+  "end": 20.397
+ },
+ {
+  "text": "nine",
+  "start": 20.408,
+  "end": 20.649
+ },
+ {
+  "text": "hundred",
+  "start": 20.66,
+  "end": 20.967
+ },
+ {
+  "text": "eighty-six",
+  "start": 20.978,
+  "end": 21.417
+ },
+ {
+  "text": "emus",
+  "start": 21.428,
+  "end": 21.932
+ },
+ {
+  "text": "for",
+  "start": 22.02,
+  "end": 22.15
+ },
+ {
+  "text": "nearly",
+  "start": 22.161,
+  "end": 22.468
+ },
+ {
+  "text": "ten",
+  "start": 22.479,
+  "end": 22.676
+ },
+ {
+  "text": "thousand",
+  "start": 22.687,
+  "end": 23.038
+ },
+ {
+  "text": "bullets",
+  "start": 23.049,
+  "end": 23.51
+ },
+ {
+  "text": "That",
+  "start": 23.609,
+  "end": 23.795
+ },
+ {
+  "text": "is",
+  "start": 23.806,
+  "end": 23.927
+ },
+ {
+  "text": "about",
+  "start": 23.938,
+  "end": 24.245
+ },
+ {
+  "text": "ten",
+  "start": 24.256,
+  "end": 24.508
+ },
+ {
+  "text": "bullets",
+  "start": 24.519,
+  "end": 24.87
+ },
+ {
+  "text": "per",
+  "start": 24.881,
+  "end": 25.023
+ },
+ {
+  "text": "bird",
+  "start": 25.034,
+  "end": 25.418
+ },
+ {
+  "text": "Then",
+  "start": 25.489,
+  "end": 25.675
+ },
+ {
+  "text": "the",
+  "start": 25.686,
+  "end": 25.741
+ },
+ {
+  "text": "army",
+  "start": 25.752,
+  "end": 26.092
+ },
+ {
+  "text": "was",
+  "start": 26.103,
+  "end": 26.278
+ },
+ {
+  "text": "recalled",
+  "start": 26.289,
+  "end": 26.838
+ },
+ {
+  "text": "and",
+  "start": 26.859,
+  "end": 27.002
+ },
+ {
+  "text": "the",
+  "start": 27.013,
+  "end": 27.057
+ },
+ {
+  "text": "emus",
+  "start": 27.068,
+  "end": 27.452
+ },
+ {
+  "text": "stayed",
+  "start": 27.463,
+  "end": 27.923
+ },
+ {
+  "text": "Who",
+  "start": 28.004,
+  "end": 28.114
+ },
+ {
+  "text": "would",
+  "start": 28.125,
+  "end": 28.267
+ },
+ {
+  "text": "you",
+  "start": 28.278,
+  "end": 28.377
+ },
+ {
+  "text": "bet",
+  "start": 28.388,
+  "end": 28.585
+ },
+ {
+  "text": "on",
+  "start": 28.596,
+  "end": 28.892
+ },
+ {
+  "text": "Comment",
+  "start": 29.023,
+  "end": 29.341
+ },
+ {
+  "text": "army",
+  "start": 29.352,
+  "end": 29.725
+ },
+ {
+  "text": "or",
+  "start": 29.736,
+  "end": 29.911
+ },
+ {
+  "text": "emu",
+  "start": 29.922,
+  "end": 30.328
+ }
+]

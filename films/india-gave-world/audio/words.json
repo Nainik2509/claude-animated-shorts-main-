@@ -1,0 +1,507 @@
+[
+ {
+  "text": "Five",
+  "start": 0.077,
+  "end": 0.406
+ },
+ {
+  "text": "things",
+  "start": 0.417,
+  "end": 0.724
+ },
+ {
+  "text": "the",
+  "start": 0.735,
+  "end": 0.833
+ },
+ {
+  "text": "world",
+  "start": 0.844,
+  "end": 1.129
+ },
+ {
+  "text": "borrowed",
+  "start": 1.14,
+  "end": 1.502
+ },
+ {
+  "text": "from",
+  "start": 1.513,
+  "end": 1.689
+ },
+ {
+  "text": "India",
+  "start": 1.7,
+  "end": 2.171
+ },
+ {
+  "text": "One",
+  "start": 2.29,
+  "end": 2.531
+ },
+ {
+  "text": "Zero",
+  "start": 2.645,
+  "end": 3.062
+ },
+ {
+  "text": "In",
+  "start": 3.176,
+  "end": 3.263
+ },
+ {
+  "text": "628",
+  "start": 3.274,
+  "end": 4.11
+ },
+ {
+  "text": "Brahmagupta",
+  "start": 4.11,
+  "end": 4.699
+ },
+ {
+  "text": "wrote",
+  "start": 4.71,
+  "end": 5.017
+ },
+ {
+  "text": "the",
+  "start": 5.028,
+  "end": 5.105
+ },
+ {
+  "text": "first",
+  "start": 5.116,
+  "end": 5.434
+ },
+ {
+  "text": "rules",
+  "start": 5.444,
+  "end": 5.773
+ },
+ {
+  "text": "for",
+  "start": 5.784,
+  "end": 5.927
+ },
+ {
+  "text": "using",
+  "start": 5.938,
+  "end": 6.223
+ },
+ {
+  "text": "it",
+  "start": 6.234,
+  "end": 6.376
+ },
+ {
+  "text": "as",
+  "start": 6.387,
+  "end": 6.519
+ },
+ {
+  "text": "a",
+  "start": 6.53,
+  "end": 6.563
+ },
+ {
+  "text": "number",
+  "start": 6.574,
+  "end": 6.98
+ },
+ {
+  "text": "Two",
+  "start": 7.088,
+  "end": 7.307
+ },
+ {
+  "text": "Chess",
+  "start": 7.435,
+  "end": 7.753
+ },
+ {
+  "text": "It",
+  "start": 7.874,
+  "end": 7.939
+ },
+ {
+  "text": "began",
+  "start": 7.95,
+  "end": 8.257
+ },
+ {
+  "text": "as",
+  "start": 8.268,
+  "end": 8.345
+ },
+ {
+  "text": "chaturanga",
+  "start": 8.356,
+  "end": 9.036
+ },
+ {
+  "text": "a",
+  "start": 9.234,
+  "end": 9.289
+ },
+ {
+  "text": "war",
+  "start": 9.3,
+  "end": 9.552
+ },
+ {
+  "text": "game",
+  "start": 9.563,
+  "end": 9.761
+ },
+ {
+  "text": "of",
+  "start": 9.772,
+  "end": 9.87
+ },
+ {
+  "text": "infantry",
+  "start": 9.925,
+  "end": 10.44
+ },
+ {
+  "text": "cavalry",
+  "start": 10.569,
+  "end": 11.095
+ },
+ {
+  "text": "elephants",
+  "start": 11.251,
+  "end": 11.733
+ },
+ {
+  "text": "and",
+  "start": 11.744,
+  "end": 11.909
+ },
+ {
+  "text": "chariots",
+  "start": 11.92,
+  "end": 12.49
+ },
+ {
+  "text": "Three",
+  "start": 12.62,
+  "end": 12.916
+ },
+ {
+  "text": "Eye",
+  "start": 13.045,
+  "end": 13.089
+ },
+ {
+  "text": "surgery",
+  "start": 13.1,
+  "end": 13.67
+ },
+ {
+  "text": "Sushruta",
+  "start": 13.79,
+  "end": 14.338
+ },
+ {
+  "text": "described",
+  "start": 14.349,
+  "end": 14.963
+ },
+ {
+  "text": "cataract",
+  "start": 14.974,
+  "end": 15.467
+ },
+ {
+  "text": "operations",
+  "start": 15.478,
+  "end": 16.169
+ },
+ {
+  "text": "over",
+  "start": 16.18,
+  "end": 16.41
+ },
+ {
+  "text": "two",
+  "start": 16.421,
+  "end": 16.531
+ },
+ {
+  "text": "thousand",
+  "start": 16.542,
+  "end": 16.849
+ },
+ {
+  "text": "years",
+  "start": 16.86,
+  "end": 17.079
+ },
+ {
+  "text": "ago",
+  "start": 17.09,
+  "end": 17.408
+ },
+ {
+  "text": "Four",
+  "start": 17.528,
+  "end": 17.758
+ },
+ {
+  "text": "Wootz",
+  "start": 17.869,
+  "end": 18.023
+ },
+ {
+  "text": "steel",
+  "start": 18.034,
+  "end": 18.483
+ },
+ {
+  "text": "Made",
+  "start": 18.584,
+  "end": 18.814
+ },
+ {
+  "text": "in",
+  "start": 18.825,
+  "end": 18.935
+ },
+ {
+  "text": "southern",
+  "start": 18.946,
+  "end": 19.242
+ },
+ {
+  "text": "India",
+  "start": 19.253,
+  "end": 19.736
+ },
+ {
+  "text": "it",
+  "start": 19.82,
+  "end": 19.933
+ },
+ {
+  "text": "travelled",
+  "start": 19.944,
+  "end": 20.339
+ },
+ {
+  "text": "west",
+  "start": 20.35,
+  "end": 20.701
+ },
+ {
+  "text": "and",
+  "start": 20.723,
+  "end": 20.844
+ },
+ {
+  "text": "became",
+  "start": 20.855,
+  "end": 21.194
+ },
+ {
+  "text": "famous",
+  "start": 21.205,
+  "end": 21.589
+ },
+ {
+  "text": "Damascus",
+  "start": 21.6,
+  "end": 22.105
+ },
+ {
+  "text": "blades",
+  "start": 22.116,
+  "end": 22.543
+ },
+ {
+  "text": "Five",
+  "start": 22.653,
+  "end": 22.927
+ },
+ {
+  "text": "The",
+  "start": 23.056,
+  "end": 23.122
+ },
+ {
+  "text": "button",
+  "start": 23.133,
+  "end": 23.55
+ },
+ {
+  "text": "Five",
+  "start": 23.64,
+  "end": 23.882
+ },
+ {
+  "text": "thousand",
+  "start": 23.893,
+  "end": 24.211
+ },
+ {
+  "text": "years",
+  "start": 24.222,
+  "end": 24.408
+ },
+ {
+  "text": "ago",
+  "start": 24.419,
+  "end": 24.77
+ },
+ {
+  "text": "Indus",
+  "start": 24.86,
+  "end": 25.157
+ },
+ {
+  "text": "Valley",
+  "start": 25.168,
+  "end": 25.431
+ },
+ {
+  "text": "makers",
+  "start": 25.442,
+  "end": 25.826
+ },
+ {
+  "text": "carved",
+  "start": 25.837,
+  "end": 26.232
+ },
+ {
+  "text": "the",
+  "start": 26.243,
+  "end": 26.287
+ },
+ {
+  "text": "earliest",
+  "start": 26.297,
+  "end": 26.769
+ },
+ {
+  "text": "known",
+  "start": 26.78,
+  "end": 26.999
+ },
+ {
+  "text": "buttons",
+  "start": 27.01,
+  "end": 27.35
+ },
+ {
+  "text": "from",
+  "start": 27.361,
+  "end": 27.493
+ },
+ {
+  "text": "shell",
+  "start": 27.504,
+  "end": 27.887
+ },
+ {
+  "text": "Check",
+  "start": 28.016,
+  "end": 28.225
+ },
+ {
+  "text": "your",
+  "start": 28.236,
+  "end": 28.345
+ },
+ {
+  "text": "shirt",
+  "start": 28.356,
+  "end": 28.75
+ },
+ {
+  "text": "One",
+  "start": 28.774,
+  "end": 28.916
+ },
+ {
+  "text": "of",
+  "start": 28.927,
+  "end": 28.993
+ },
+ {
+  "text": "these",
+  "start": 29.004,
+  "end": 29.19
+ },
+ {
+  "text": "may",
+  "start": 29.201,
+  "end": 29.366
+ },
+ {
+  "text": "be",
+  "start": 29.377,
+  "end": 29.552
+ },
+ {
+  "text": "on",
+  "start": 29.563,
+  "end": 29.728
+ },
+ {
+  "text": "it",
+  "start": 29.739,
+  "end": 29.903
+ },
+ {
+  "text": "right",
+  "start": 29.914,
+  "end": 30.09
+ },
+ {
+  "text": "now",
+  "start": 30.101,
+  "end": 30.462
+ },
+ {
+  "text": "Which",
+  "start": 30.593,
+  "end": 30.758
+ },
+ {
+  "text": "one",
+  "start": 30.769,
+  "end": 30.966
+ },
+ {
+  "text": "surprised",
+  "start": 30.977,
+  "end": 31.547
+ },
+ {
+  "text": "you",
+  "start": 31.558,
+  "end": 31.766
+ },
+ {
+  "text": "Comment",
+  "start": 31.884,
+  "end": 32.246
+ },
+ {
+  "text": "one",
+  "start": 32.257,
+  "end": 32.466
+ },
+ {
+  "text": "to",
+  "start": 32.477,
+  "end": 32.564
+ },
+ {
+  "text": "five",
+  "start": 32.575,
+  "end": 33.069
+ }
+]

@@ -1,0 +1,337 @@
+[
+ {
+  "t": 0,
+  "id": "0935",
+  "db": -4,
+  "why": "courtyard birds",
+  "bed": true
+ },
+ {
+  "t": 33.0,
+  "id": "0097",
+  "db": -4,
+  "why": "courtyard countryside (finale)",
+  "bed": true
+ },
+ {
+  "t": 9.4,
+  "id": "0904",
+  "db": -2,
+  "why": "wind at the sunny table",
+  "bed": true
+ },
+ {
+  "t": 24.2,
+  "id": "0904",
+  "db": -2,
+  "why": "hill wind (Mount Abu)",
+  "bed": true
+ },
+ {
+  "t": 28.8,
+  "id": "2728",
+  "db": -3,
+  "why": "crowd in the meal queue",
+  "bed": true
+ },
+ {
+  "t": 28.9,
+  "id": "0137",
+  "db": -8,
+  "why": "queue footsteps",
+  "bed": true
+ },
+ {
+  "t": 26.2,
+  "id": "0491",
+  "db": -6,
+  "why": "big pots bubbling (kitchen)",
+  "bed": true
+ },
+ {
+  "t": 22.4,
+  "id": "2857",
+  "db": -8,
+  "why": "trapped heat crackle",
+  "bed": true
+ },
+ {
+  "t": 0.05,
+  "id": "1796",
+  "db": -4,
+  "why": "sun ray starts: whoosh"
+ },
+ {
+  "t": 1.25,
+  "id": "0573",
+  "db": -9,
+  "why": "camera swoops down the ray"
+ },
+ {
+  "t": 2.36,
+  "id": "0648",
+  "db": -3,
+  "why": "ray hits the pot: pop"
+ },
+ {
+  "t": 2.41,
+  "id": "2857",
+  "db": -5,
+  "why": "pot sizzles"
+ },
+ {
+  "t": 3.35,
+  "id": "0236",
+  "db": -6,
+  "why": "hero cheers"
+ },
+ {
+  "t": 4.15,
+  "id": "1482",
+  "db": -4,
+  "why": "year board 1767 (gong)"
+ },
+ {
+  "t": 4.19,
+  "id": "1489",
+  "db": -4,
+  "why": "mallet taps the box"
+ },
+ {
+  "t": 5.24,
+  "id": "1489",
+  "db": -4,
+  "why": "mallet taps the box"
+ },
+ {
+  "t": 6.28,
+  "id": "1489",
+  "db": -4,
+  "why": "mallet taps the box"
+ },
+ {
+  "t": 7.5,
+  "id": "1797",
+  "db": -8,
+  "why": "pane lifted over the box"
+ },
+ {
+  "t": 8.42,
+  "id": "2358",
+  "db": -5,
+  "why": "glass pane lands on the box (clank)"
+ },
+ {
+  "t": 9.4,
+  "id": "1798",
+  "db": -8,
+  "why": "cut to the sunny table"
+ },
+ {
+  "t": 11.0,
+  "id": "0007",
+  "db": -4,
+  "why": "thermometer ticks",
+  "bed": true
+ },
+ {
+  "t": 11.0,
+  "id": "0337",
+  "db": -10,
+  "why": "mercury rises"
+ },
+ {
+  "t": 12.75,
+  "id": "1796",
+  "db": -8,
+  "why": "hero recoils"
+ },
+ {
+  "t": 13.15,
+  "id": "2531",
+  "db": -4,
+  "why": "88: counter bell"
+ },
+ {
+  "t": 13.75,
+  "id": "1797",
+  "db": -8,
+  "why": "pane lifts off"
+ },
+ {
+  "t": 13.9,
+  "id": "0491",
+  "db": -4,
+  "why": "soup bubbling in the box",
+  "bed": true
+ },
+ {
+  "t": 14.05,
+  "id": "2359",
+  "db": -7,
+  "why": "pane set aside (clank)"
+ },
+ {
+  "t": 14.7,
+  "id": "1430",
+  "db": -6,
+  "why": "scholar tastes"
+ },
+ {
+  "t": 15.05,
+  "id": "1405",
+  "db": -6,
+  "why": "satisfied sigh"
+ },
+ {
+  "t": 15.3,
+  "id": "0236",
+  "db": -7,
+  "why": "hero and scholar cheer"
+ },
+ {
+  "t": 16.66,
+  "id": "2338",
+  "db": 0,
+  "why": "OLDEST stamp thud"
+ },
+ {
+  "t": 16.86,
+  "id": "2363",
+  "db": -7,
+  "why": "applause for the stamp"
+ },
+ {
+  "t": 19.28,
+  "id": "2338",
+  "db": -3,
+  "why": "question mark drum hit"
+ },
+ {
+  "t": 20.43,
+  "id": "2086",
+  "db": -7,
+  "why": "sunlight enters the glass"
+ },
+ {
+  "t": 20.2,
+  "id": "1797",
+  "db": -9,
+  "why": "wave of light arrows"
+ },
+ {
+  "t": 21.8,
+  "id": "1796",
+  "db": -9,
+  "why": "wave of light arrows"
+ },
+ {
+  "t": 23.4,
+  "id": "1798",
+  "db": -9,
+  "why": "wave of light arrows"
+ },
+ {
+  "t": 21.1,
+  "id": "2359",
+  "db": -9,
+  "why": "heat arrows bounce off the glass"
+ },
+ {
+  "t": 22.6,
+  "id": "2358",
+  "db": -9,
+  "why": "heat arrows bounce off the glass"
+ },
+ {
+  "t": 23.7,
+  "id": "0303",
+  "db": -9,
+  "why": "heat arrows bounce off the glass"
+ },
+ {
+  "t": 24.27,
+  "id": "0573",
+  "db": -8,
+  "why": "travelling over the dish field"
+ },
+ {
+  "t": 26.55,
+  "id": "1808",
+  "db": -10,
+  "why": "mirrors focus: flare"
+ },
+ {
+  "t": 27.4,
+  "id": "2358",
+  "db": -11,
+  "why": "ladle clank on the big pot"
+ },
+ {
+  "t": 28.1,
+  "id": "2358",
+  "db": -11,
+  "why": "ladle clank on the big pot"
+ },
+ {
+  "t": 29.4,
+  "id": "0194",
+  "db": -9,
+  "why": "plates clink"
+ },
+ {
+  "t": 30.6,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks up"
+ },
+ {
+  "t": 30.9,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks up"
+ },
+ {
+  "t": 31.2,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks up"
+ },
+ {
+  "t": 31.5,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks up"
+ },
+ {
+  "t": 31.75,
+  "id": "2531",
+  "db": -4,
+  "why": "50,000: counter bell"
+ },
+ {
+  "t": 33.05,
+  "id": "0491",
+  "db": -9,
+  "why": "row of small pots bubbling",
+  "bed": true
+ },
+ {
+  "t": 33.05,
+  "id": "0572",
+  "db": -9,
+  "why": "camera glides along the pots"
+ },
+ {
+  "t": 35.4,
+  "id": "2086",
+  "db": -8,
+  "why": "hero cheers: chime"
+ },
+ {
+  "t": 35.45,
+  "id": "1482",
+  "db": -6,
+  "why": "ending gong"
+ }
+]

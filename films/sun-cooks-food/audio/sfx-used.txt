@@ -1,0 +1,31 @@
+BigSoundBank (CC0 / WTFPL / public domain, see films/sun-cooks-food/sfx/LICENSE.txt). Recordings used:
+0007  thermometer ticks (bed)
+0097  courtyard countryside (finale) (bed)
+0137  queue footsteps (bed)
+0194  plates clink
+0236  hero and scholar cheer; hero cheers
+0303  heat arrows bounce off the glass
+0337  mercury rises
+0491  big pots bubbling (kitchen) (bed); row of small pots bubbling (bed); soup bubbling in the box (bed)
+0572  camera glides along the pots
+0573  camera swoops down the ray; travelling over the dish field
+0648  ray hits the pot: pop
+0904  hill wind (Mount Abu) (bed); wind at the sunny table (bed)
+0935  courtyard birds (bed)
+1405  satisfied sigh
+1417  counter ticks up
+1430  scholar tastes
+1482  ending gong; year board 1767 (gong)
+1489  mallet taps the box
+1796  hero recoils; sun ray starts: whoosh; wave of light arrows
+1797  pane lifted over the box; pane lifts off; wave of light arrows
+1798  cut to the sunny table; wave of light arrows
+1808  mirrors focus: flare
+2086  hero cheers: chime; sunlight enters the glass
+2338  OLDEST stamp thud; question mark drum hit
+2358  glass pane lands on the box (clank); heat arrows bounce off the glass; ladle clank on the big pot
+2359  heat arrows bounce off the glass; pane set aside (clank)
+2363  applause for the stamp
+2531  50,000: counter bell; 88: counter bell
+2728  crowd in the meal queue (bed)
+2857  pot sizzles; trapped heat crackle (bed)
