@@ -1,10 +1,27 @@
 {
   "name": "claude-animated-shorts",
-  "description": "Code-rendered vertical animated story shorts with three.js, headless Chrome and FFmpeg.",
+  "description": "Make vertical animated story Shorts with code: three.js or Blender, headless Chrome and FFmpeg. No AI video generator.",
+  "keywords": [
+    "animation",
+    "blender",
+    "claude-code",
+    "ffmpeg",
+    "motion-graphics",
+    "threejs",
+    "typescript",
+    "video-generation",
+    "youtube-shorts"
+  ],
+  "homepage": "https://github.com/Nainik2509/claude-animated-shorts-main-#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nainik2509/claude-animated-shorts-main-.git"
+  },
   "private": true,
   "type": "module",
   "license": "MIT",
   "scripts": {
+    "check": "node engine/check.mjs",
     "render": "node engine/render.mjs"
   },
   "dependencies": {
