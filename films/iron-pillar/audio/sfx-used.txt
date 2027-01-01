@@ -1,0 +1,16 @@
+BigSoundBank (CC0 / WTFPL / public domain, see films/iron-pillar/sfx/LICENSE.txt). Recordings used:
+0097  courtyard countryside (bed); courtyard countryside (finale) (bed)
+0236  cheer: shield armour
+0904  weather wind (hook) (bed)
+1405  gasp
+1417  year counter ticks; years counter ticks
+1482  Gupta era gong; ending gong; gold gong
+1796  whoosh up the pillar
+1797  cut to the cross-section
+1798  cut to the courtyard; cut to the question; cut to tourists
+1808  shield flare
+2338  1/20 mm thud; 6 ton board thud; RUST! stamp thud
+2358  7 m board clank
+2363  applause
+2531  shield layer bell
+2857  chemistry crackle (bed); rust sizzle

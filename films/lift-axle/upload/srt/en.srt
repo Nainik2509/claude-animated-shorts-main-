@@ -1,0 +1,83 @@
+1
+00:00:00,081 --> 00:00:02,299
+Ever seen a truck with wheels in the air?
+
+2
+00:00:02,319 --> 00:00:03,578
+That wheel isn't broken.
+
+3
+00:00:03,598 --> 00:00:04,706
+It's a lift axle.
+
+4
+00:00:04,726 --> 00:00:07,267
+When the truck is empty, the driver flips a switch,
+
+5
+00:00:07,287 --> 00:00:09,471
+and air bags raise the axle off the road.
+
+6
+00:00:09,491 --> 00:00:11,570
+Fewer tyres rolling means less drag,
+
+7
+00:00:11,590 --> 00:00:13,519
+less wear, and less fuel burned.
+
+8
+00:00:13,539 --> 00:00:15,235
+So why not keep it up forever?
+
+9
+00:00:15,255 --> 00:00:16,860
+Because a loaded truck is heavy,
+
+10
+00:00:16,880 --> 00:00:18,494
+and every axle has a limit.
+
+11
+00:00:18,514 --> 00:00:21,928
+In the US, one axle can carry about 20,000 pounds.
+
+12
+00:00:21,948 --> 00:00:22,780
+Double that weight,
+
+13
+00:00:22,800 --> 00:00:26,014
+and engineers say road damage can jump up to sixteen times.
+
+14
+00:00:26,034 --> 00:00:28,120
+So when it's loaded, the axle drops
+
+15
+00:00:28,140 --> 00:00:29,113
+and shares the weight.
+
+16
+00:00:29,133 --> 00:00:31,613
+Some drivers cheat, keeping it up while loaded.
+
+17
+00:00:31,633 --> 00:00:34,883
+That breaks weight limits, bends axles, and earns fines.
+
+18
+00:00:34,903 --> 00:00:36,334
+Wheel up: empty truck.
+
+19
+00:00:36,354 --> 00:00:37,624
+Wheel down: heavy load.
+
+20
+00:00:37,644 --> 00:00:38,813
+Comment 1 or 2:
+
+21
+00:00:38,833 --> 00:00:41,537
+lift it to save fuel, or keep it down to stay safe?

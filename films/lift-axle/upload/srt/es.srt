@@ -1,0 +1,83 @@
+1
+00:00:00,081 --> 00:00:02,299
+¿Has visto un camión con ruedas en el aire?
+
+2
+00:00:02,319 --> 00:00:03,578
+Esa rueda no está rota.
+
+3
+00:00:03,598 --> 00:00:04,706
+Es un eje elevable.
+
+4
+00:00:04,726 --> 00:00:07,267
+Cuando el camión va vacío, el conductor activa un interruptor,
+
+5
+00:00:07,287 --> 00:00:09,471
+y unas bolsas de aire levantan el eje de la carretera.
+
+6
+00:00:09,491 --> 00:00:11,570
+Menos neumáticos rodando significa menos resistencia,
+
+7
+00:00:11,590 --> 00:00:13,519
+menos desgaste y menos combustible quemado.
+
+8
+00:00:13,539 --> 00:00:15,235
+Entonces, ¿por qué no dejarlo siempre arriba?
+
+9
+00:00:15,255 --> 00:00:16,860
+Porque un camión cargado pesa mucho,
+
+10
+00:00:16,880 --> 00:00:18,494
+y cada eje tiene un límite.
+
+11
+00:00:18,514 --> 00:00:21,928
+En EE. UU., un eje puede cargar unas 20 000 libras.
+
+12
+00:00:21,948 --> 00:00:22,780
+Si duplicas ese peso,
+
+13
+00:00:22,800 --> 00:00:26,014
+los ingenieros dicen que el daño a la carretera puede multiplicarse hasta dieciséis veces.
+
+14
+00:00:26,034 --> 00:00:28,120
+Por eso, con carga, el eje baja
+
+15
+00:00:28,140 --> 00:00:29,113
+y reparte el peso.
+
+16
+00:00:29,133 --> 00:00:31,613
+Algunos conductores hacen trampa y lo dejan arriba con carga.
+
+17
+00:00:31,633 --> 00:00:34,883
+Eso supera los límites de peso, dobla ejes y trae multas.
+
+18
+00:00:34,903 --> 00:00:36,334
+Rueda arriba: camión vacío.
+
+19
+00:00:36,354 --> 00:00:37,624
+Rueda abajo: carga pesada.
+
+20
+00:00:37,644 --> 00:00:38,813
+Comenta 1 o 2:
+
+21
+00:00:38,833 --> 00:00:41,537
+¿subirlo para ahorrar combustible o dejarlo abajo por seguridad?

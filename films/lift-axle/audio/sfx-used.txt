@@ -1,0 +1,23 @@
+BigSoundBank recordings (CC0 / WTFPL / public domain, see films/ai-photo-rescue/sfx/LICENSE.txt) and Freesound CC0 recordings (fs-*, copied to audio/sfx-extra/; licence pages checked 2026-11-19/20 in films/gta6-cops/audio/sfx-pro/LICENSES.md and films/singapore-gum/audio/LICENSES.md: fs-339700 Car About to Pass by Aggressive (FFKoenigsegg20012017), fs-152660 Car Acceleration Drive By (alexftw123), fs-113205 Lotus Elise start rev idle (victormalloy), fs-705390 Air Brake Applied (chungus43A), all CC0 1.0). Recordings used:
+0302  axle bends; axle groans; slab groans under the wheel
+0303  bags stretch
+0448  cheater flips the switch; switch click
+0648  4 TYRES tag pops; 6 TYRES tag pops; AXLE LIMIT sign pops; DOWN = LOADED pops; EMPTY tag pops; LESS DRAG pops; LESS FUEL pops; LESS WEAR pops; LIFT AXLE board pops; UP = EMPTY pops; question mark pops
+0904  highway wind (bed)
+0935  birds after the twist (bed); birds by the road (bed)
+1417  fuel needle climbs; tread bars shrink; weight counter ticks; x counter climbs
+1489  host wags a finger
+1588  asphalt cracks; asphalt cracks wider; axle bends, snap
+1796  crane lowers the second layer; cut to the gantry: crates lowered; cut to the loaded truck; cut to two trucks rolling; pull back to the signs; whoosh: camera pushes at the lifted wheels
+1798  cut to the LIFT AXLE board; cut to the counter; cut to the dashboard; cut to the empty flatbed; cut to the road slab; cut to the sly driver; cut to the two trucks; cut to the x-ray under the trailer; cut: sky clears
+2086  AXLE UP lamp ping; bar turns green; bars turn green; sign 1 chime; sign 2 chime
+2338  FINED stamp slams; axle comes to rest; crate lands on the deck; second layer lands; slab breaks apart; tyres touch the road
+2358  axle starts to lift; loaded axle lifts; wheel down clank
+2359  axle clunks down
+2363  applause
+2531  20,000 LB bell; overweight alarm
+3113  deep boom; stamp boom
+3115  ominous low rumble at the twist (bed)
+fs-113205  truck engines idle under the A/B demo (bed)
+fs-339700  truck passes (engine drive-by)
+fs-705390  air brake: the truck stops; air hisses out of the bags; air rushes into the bags; bags inflate again

@@ -1,0 +1,475 @@
+[
+ {
+  "t": 0.0,
+  "id": "fs-339700",
+  "db": -10,
+  "why": "truck passes (engine drive-by)"
+ },
+ {
+  "t": 0.05,
+  "id": "1796",
+  "db": -5,
+  "why": "whoosh: camera pushes at the lifted wheels"
+ },
+ {
+  "t": 2.2,
+  "id": "fs-705390",
+  "db": -8,
+  "why": "air brake: the truck stops"
+ },
+ {
+  "t": 2.3,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the LIFT AXLE board"
+ },
+ {
+  "t": 2.49,
+  "id": "0648",
+  "db": -7,
+  "why": "LIFT AXLE board pops"
+ },
+ {
+  "t": 4.7,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the empty flatbed"
+ },
+ {
+  "t": 5.3,
+  "id": "0648",
+  "db": -7,
+  "why": "EMPTY tag pops"
+ },
+ {
+  "t": 5.8,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the dashboard"
+ },
+ {
+  "t": 6.62,
+  "id": "0448",
+  "db": -3,
+  "why": "switch click"
+ },
+ {
+  "t": 6.72,
+  "id": "2086",
+  "db": -11,
+  "why": "AXLE UP lamp ping"
+ },
+ {
+  "t": 7.25,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the x-ray under the trailer"
+ },
+ {
+  "t": 7.45,
+  "id": "fs-705390",
+  "db": -7,
+  "why": "air rushes into the bags"
+ },
+ {
+  "t": 7.72,
+  "id": "0303",
+  "db": -9,
+  "why": "bags stretch"
+ },
+ {
+  "t": 8.06,
+  "id": "2358",
+  "db": -8,
+  "why": "axle starts to lift"
+ },
+ {
+  "t": 8.9,
+  "id": "2338",
+  "db": -12,
+  "why": "axle comes to rest"
+ },
+ {
+  "t": 9.45,
+  "id": "1796",
+  "db": -7,
+  "why": "cut to two trucks rolling"
+ },
+ {
+  "t": 9.72,
+  "id": "0648",
+  "db": -8,
+  "why": "6 TYRES tag pops"
+ },
+ {
+  "t": 9.84,
+  "id": "0648",
+  "db": -8,
+  "why": "4 TYRES tag pops"
+ },
+ {
+  "t": 10.81,
+  "id": "0648",
+  "db": -7,
+  "why": "LESS DRAG pops"
+ },
+ {
+  "t": 11.59,
+  "id": "0648",
+  "db": -7,
+  "why": "LESS WEAR pops"
+ },
+ {
+  "t": 11.95,
+  "id": "1417",
+  "db": -10,
+  "why": "tread bars shrink"
+ },
+ {
+  "t": 12.15,
+  "id": "1417",
+  "db": -10,
+  "why": "tread bars shrink"
+ },
+ {
+  "t": 12.35,
+  "id": "1417",
+  "db": -10,
+  "why": "tread bars shrink"
+ },
+ {
+  "t": 12.56,
+  "id": "0648",
+  "db": -7,
+  "why": "LESS FUEL pops"
+ },
+ {
+  "t": 12.75,
+  "id": "1417",
+  "db": -10,
+  "why": "fuel needle climbs"
+ },
+ {
+  "t": 13.0,
+  "id": "1417",
+  "db": -10,
+  "why": "fuel needle climbs"
+ },
+ {
+  "t": 13.25,
+  "id": "1417",
+  "db": -10,
+  "why": "fuel needle climbs"
+ },
+ {
+  "t": 13.7,
+  "id": "0648",
+  "db": -6,
+  "why": "question mark pops"
+ },
+ {
+  "t": 14.25,
+  "id": "1489",
+  "db": -13,
+  "why": "host wags a finger"
+ },
+ {
+  "t": 15.2,
+  "id": "1796",
+  "db": -7,
+  "why": "cut to the gantry: crates lowered"
+ },
+ {
+  "t": 15.95,
+  "id": "2338",
+  "db": -6,
+  "why": "crate lands on the deck"
+ },
+ {
+  "t": 16.1,
+  "id": "2338",
+  "db": -6,
+  "why": "crate lands on the deck"
+ },
+ {
+  "t": 16.25,
+  "id": "2338",
+  "db": -6,
+  "why": "crate lands on the deck"
+ },
+ {
+  "t": 17.12,
+  "id": "0648",
+  "db": -8,
+  "why": "AXLE LIMIT sign pops"
+ },
+ {
+  "t": 18.5,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the counter"
+ },
+ {
+  "t": 19.7,
+  "id": "1417",
+  "db": -10,
+  "why": "weight counter ticks"
+ },
+ {
+  "t": 20.72,
+  "id": "2531",
+  "db": -7,
+  "why": "20,000 LB bell"
+ },
+ {
+  "t": 21.95,
+  "id": "1796",
+  "db": -7,
+  "why": "crane lowers the second layer"
+ },
+ {
+  "t": 22.6,
+  "id": "2338",
+  "db": -6,
+  "why": "second layer lands"
+ },
+ {
+  "t": 22.85,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the road slab"
+ },
+ {
+  "t": 23.45,
+  "id": "0302",
+  "db": -8,
+  "why": "slab groans under the wheel"
+ },
+ {
+  "t": 24.05,
+  "id": "1588",
+  "db": -5,
+  "why": "asphalt cracks"
+ },
+ {
+  "t": 24.5,
+  "id": "1588",
+  "db": -5,
+  "why": "asphalt cracks wider"
+ },
+ {
+  "t": 24.4,
+  "id": "1417",
+  "db": -9,
+  "why": "x counter climbs"
+ },
+ {
+  "t": 24.95,
+  "id": "1417",
+  "db": -9,
+  "why": "x counter climbs"
+ },
+ {
+  "t": 25.1,
+  "id": "2338",
+  "db": -2,
+  "why": "slab breaks apart"
+ },
+ {
+  "t": 25.1,
+  "id": "3113",
+  "db": -9,
+  "why": "deep boom"
+ },
+ {
+  "t": 26.0,
+  "id": "1798",
+  "db": -9,
+  "why": "cut: sky clears"
+ },
+ {
+  "t": 27.45,
+  "id": "fs-705390",
+  "db": -7,
+  "why": "air hisses out of the bags"
+ },
+ {
+  "t": 27.69,
+  "id": "2359",
+  "db": -8,
+  "why": "axle clunks down"
+ },
+ {
+  "t": 28.35,
+  "id": "2338",
+  "db": -8,
+  "why": "tyres touch the road"
+ },
+ {
+  "t": 28.5,
+  "id": "2086",
+  "db": -9,
+  "why": "bar turns green"
+ },
+ {
+  "t": 28.8,
+  "id": "2086",
+  "db": -8,
+  "why": "bars turn green"
+ },
+ {
+  "t": 29.1,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the sly driver"
+ },
+ {
+  "t": 30.6,
+  "id": "0448",
+  "db": -3,
+  "why": "cheater flips the switch"
+ },
+ {
+  "t": 30.7,
+  "id": "1796",
+  "db": -8,
+  "why": "cut to the loaded truck"
+ },
+ {
+  "t": 30.95,
+  "id": "fs-705390",
+  "db": -8,
+  "why": "bags inflate again"
+ },
+ {
+  "t": 31.25,
+  "id": "2358",
+  "db": -8,
+  "why": "loaded axle lifts"
+ },
+ {
+  "t": 31.65,
+  "id": "2531",
+  "db": -5,
+  "why": "overweight alarm"
+ },
+ {
+  "t": 32.05,
+  "id": "2531",
+  "db": -5,
+  "why": "overweight alarm"
+ },
+ {
+  "t": 33.0,
+  "id": "0302",
+  "db": -6,
+  "why": "axle groans"
+ },
+ {
+  "t": 33.45,
+  "id": "0302",
+  "db": -6,
+  "why": "axle bends"
+ },
+ {
+  "t": 33.75,
+  "id": "1588",
+  "db": -4,
+  "why": "axle bends, snap"
+ },
+ {
+  "t": 33.99,
+  "id": "2338",
+  "db": -2,
+  "why": "FINED stamp slams"
+ },
+ {
+  "t": 33.99,
+  "id": "3113",
+  "db": -10,
+  "why": "stamp boom"
+ },
+ {
+  "t": 34.85,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the two trucks"
+ },
+ {
+  "t": 35.09,
+  "id": "0648",
+  "db": -7,
+  "why": "UP = EMPTY pops"
+ },
+ {
+  "t": 36.47,
+  "id": "0648",
+  "db": -7,
+  "why": "DOWN = LOADED pops"
+ },
+ {
+  "t": 36.52,
+  "id": "2358",
+  "db": -9,
+  "why": "wheel down clank"
+ },
+ {
+  "t": 37.6,
+  "id": "1796",
+  "db": -8,
+  "why": "pull back to the signs"
+ },
+ {
+  "t": 38.01,
+  "id": "2086",
+  "db": -7,
+  "why": "sign 1 chime"
+ },
+ {
+  "t": 38.3,
+  "id": "2086",
+  "db": -7,
+  "why": "sign 2 chime"
+ },
+ {
+  "t": 40.9,
+  "id": "2363",
+  "db": -11,
+  "why": "applause"
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -4,
+  "why": "highway wind",
+  "bed": true
+ },
+ {
+  "t": 2.0,
+  "id": "0935",
+  "db": -9,
+  "why": "birds by the road",
+  "bed": true
+ },
+ {
+  "t": 9.45,
+  "id": "fs-113205",
+  "db": -3,
+  "why": "truck engines idle under the A/B demo",
+  "bed": true
+ },
+ {
+  "t": 23.0,
+  "id": "3115",
+  "db": -8,
+  "why": "ominous low rumble at the twist",
+  "bed": true
+ },
+ {
+  "t": 26.2,
+  "id": "0935",
+  "db": -8,
+  "why": "birds after the twist",
+  "bed": true
+ }
+]

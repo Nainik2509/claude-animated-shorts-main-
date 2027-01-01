@@ -1,0 +1,83 @@
+1
+00:00:00,081 --> 00:00:02,299
+Pernah lihat truk dengan roda di udara?
+
+2
+00:00:02,319 --> 00:00:03,578
+Roda itu tidak rusak.
+
+3
+00:00:03,598 --> 00:00:04,706
+Itu sumbu angkat.
+
+4
+00:00:04,726 --> 00:00:07,267
+Saat truk kosong, sopir menekan sakelar,
+
+5
+00:00:07,287 --> 00:00:09,471
+dan kantong udara mengangkat sumbu itu dari jalan.
+
+6
+00:00:09,491 --> 00:00:11,570
+Lebih sedikit ban berputar berarti hambatan lebih kecil,
+
+7
+00:00:11,590 --> 00:00:13,519
+keausan lebih sedikit, dan bahan bakar lebih hemat.
+
+8
+00:00:13,539 --> 00:00:15,235
+Jadi kenapa tidak dibiarkan terangkat terus?
+
+9
+00:00:15,255 --> 00:00:16,860
+Karena truk bermuatan itu berat,
+
+10
+00:00:16,880 --> 00:00:18,494
+dan setiap sumbu punya batas.
+
+11
+00:00:18,514 --> 00:00:21,928
+Di AS, satu sumbu boleh menahan sekitar 20.000 pon.
+
+12
+00:00:21,948 --> 00:00:22,780
+Gandakan bobot itu,
+
+13
+00:00:22,800 --> 00:00:26,014
+dan menurut para insinyur kerusakan jalan bisa melonjak hingga enam belas kali lipat.
+
+14
+00:00:26,034 --> 00:00:28,120
+Maka saat bermuatan, sumbu turun
+
+15
+00:00:28,140 --> 00:00:29,113
+dan membagi bobot.
+
+16
+00:00:29,133 --> 00:00:31,613
+Sebagian sopir curang dan membiarkannya terangkat saat bermuatan.
+
+17
+00:00:31,633 --> 00:00:34,883
+Itu melanggar batas bobot, membengkokkan sumbu, dan berujung denda.
+
+18
+00:00:34,903 --> 00:00:36,334
+Roda naik: truk kosong.
+
+19
+00:00:36,354 --> 00:00:37,624
+Roda turun: muatan berat.
+
+20
+00:00:37,644 --> 00:00:38,813
+Komentar 1 atau 2:
+
+21
+00:00:38,833 --> 00:00:41,537
+angkat demi hemat bahan bakar, atau turunkan demi keselamatan?

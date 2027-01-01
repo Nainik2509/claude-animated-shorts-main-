@@ -1,0 +1,83 @@
+1
+00:00:00,081 --> 00:00:02,299
+Schon mal einen Lkw mit Rädern in der Luft gesehen?
+
+2
+00:00:02,319 --> 00:00:03,578
+Dieses Rad ist nicht kaputt.
+
+3
+00:00:03,598 --> 00:00:04,706
+Es ist eine Liftachse.
+
+4
+00:00:04,726 --> 00:00:07,267
+Ist der Lkw leer, legt der Fahrer einen Schalter um,
+
+5
+00:00:07,287 --> 00:00:09,471
+und Luftbälge heben die Achse von der Straße.
+
+6
+00:00:09,491 --> 00:00:11,570
+Weniger rollende Reifen bedeuten weniger Widerstand,
+
+7
+00:00:11,590 --> 00:00:13,519
+weniger Verschleiß und weniger Spritverbrauch.
+
+8
+00:00:13,539 --> 00:00:15,235
+Warum lässt man sie nicht immer oben?
+
+9
+00:00:15,255 --> 00:00:16,860
+Weil ein beladener Lkw schwer ist,
+
+10
+00:00:16,880 --> 00:00:18,494
+und jede Achse eine Grenze hat.
+
+11
+00:00:18,514 --> 00:00:21,928
+In den USA darf eine Achse etwa 20.000 Pfund tragen.
+
+12
+00:00:21,948 --> 00:00:22,780
+Verdoppelt man dieses Gewicht,
+
+13
+00:00:22,800 --> 00:00:26,014
+kann der Straßenschaden laut Ingenieuren bis auf das Sechzehnfache steigen.
+
+14
+00:00:26,034 --> 00:00:28,120
+Darum senkt sich die Achse bei Beladung
+
+15
+00:00:28,140 --> 00:00:29,113
+und verteilt das Gewicht.
+
+16
+00:00:29,133 --> 00:00:31,613
+Manche Fahrer schummeln und lassen sie beladen oben.
+
+17
+00:00:31,633 --> 00:00:34,883
+Das verletzt Gewichtsgrenzen, verbiegt Achsen und kostet Bußgeld.
+
+18
+00:00:34,903 --> 00:00:36,334
+Rad oben: leerer Lkw.
+
+19
+00:00:36,354 --> 00:00:37,624
+Rad unten: schwere Ladung.
+
+20
+00:00:37,644 --> 00:00:38,813
+Kommentiere 1 oder 2:
+
+21
+00:00:38,833 --> 00:00:41,537
+hochlegen, um Sprit zu sparen, oder unten lassen für mehr Sicherheit?

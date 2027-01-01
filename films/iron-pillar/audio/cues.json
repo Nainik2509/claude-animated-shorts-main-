@@ -1,0 +1,192 @@
+[
+ {
+  "t": 0,
+  "id": "0097",
+  "db": -5,
+  "why": "courtyard countryside",
+  "bed": true
+ },
+ {
+  "t": 0,
+  "id": "0904",
+  "db": -3,
+  "why": "weather wind (hook)",
+  "bed": true
+ },
+ {
+  "t": 14.9,
+  "id": "2857",
+  "db": -9,
+  "why": "chemistry crackle",
+  "bed": true
+ },
+ {
+  "t": 23.8,
+  "id": "0097",
+  "db": -5,
+  "why": "courtyard countryside (finale)",
+  "bed": true
+ },
+ {
+  "t": 0.05,
+  "id": "1796",
+  "db": -6,
+  "why": "whoosh up the pillar"
+ },
+ {
+  "t": 0.5,
+  "id": "1417",
+  "db": -9,
+  "why": "year counter ticks"
+ },
+ {
+  "t": 1.0,
+  "id": "1417",
+  "db": -9,
+  "why": "year counter ticks"
+ },
+ {
+  "t": 1.5,
+  "id": "1417",
+  "db": -9,
+  "why": "year counter ticks"
+ },
+ {
+  "t": 2.0,
+  "id": "1417",
+  "db": -9,
+  "why": "year counter ticks"
+ },
+ {
+  "t": 2.5,
+  "id": "1417",
+  "db": -9,
+  "why": "year counter ticks"
+ },
+ {
+  "t": 2.91,
+  "id": "1798",
+  "db": -8,
+  "why": "cut to the courtyard"
+ },
+ {
+  "t": 5.04,
+  "id": "2358",
+  "db": -8,
+  "why": "7 m board clank"
+ },
+ {
+  "t": 6.41,
+  "id": "2338",
+  "db": -4,
+  "why": "6 ton board thud"
+ },
+ {
+  "t": 7.24,
+  "id": "1482",
+  "db": -7,
+  "why": "Gupta era gong"
+ },
+ {
+  "t": 10.46,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to tourists"
+ },
+ {
+  "t": 13.13,
+  "id": "2338",
+  "db": -2,
+  "why": "RUST! stamp thud"
+ },
+ {
+  "t": 13.15,
+  "id": "2857",
+  "db": -6,
+  "why": "rust sizzle"
+ },
+ {
+  "t": 13.33,
+  "id": "1405",
+  "db": -7,
+  "why": "gasp"
+ },
+ {
+  "t": 14.89,
+  "id": "1797",
+  "db": -7,
+  "why": "cut to the cross-section"
+ },
+ {
+  "t": 17.18,
+  "id": "1808",
+  "db": -8,
+  "why": "shield flare"
+ },
+ {
+  "t": 17.23,
+  "id": "2531",
+  "db": -5,
+  "why": "shield layer bell"
+ },
+ {
+  "t": 19.94,
+  "id": "1417",
+  "db": -9,
+  "why": "years counter ticks"
+ },
+ {
+  "t": 20.54,
+  "id": "1417",
+  "db": -9,
+  "why": "years counter ticks"
+ },
+ {
+  "t": 21.14,
+  "id": "1417",
+  "db": -9,
+  "why": "years counter ticks"
+ },
+ {
+  "t": 21.74,
+  "id": "1417",
+  "db": -9,
+  "why": "years counter ticks"
+ },
+ {
+  "t": 22.41,
+  "id": "2338",
+  "db": -6,
+  "why": "1/20 mm thud"
+ },
+ {
+  "t": 23.83,
+  "id": "0236",
+  "db": -5,
+  "why": "cheer: shield armour"
+ },
+ {
+  "t": 23.88,
+  "id": "2363",
+  "db": -7,
+  "why": "applause"
+ },
+ {
+  "t": 23.93,
+  "id": "1482",
+  "db": -7,
+  "why": "gold gong"
+ },
+ {
+  "t": 26.19,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to the question"
+ },
+ {
+  "t": 28.9,
+  "id": "1482",
+  "db": -8,
+  "why": "ending gong"
+ }
+]

@@ -1,0 +1,205 @@
+[
+ {
+  "t": 0,
+  "id": "0935",
+  "db": -4,
+  "why": "ground birds",
+  "bed": true
+ },
+ {
+  "t": 5.25,
+  "id": "0137",
+  "db": -8,
+  "why": "footsteps on grass (Kapil walks in)",
+  "bed": true
+ },
+ {
+  "t": 10.5,
+  "id": "2728",
+  "db": -3,
+  "why": "ground crowd",
+  "bed": true
+ },
+ {
+  "t": 21.6,
+  "id": "2857",
+  "db": -8,
+  "why": "TV static crackle",
+  "bed": true
+ },
+ {
+  "t": 25.0,
+  "id": "0097",
+  "db": -4,
+  "why": "ground countryside (finale)",
+  "bed": true
+ },
+ {
+  "t": 0.08,
+  "id": "1796",
+  "db": -6,
+  "why": "whoosh: ball at the stumps"
+ },
+ {
+  "t": 0.28,
+  "id": "2358",
+  "db": -3,
+  "why": "stumps clatter"
+ },
+ {
+  "t": 0.3,
+  "id": "2338",
+  "db": -4,
+  "why": "stumps thud"
+ },
+ {
+  "t": 1.38,
+  "id": "1405",
+  "db": -8,
+  "why": "groan: five down"
+ },
+ {
+  "t": 2.0,
+  "id": "1482",
+  "db": -6,
+  "why": "World Cup 1983 gong"
+ },
+ {
+  "t": 3.95,
+  "id": "0236",
+  "db": -6,
+  "why": "Zimbabwe fielders cheer"
+ },
+ {
+  "t": 5.33,
+  "id": "1798",
+  "db": -9,
+  "why": "cut to Kapil walking in"
+ },
+ {
+  "t": 7.9,
+  "id": "1405",
+  "db": -6,
+  "why": "worried sigh in the pavilion"
+ },
+ {
+  "t": 8.6,
+  "id": "2359",
+  "db": -9,
+  "why": "teammates shuffle away"
+ },
+ {
+  "t": 10.47,
+  "id": "1489",
+  "db": -2,
+  "why": "bat hits ball"
+ },
+ {
+  "t": 10.47,
+  "id": "2338",
+  "db": -4,
+  "why": "bat crack thump"
+ },
+ {
+  "t": 10.57,
+  "id": "1797",
+  "db": -6,
+  "why": "ball flies"
+ },
+ {
+  "t": 11.97,
+  "id": "0236",
+  "db": -4,
+  "why": "crowd cheers the six"
+ },
+ {
+  "t": 12.02,
+  "id": "2363",
+  "db": -6,
+  "why": "applause"
+ },
+ {
+  "t": 13.42,
+  "id": "2358",
+  "db": -9,
+  "why": "gloves tap"
+ },
+ {
+  "t": 15.28,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks"
+ },
+ {
+  "t": 15.68,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks"
+ },
+ {
+  "t": 16.08,
+  "id": "1417",
+  "db": -8,
+  "why": "counter ticks"
+ },
+ {
+  "t": 18.04,
+  "id": "2531",
+  "db": -4,
+  "why": "175: counter bell"
+ },
+ {
+  "t": 18.24,
+  "id": "2363",
+  "db": -6,
+  "why": "applause for 175"
+ },
+ {
+  "t": 21.63,
+  "id": "2338",
+  "db": -3,
+  "why": "drum hit: no camera"
+ },
+ {
+  "t": 22.75,
+  "id": "0573",
+  "db": -8,
+  "why": "cut to the other ground"
+ },
+ {
+  "t": 25.09,
+  "id": "0236",
+  "db": -4,
+  "why": "India cheers"
+ },
+ {
+  "t": 25.19,
+  "id": "1482",
+  "db": -6,
+  "why": "win gong"
+ },
+ {
+  "t": 26.9,
+  "id": "0648",
+  "db": -6,
+  "why": "confetti pop"
+ },
+ {
+  "t": 27.81,
+  "id": "0648",
+  "db": -7,
+  "why": "confetti pop 2"
+ },
+ {
+  "t": 28.34,
+  "id": "1808",
+  "db": -10,
+  "why": "trophy shine"
+ },
+ {
+  "t": 30.9,
+  "id": "1482",
+  "db": -7,
+  "why": "ending gong"
+ }
+]

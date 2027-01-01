@@ -1,0 +1,83 @@
+1
+00:00:00,081 --> 00:00:02,299
+Vous avez déjà vu un camion avec des roues en l'air ?
+
+2
+00:00:02,319 --> 00:00:03,578
+Cette roue n'est pas cassée.
+
+3
+00:00:03,598 --> 00:00:04,706
+C'est un essieu relevable.
+
+4
+00:00:04,726 --> 00:00:07,267
+Quand le camion est vide, le chauffeur actionne un interrupteur,
+
+5
+00:00:07,287 --> 00:00:09,471
+et des coussins d'air soulèvent l'essieu de la route.
+
+6
+00:00:09,491 --> 00:00:11,570
+Moins de pneus qui roulent, c'est moins de résistance,
+
+7
+00:00:11,590 --> 00:00:13,519
+moins d'usure et moins de carburant brûlé.
+
+8
+00:00:13,539 --> 00:00:15,235
+Alors pourquoi ne pas le laisser relevé en permanence ?
+
+9
+00:00:15,255 --> 00:00:16,860
+Parce qu'un camion chargé est lourd,
+
+10
+00:00:16,880 --> 00:00:18,494
+et chaque essieu a une limite.
+
+11
+00:00:18,514 --> 00:00:21,928
+Aux États-Unis, un essieu peut porter environ 20 000 livres.
+
+12
+00:00:21,948 --> 00:00:22,780
+Doublez ce poids,
+
+13
+00:00:22,800 --> 00:00:26,014
+et selon les ingénieurs, les dégâts sur la route peuvent atteindre seize fois plus.
+
+14
+00:00:26,034 --> 00:00:28,120
+Alors, quand il est chargé, l'essieu s'abaisse
+
+15
+00:00:28,140 --> 00:00:29,113
+et répartit le poids.
+
+16
+00:00:29,133 --> 00:00:31,613
+Certains chauffeurs trichent et le gardent relevé en charge.
+
+17
+00:00:31,633 --> 00:00:34,883
+Cela dépasse les limites de poids, tord les essieux et vaut des amendes.
+
+18
+00:00:34,903 --> 00:00:36,334
+Roue en haut : camion vide.
+
+19
+00:00:36,354 --> 00:00:37,624
+Roue en bas : charge lourde.
+
+20
+00:00:37,644 --> 00:00:38,813
+Commentez 1 ou 2 :
+
+21
+00:00:38,833 --> 00:00:41,537
+le relever pour économiser du carburant, ou le laisser baissé par sécurité ?
