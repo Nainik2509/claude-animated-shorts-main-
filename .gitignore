@@ -13,7 +13,10 @@ __pycache__/
 **/stills/
 **/cache/
 *.log
-templates/blender/queue/*.json
+templates/blender/queue/*
+!templates/blender/queue/jobs/
+templates/blender/queue/jobs/*
+!templates/blender/queue/jobs/.gitkeep
 
 # Video, audio, images, fonts, 3D and data binaries
 *.mp4
