@@ -1,0 +1,194 @@
+[
+  {
+    "id": "01",
+    "title": "Direct the eye",
+    "test": "Look at each frame for one second. What did you see first: a face, the object, or the floor?",
+    "treatment": "Keep the street and the rigs. Lower the floor contrast, move the ticket into the foreground, and reserve the brightest readable area for the amount or the driver’s face.",
+    "frames": [
+      {
+        "source": "ours33_sheet.jpg",
+        "row": 2,
+        "column": 4,
+        "file": "ours33_r2c4.png",
+        "label": "Sticky Tales · Finland",
+        "observation": "The yellow/cyan checkerboard, ceiling and signs all compete with the two drivers. The floor has little to tell us about a fine."
+      },
+      {
+        "source": "short20_sheet.jpg",
+        "row": 1,
+        "column": 2,
+        "file": "short20_r1c2.png",
+        "label": "Reference · Sleep experiment",
+        "observation": "The bulb, dark wall and rings on the floor all point toward the same seated figure and plates. This floor pattern actually helps."
+      },
+      {
+        "source": "ours22_sheet.jpg",
+        "row": 3,
+        "column": 7,
+        "file": "ours22_r3c7.png",
+        "label": "Sticky Tales · A shot to keep",
+        "observation": "The fire is the brightest point. The overhead view and surrounding dark forest make being alone feel different from simply telling us he is alone."
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Show the rule, not just the result",
+    "test": "Does the image show what changes and what stays the same?",
+    "treatment": "Pin two identical offense fields in place. Change only the income row, then reveal the two amounts on the narration cue. Use verified script values or a clearly illustrative comparison; never invent legal figures.",
+    "frames": [
+      {
+        "source": "ours33_sheet.jpg",
+        "row": 4,
+        "column": 5,
+        "file": "ours33_r4c5.png",
+        "label": "Sticky Tales · Finland",
+        "observation": "Driver, car and cash give us the subject. They do not, on their own, show why two fines differ."
+      },
+      {
+        "source": "short17_sheet.jpg",
+        "row": 5,
+        "column": 9,
+        "file": "short17_r5c9.png",
+        "label": "Reference · Slot machine",
+        "observation": "A physical list and counters make the hidden weighting visible. We have moved from the machine’s exterior to the rule inside."
+      },
+      {
+        "source": "ours33_sheet.jpg",
+        "row": 3,
+        "column": 7,
+        "file": "ours33_r3c7.png",
+        "label": "Sticky Tales · A useful starting point",
+        "observation": "The existing ticket is a strong insert. Use it as a comparison surface, not just as a big-number reveal."
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Choose whose view matters",
+    "test": "Could a viewer tell what the character is looking at or deciding?",
+    "treatment": "Use the existing family photo: a tight insert, a hand hesitating at its edge, then a look to the other person. Keep the two-shot for the payoff. This is illustrative staging, not additional narration.",
+    "frames": [
+      {
+        "source": "ours32_sheet.jpg",
+        "row": 4,
+        "column": 7,
+        "file": "ours32_r4c7.png",
+        "label": "Sticky Tales · Rental family",
+        "observation": "The two-shot conveys closeness, but the pose alone cannot distinguish a hired role from a real attachment."
+      },
+      {
+        "source": "short10_sheet.jpg",
+        "row": 5,
+        "column": 3,
+        "file": "short10_r5c3.png",
+        "label": "Reference · Moving couch",
+        "observation": "A couch foot and its floor mark turn a nearly invisible displacement into the entire frame. The evidence becomes the shot."
+      },
+      {
+        "source": "ours32_sheet.jpg",
+        "row": 3,
+        "column": 10,
+        "file": "ours32_r3c10.png",
+        "label": "Sticky Tales · A prop you already own",
+        "observation": "The family photo is present but small. It can be the subject of a shot rather than part of the room."
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Change the kind of image",
+    "test": "Start with the visible event; enter the mechanism only when the viewer needs it.",
+    "treatment": "For the sway explanation, lock the camera and add a fixed reference line. Make the tower frame and suspended mass visibly change position relative to it, then cut to the piston. Match the motion to the verified mechanism; do not imply a universal exact phase relationship.",
+    "frames": [
+      {
+        "source": "ours26_sheet.jpg",
+        "row": 3,
+        "column": 4,
+        "file": "ours26_r3c4.png",
+        "label": "Sticky Tales · Taipei tower",
+        "observation": "This cutaway does important work: it places the hidden mass within the building."
+      },
+      {
+        "source": "short18_sheet.jpg",
+        "row": 4,
+        "column": 4,
+        "file": "short18_r4c4.png",
+        "label": "Reference · Falling experiment",
+        "observation": "The blueprint interrupts the literal scene to show what the test is supposed to measure. The visual language changes because the question changes."
+      },
+      {
+        "source": "ours26_sheet.jpg",
+        "row": 4,
+        "column": 5,
+        "file": "ours26_r4c5.png",
+        "label": "Sticky Tales · A shot to keep",
+        "observation": "The red piston against the gold mass is a strong detail insert. It is more specific than a generic engineering wide."
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "title": "Keep the scale; spend it at the payoff",
+    "test": "Which frame would survive losing its caption?",
+    "treatment": "Keep the canyon wide as the setup. Carry the same two steel ends into a close insert, hold the last sliver of daylight, and return to the original wide after contact. The geometry delivers the payoff.",
+    "frames": [
+      {
+        "source": "ours30_sheet.jpg",
+        "row": 1,
+        "column": 4,
+        "file": "ours30_r1c4.png",
+        "label": "Sticky Tales · Chenab bridge",
+        "observation": "The Eiffel Tower comparison gives the bridge a readable scale reference; there is a reason to stay wide."
+      },
+      {
+        "source": "short19_sheet.jpg",
+        "row": 3,
+        "column": 3,
+        "file": "short19_r3c3.png",
+        "label": "Reference · Number patterns",
+        "observation": "The elevator panel puts numbers inside a familiar object and a pointing hand guides attention. The design is specific to the explanation."
+      },
+      {
+        "source": "ours30_sheet.jpg",
+        "row": 4,
+        "column": 3,
+        "file": "ours30_r4c3.png",
+        "label": "Sticky Tales · A shot to develop",
+        "observation": "The narrowing arch gap is the physical event. The sign supplies a number; an insert of the joint can supply anticipation."
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Make the reveal independently readable",
+    "test": "Could someone point to what is missing without being told?",
+    "treatment": "For the audience reveal, compare a familiar top silhouette with the damaged silhouette in the same framing. Keep the pilot’s knowledge separate: showing the audience the damage does not mean the pilot saw it.",
+    "frames": [
+      {
+        "source": "ours27_sheet.jpg",
+        "row": 1,
+        "column": 3,
+        "file": "ours27_r1c3.png",
+        "label": "Sticky Tales · F-15",
+        "observation": "The aircraft is recognisable, but the bank and perspective make the missing wing less obvious than it could be."
+      },
+      {
+        "source": "short10_sheet.jpg",
+        "row": 1,
+        "column": 5,
+        "file": "short10_r1c5.png",
+        "label": "Reference · Moving couch",
+        "observation": "A character, a measuring tool and a concentrated light isolate a tiny clue. The staging tells us where to inspect."
+      },
+      {
+        "source": "ours27_sheet.jpg",
+        "row": 2,
+        "column": 9,
+        "file": "ours27_r2c9.png",
+        "label": "Sticky Tales · A shot to keep",
+        "observation": "The tilted cockpit and tense expression do a different job: they show the pilot’s reaction. Keep this after the visual evidence."
+      }
+    ]
+  }
+]

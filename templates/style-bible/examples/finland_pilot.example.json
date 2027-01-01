@@ -1,0 +1,9 @@
+{
+  "example_only": true,
+  "timing_note": "Illustrative eight-second excerpt; replace with the actual narration and timings. No legal figures are authorized by this example.",
+  "shots": [
+    {"id": "F01", "start": 0.0, "end": 2.0, "vo_anchor": "same speeding ticket", "first_read": "Matching offense field on two tickets", "before": "Two tickets appear side by side", "after": "The identical offense is framed on both; amounts remain covered", "camera": "Locked close insert, equal scale", "cue": "Land the alignment on 'same'", "keep_fixed": "offense, scale, camera", "test": "Can a viewer point to what is the same?"},
+    {"id": "F02", "start": 2.0, "end": 5.1, "vo_anchor": "contrast between the drivers", "first_read": "Two different income indicators next to the identical offense", "before": "Tickets match above the fold", "after": "Two income markers reveal the difference; do not move the offense row", "camera": "Continue on same axis", "cue": "Expose the difference only when the narration introduces it", "keep_fixed": "ticket positions, offense row", "test": "Can a viewer identify the variable, without reading the subtitles?"},
+    {"id": "F03", "start": 5.1, "end": 8.0, "vo_anchor": "consequence for each driver", "first_read": "Different fines, followed by the larger-fine driver’s eyeline", "before": "Both amounts concealed", "after": "The two script-approved amounts are uncovered; then the driver's eyes drop to his ticket", "camera": "Locked evidence insert, then motivated reaction cut", "cue": "Hold the figures long enough to compare before the reaction", "keep_fixed": "approved amounts, prop identity and screen direction", "test": "Can someone identify both the result and the reason it differs?"}
+  ]
+}
